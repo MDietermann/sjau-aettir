@@ -1,0 +1,93 @@
+# Written by wiki.py. The website version of the wiki, made by GitHub Pages from this folder.
+title: Sjau Ættir Wiki
+description: Die deutsche Wiki zum Modpack Sjau Ættir (Die sieben Sippen)
+lang: de
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins: [jekyll-remote-theme, jekyll-optional-front-matter, jekyll-relative-links]
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+aux_links: {"Download und GitHub": ["https://github.com/MDietermann/sjau-aettir"]}
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+  - scope: {path: "index.md"}
+    values: {title: "Startseite", nav_order: 1}
+  - scope: {path: "einstieg.md"}
+    values: {title: "Installieren", nav_order: 2}
+  - scope: {path: "tasten.md"}
+    values: {title: "Tasten und Befehle", nav_order: 3}
+  - scope: {path: "sippen.md"}
+    values: {title: "Die sieben Sippen", nav_order: 4}
+  - scope: {path: "klassen.md"}
+    values: {title: "Die 14 Klassen", nav_order: 5}
+  - scope: {path: "fortschritt.md"}
+    values: {title: "Skillbäume und Meisterschaft", nav_order: 6}
+  - scope: {path: "bienen.md"}
+    values: {title: "Bienen", nav_order: 7}
+  - scope: {path: "doerfer.md"}
+    values: {title: "Dörfer und Handel", nav_order: 8}
+  - scope: {path: "lager.md"}
+    values: {title: "Lager, Rucksack, Zelt", nav_order: 9}
+  - scope: {path: "reisen.md"}
+    values: {title: "Reisen", nav_order: 10}
+  - scope: {path: "koenigreich.md"}
+    values: {title: "Euer Königreich", nav_order: 11}
+  - scope: {path: "beute.md"}
+    values: {title: "Waffen und Beute", nav_order: 12}
+  - scope: {path: "dungeons.md"}
+    values: {title: "Dungeons und Draugr", nav_order: 13}
+  - scope: {path: "bosse.md"}
+    values: {title: "Walhalla und Bosse", nav_order: 14}
+  - scope: {path: "nether-und-end.md"}
+    values: {title: "Nether und End", nav_order: 15}
+  - scope: {path: "questbuch.md"}
+    values: {title: "Questbuch", nav_order: 16}
+  - scope: {path: "mods.md"}
+    values: {title: "Alle Mods", nav_order: 17}
+  - scope: {path: "faq.md"}
+    values: {title: "Fragen und Probleme", nav_order: 18}
+  - scope: {path: "server.md"}
+    values: {title: "Server-Betreiber", nav_order: 19}
+  - scope: {path: "sippen/zwergenschmied.md"}
+    values: {title: "Zwergenschmied", nav_order: 1, parent: "Die sieben Sippen"}
+  - scope: {path: "sippen/lokis-spross.md"}
+    values: {title: "Lokis Spross", nav_order: 2, parent: "Die sieben Sippen"}
+  - scope: {path: "sippen/runenmeister.md"}
+    values: {title: "Runenmeister", nav_order: 3, parent: "Die sieben Sippen"}
+  - scope: {path: "sippen/herdhueter.md"}
+    values: {title: "Herdhüter", nav_order: 4, parent: "Die sieben Sippen"}
+  - scope: {path: "sippen/goldsaeer.md"}
+    values: {title: "Goldsäer", nav_order: 5, parent: "Die sieben Sippen"}
+  - scope: {path: "sippen/methueter.md"}
+    values: {title: "Methüter", nav_order: 6, parent: "Die sieben Sippen"}
+  - scope: {path: "sippen/wurzelhueter.md"}
+    values: {title: "Wurzelhüter", nav_order: 7, parent: "Die sieben Sippen"}
+  - scope: {path: "klassen/berserker.md"}
+    values: {title: "Berserker", nav_order: 1, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/einherjer.md"}
+    values: {title: "Einherjer", nav_order: 2, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/eirs-hand.md"}
+    values: {title: "Eirs Hand", nav_order: 3, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/festjarl.md"}
+    values: {title: "Festjarl", nav_order: 4, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/gestaltwandler.md"}
+    values: {title: "Gestaltwandler", nav_order: 5, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/hagelrufer.md"}
+    values: {title: "Hagelrufer", nav_order: 6, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/holmgaenger.md"}
+    values: {title: "Holmgänger", nav_order: 7, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/huskarl.md"}
+    values: {title: "Huskarl", nav_order: 8, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/kriegsbaumeister.md"}
+    values: {title: "Kriegsbaumeister", nav_order: 9, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/nachtgaenger.md"}
+    values: {title: "Nachtgänger", nav_order: 10, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/schwarmjarl.md"}
+    values: {title: "Schwarmjarl", nav_order: 11, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/trugmeister.md"}
+    values: {title: "Trugmeister", nav_order: 12, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/ullrs-jaeger.md"}
+    values: {title: "Ullrs Jäger", nav_order: 13, parent: "Die 14 Klassen"}
+  - scope: {path: "klassen/zaubersaenger.md"}
+    values: {title: "Zaubersänger", nav_order: 14, parent: "Die 14 Klassen"}

@@ -3,6 +3,8 @@
 Minecraft-Modpack für 1.21.1 auf NeoForge: sieben Sippen, jede mit ihrer eigenen Mod.
 Das Modpack aktualisiert sich bei jedem Spielstart selbst.
 
+**[Zur Wiki](docs/index.md)**: Sippen, Klassen, Tasten, Quests und alle Mods erklärt.
+
 ## Einmal einrichten
 
 Du brauchst den [Prism Launcher](https://prismlauncher.org/download/) und darin dein Minecraft-Konto.
