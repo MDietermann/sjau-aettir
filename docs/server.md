@@ -14,9 +14,9 @@ Der Server braucht das Serverpack in derselben Version, die auch die Spieler hab
 
 1. Beende den Server mit `stop`.
 2. Kopiere den Ordner `world` als Sicherung an einen anderen Ort.
-3. Lösche im Serverordner nur `mods` und `kubejs`.
+3. Lösche im Ordner `mods` jede Datei, die mit `modpackfixes-` beginnt, und sonst nichts. Vikings, FTB Quests, FTB Library und FTB Teams sind nicht im Serverpack und müssen dort bleiben. Kommst du von einer Version vor 0.25.0, lies die Anleitung im Serverpack.
 4. Entpacke das neue Serverpack in den Ordner und erlaube das Überschreiben.
-5. Starte `server-starten.bat`.
+5. Starte `server-starten.bat`, auf einem gemieteten Server wie gewohnt im Panel.
 
 ## Das End zurücksetzen
 
