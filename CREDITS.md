@@ -21,7 +21,7 @@ the authors. Linked this way are also:
 - **modpackfixes** and **packsounds**, written for this pack, MIT.
 - Two picker textures in `kubejs/assets/neoorigins`, widened from NeoOrigins (MIT): https://modrinth.com/mod/neo-origins
 - Small configuration and world generation settings that adjust the linked mods, and German translations for them.
-- `Sjau-Aettir-Prism.zip` contains packwiz-installer and packwiz-installer-bootstrap by comp500, MIT: https://github.com/packwiz
+- `Sjau-Aettir.zip` contains packwiz-installer and packwiz-installer-bootstrap by comp500, MIT: https://github.com/packwiz
 
 ## MIT License
 

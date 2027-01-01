@@ -7,7 +7,7 @@ Das Modpack aktualisiert sich bei jedem Spielstart selbst.
 
 Du brauchst den [Prism Launcher](https://prismlauncher.org/download/) und darin dein Minecraft-Konto.
 
-1. Lade [Sjau-Aettir-Prism.zip](https://github.com/MDietermann/sjau-aettir/raw/HEAD/Sjau-Aettir-Prism.zip) herunter. Nicht entpacken.
+1. Lade [Sjau-Aettir.zip](https://github.com/MDietermann/sjau-aettir/raw/HEAD/Sjau-Aettir.zip) herunter. Nicht entpacken.
 2. Klicke in Prism auf **Instanz hinzufügen**, dann auf **Importieren**, und wähle die Datei aus.
 3. Starte die Instanz. Beim ersten Mal werden ungefähr 740 MB geladen, das dauert ein paar Minuten.
 
@@ -25,5 +25,6 @@ Eigene Welten liegen in `saves`.
 - Selbst hinzugefügte Mods bleiben auch erhalten, können nach einem Update aber Probleme machen.
 - Nach einer neuen Version dauert es bis zu fünf Minuten, bis sie überall ankommt. Kommt in dieser Zeit eine
   Fehlermeldung, starte einfach etwas später noch einmal.
+- Ohne Internet erscheint ein Fenster. Mit **Continue without updating** startest du die vorhandene Version.
 
 Die verwendeten Mods und ihre Lizenzen stehen in [CREDITS.md](CREDITS.md).
