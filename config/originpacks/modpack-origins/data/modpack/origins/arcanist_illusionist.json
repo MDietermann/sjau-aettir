@@ -1,0 +1,10 @@
+{
+  "name": "Útgarðarefr (Trickster)",
+  "description": "The king of Utgard once showed Thor a cat, and it was the serpent that holds the world. You read that story as a manual. Your own trick is smaller but just as rude: they swing at you, and you are standing somewhere else, taking notes.\n\nYou can leave a decoy behind. Monsters attack it and leave you alone.",
+  "icon": "minecraft:ender_eye",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:illusion_decoy"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "magistuarmory:armet",
+       "magistuarmory:barbute",
+       "magistuarmory:bascinet",
+       "magistuarmory:brigandine_chestplate",
+       "magistuarmory:ceremonial_boots",
+       "magistuarmory:ceremonial_chestplate",
+       "magistuarmory:chainmail_boots",
+       "magistuarmory:chainmail_chestplate",
+       "magistuarmory:chainmail_helmet",
+       "magistuarmory:chainmail_leggings",
+       "magistuarmory:crusader_boots",
+       "magistuarmory:crusader_chestplate",
+       "magistuarmory:crusader_leggings",
+       "magistuarmory:cuirassier_boots",
+       "magistuarmory:cuirassier_chestplate",
+       "magistuarmory:cuirassier_helmet",
+       "magistuarmory:cuirassier_leggings",
+       "magistuarmory:face_helmet",
+       "magistuarmory:gambeson_boots",
+       "magistuarmory:gambeson_chestplate",
+       "magistuarmory:gothic_boots",
+       "magistuarmory:gothic_chestplate",
+       "magistuarmory:gothic_leggings",
+       "magistuarmory:grand_bascinet",
+       "magistuarmory:greathelm",
+       "magistuarmory:halfarmor_chestplate",
+       "magistuarmory:jousting_boots",
+       "magistuarmory:jousting_chestplate",
+       "magistuarmory:jousting_leggings",
+       "magistuarmory:kastenbrust_boots",
+       "magistuarmory:kastenbrust_chestplate",
+       "magistuarmory:kastenbrust_leggings",
+       "magistuarmory:kettlehat",
+       "magistuarmory:knight_boots",
+       "magistuarmory:knight_chestplate",
+       "magistuarmory:knight_leggings",
+       "magistuarmory:lamellar_boots",
+       "magistuarmory:lamellar_chestplate",
+       "magistuarmory:maximilian_boots",
+       "magistuarmory:maximilian_chestplate",
+       "magistuarmory:maximilian_helmet",
+       "magistuarmory:maximilian_leggings",
+       "magistuarmory:norman_helmet",
+       "magistuarmory:platemail_boots",
+       "magistuarmory:platemail_chestplate",
+       "magistuarmory:platemail_leggings",
+       "magistuarmory:rustedchainmail_boots",
+       "magistuarmory:rustedchainmail_chestplate",
+       "magistuarmory:rustedchainmail_helmet",
+       "magistuarmory:rustedchainmail_leggings",
+       "magistuarmory:rustedcrusader_boots",
+       "magistuarmory:rustedcrusader_chestplate",
+       "magistuarmory:rustedhalfarmor_chestplate",
+       "magistuarmory:rustednorman_helmet",
+       "magistuarmory:sallet",
+       "magistuarmory:stechhelm",
+       "magistuarmory:wingedhussar_chestplate",
+       "magistuarmory:xivcenturyknight_boots",
+       "magistuarmory:xivcenturyknight_chestplate",
+       "magistuarmory:xivcenturyknight_leggings"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r4",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:wilden_tribute"
+  },
+  "title": {
+   "translate": "Three Heads Fall"
+  },
+  "description": {
+   "translate": "Slay the wilden chimera"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

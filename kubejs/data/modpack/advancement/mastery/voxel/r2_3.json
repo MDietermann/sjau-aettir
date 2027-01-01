@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r1",
+ "display": {
+  "icon": {
+   "id": "minecraft:slime_block"
+  },
+  "title": {
+   "translate": "At Home in Pieces"
+  },
+  "description": {
+   "translate": "Spend an hour in swarm form"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

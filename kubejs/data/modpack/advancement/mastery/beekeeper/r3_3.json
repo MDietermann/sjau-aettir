@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/r2",
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_sword"
+  },
+  "title": {
+   "translate": "Stinging Help"
+  },
+  "description": {
+   "translate": "Let your bees kill 25 monsters"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "generalOptions": {
+    "enableModUpdateChatMessage": false
+  },
+  "soundOptions": {
+    "replaceThunderSounds": false
+  },
+  "blockEffects": {
+    "steamColumnEnabled": false,
+    "bubbleColumnEnabled": false,
+    "waterRippleStyle": "NONE"
+  },
+  "waterfallOptions": {
+    "enableWaterfalls": false,
+    "enableSounds": false,
+    "enableParticles": false,
+    "enableMist": false,
+    "enableFroth": false
+  },
+  "flameJetOptions": {
+    "enableFlameJets": false
+  },
+  "fireflyOptions": {
+    "enableFireflies": false
+  },
+  "entityEffects": {
+    "enableBowPull": false,
+    "enableBreathEffect": false,
+    "enablePlayerToolbarEffect": false,
+    "enableSwingEffect": false,
+    "enableBurningEffect": false,
+    "showCritWords": false
+  }
+}

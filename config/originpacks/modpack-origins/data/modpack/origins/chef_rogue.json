@@ -1,0 +1,10 @@
+{
+  "name": "Náttfari (Nightfarer)",
+  "description": "The best spice in the north is always locked in some other jarl's storehouse. You have visited most of them, always at night. You know which floorboards creak, how long a guard needs to finish a horn of mead, and how to be gone before the smell of cinnamon reaches the hall.\n\nYou can vanish for a few seconds. Monsters lose track of you until you strike.",
+  "icon": "minecraft:phantom_membrane",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:rogue_hide"
+  ]
+}

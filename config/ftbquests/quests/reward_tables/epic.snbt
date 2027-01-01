@@ -1,0 +1,81 @@
+{
+	id: "1CB1481758DEBEBE"
+	icon: {
+		id: "minecraft:gold_block"
+		count: 1
+	}
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			id: "19BED5ABEAEE2B67"
+			type: "item"
+			item: {
+				id: "apotheosis:arcane_sands"
+				count: 1
+			}
+			count: 2
+			weight: 10.0d
+		}
+		{
+			id: "55F591E0B7D586AD"
+			type: "item"
+			item: {
+				id: "minecraft:netherite_ingot"
+				count: 1
+			}
+			count: 1
+			weight: 8.0d
+		}
+		{
+			id: "0F43A2D3A3A0A181"
+			type: "item"
+			item: {
+				id: "minecraft:enchanted_golden_apple"
+				count: 1
+			}
+			count: 1
+			weight: 8.0d
+		}
+		{
+			id: "57CA90624698E5A7"
+			type: "item"
+			item: {
+				id: "minecraft:diamond"
+				count: 1
+			}
+			count: 12
+			weight: 6.0d
+		}
+		{
+			id: "0483518C7C8D7DA7"
+			type: "item"
+			item: {
+				id: "apotheosis:sigil_of_socketing"
+				count: 1
+			}
+			count: 3
+			weight: 6.0d
+		}
+		{
+			id: "04867B0A730D5D87"
+			type: "item"
+			item: {
+				id: "simplyswords:runefused_gem"
+				count: 1
+			}
+			count: 3
+			weight: 5.0d
+		}
+		{
+			id: "13F4EB8C3F44EF8A"
+			type: "item"
+			item: {
+				id: "minecraft:totem_of_undying"
+				count: 1
+			}
+			count: 1
+			weight: 4.0d
+		}
+	]
+}

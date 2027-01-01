@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r1",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:magebloom"
+  },
+  "title": {
+   "translate": "Blue Fields"
+  },
+  "description": {
+   "translate": "Get magebloom seeds"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

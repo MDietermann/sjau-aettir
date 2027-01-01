@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:world_bend",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Bend the World"
+  },
+  "description": {
+    "translate": "Press P to use what you have learned: banish a monster, or let the frost, the fire or the emptiness between the worlds in. Sneak and press P to choose."
+  }
+}

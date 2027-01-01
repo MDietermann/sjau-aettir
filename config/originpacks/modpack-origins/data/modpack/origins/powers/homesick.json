@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "minecraft:generic.luck",
+  "amount": 0,
+  "operation": "add_value",
+  "name": {
+    "translate": "Weakness: Homesick"
+  },
+  "description": {
+    "translate": "You deal 15% less damage in the Nether and the End, far from good soil."
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r3",
+ "display": {
+  "icon": {
+   "id": "botania:enchanter"
+  },
+  "title": {
+   "translate": "Words in Flowers"
+  },
+  "description": {
+   "translate": "Build a mana enchanter"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

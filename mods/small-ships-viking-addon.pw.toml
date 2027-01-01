@@ -1,0 +1,12 @@
+name = "smallships_viking_addon-1.0.1-neoforge-1.21.1.jar"
+filename = "smallships_viking_addon-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mhNU1iPX/versions/iymXVKli/smallships_viking_addon-1.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "059a482057e692f901108c9d8e17dac91206f53f2b28fa7df906be7a8db4ee6b946d4e936c32cc4bea2ddf9859fcd9b4aaba2493c79c074b29e81ed5fe8f7626"
+
+[update.modrinth]
+mod-id = "mhNU1iPX"
+version = "iymXVKli"

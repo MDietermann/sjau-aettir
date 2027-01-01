@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:rogue_hide",
+  "cooldown_ticks": 1,
+  "name": {
+    "translate": "Gone"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to vanish for 6 seconds. Monsters lose track of you until you strike. Ready again 12 seconds after you reappear."
+  }
+}

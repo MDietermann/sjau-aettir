@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r1",
+ "display": {
+  "icon": {
+   "id": "create:mechanical_mixer"
+  },
+  "title": {
+   "translate": "Stirred by Iron"
+  },
+  "description": {
+   "translate": "Mix something in a mechanical mixer"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

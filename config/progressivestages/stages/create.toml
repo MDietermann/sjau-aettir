@@ -1,0 +1,30 @@
+# Create belongs to the Tinkerer. kubejs/server_scripts/origin_stages.js grants
+# and removes this stage, so it needs no triggers.
+[stage]
+id = "modpack:create"
+display_name = "Create"
+description = "Only the Dvergasmiðr (Dwarven Smith) can use Create."
+icon = "create:wrench"
+# Personal, so an FTB Teams party with a Tinkerer in it does not share Create.
+team_stage = false
+hidden = true
+
+[items]
+locked = ["mod:create"]
+
+[blocks]
+locked = ["mod:create"]
+
+# Also covers crafting outside a crafting table, such as in a backpack or storage terminal.
+[recipes]
+locked_ids = ["mod:create"]
+
+# Everyone may carry and trade Create items. Using, placing and crafting stay locked.
+[enforcement]
+block_item_pickup = false
+block_item_inventory = false
+allowed_hotbar = ["create"]
+allowed_mouse_pickup = ["create"]
+
+[display]
+display_as_unknown_item = false

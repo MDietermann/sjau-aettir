@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/r1",
+ "display": {
+  "icon": {
+   "id": "minecraft:bee_nest"
+  },
+  "title": {
+   "translate": "Ten Voices"
+  },
+  "description": {
+   "translate": "Put 10 kinds of bees into your bee bag"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

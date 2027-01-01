@@ -1,0 +1,8 @@
+name = "createcinematic-2.1.0.jar"
+filename = "createcinematic-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9676/947/createcinematic-2.1.0.jar"
+hash-format = "sha512"
+hash = "ffffa26ce7992a8fa3f7104b563a1a17b1e7fa66f730c07c5477e3a86b6319331f03c643eaae41f5170506949aaf93ca99dcd7f24624e43f4892a64b3c7ead53"

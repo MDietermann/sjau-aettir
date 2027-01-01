@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:cleric_heal",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Healing Hands"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to heal yourself and every friend within 6 blocks by 3 hearts. Undead monsters in the circle burn instead. Ready again after 15 seconds."
+  }
+}

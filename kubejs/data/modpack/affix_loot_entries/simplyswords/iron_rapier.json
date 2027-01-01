@@ -1,0 +1,15 @@
+{
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "count": 1,
+    "id": "simplyswords:iron_rapier"
+  },
+  "weights": {
+    "haven": {
+      "weight": 6
+    },
+    "frontier": {
+      "weight": 6
+    }
+  }
+}

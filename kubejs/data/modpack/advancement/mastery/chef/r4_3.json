@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r3",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:steak_and_potatoes"
+  },
+  "title": {
+   "translate": "Twenty Plates"
+  },
+  "description": {
+   "translate": "Eat 20 different meals of your craft"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

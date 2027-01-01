@@ -1,0 +1,22 @@
+{
+  "type": "neoorigins:entity_model",
+  "entity_type": "minecraft:wolf",
+  "nbt": {
+    "variant": "minecraft:black"
+  },
+  "hitbox": false,
+  "render_held_item": false,
+  "condition": {
+    "type": "neoorigins:scoreboard",
+    "objective": "modpack.form",
+    "comparison": "==",
+    "compare_to": 1
+  },
+  "hidden": true,
+  "name": {
+    "translate": "Wolf Form"
+  },
+  "description": {
+    "text": ""
+  }
+}

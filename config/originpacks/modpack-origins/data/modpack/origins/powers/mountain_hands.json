@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "minecraft:player.block_break_speed",
+  "amount": 0.2,
+  "operation": "add_multiplied_base",
+  "name": {
+    "translate": "Mountain Hands"
+  },
+  "description": {
+    "translate": "You mine 20% faster."
+  }
+}

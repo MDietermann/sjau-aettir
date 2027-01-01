@@ -1,0 +1,45 @@
+# Farmer's Delight belongs to the Chef. kubejs/server_scripts/origin_stages.js grants
+# and removes this stage, so it needs no triggers.
+[stage]
+id = "modpack:farmersdelight"
+display_name = "Farmer's Delight"
+description = "Only the Arinvörðr (Hearthkeeper) can use Farmer's Delight."
+icon = "farmersdelight:cooking_pot"
+# Personal, so an FTB Teams party with a Chef in it does not share Farmer's Delight.
+team_stage = false
+hidden = true
+
+[items]
+locked = ["mod:farmersdelight"]
+
+[blocks]
+locked = ["mod:farmersdelight"]
+# Everyone may put down and eat finished dishes. Only the Chef can make them.
+always_unlocked = [
+  "farmersdelight:apple_pie",
+  "farmersdelight:chocolate_pie",
+  "farmersdelight:pumpkin_pie",
+  "farmersdelight:sweet_berry_cheesecake",
+  "farmersdelight:roast_chicken_block",
+  "farmersdelight:stuffed_pumpkin_block",
+  "farmersdelight:honey_glazed_ham_block",
+  "farmersdelight:shepherds_pie_block",
+  "farmersdelight:gleaming_salad_block",
+  "farmersdelight:rice_roll_medley_block",
+]
+
+# Covers recipes that turn Farmer's Delight items into vanilla ones.
+[recipes]
+locked_ids = ["mod:farmersdelight"]
+
+# Everyone may carry and trade Farmer's Delight items. Using, placing and crafting stay locked.
+[enforcement]
+block_item_pickup = false
+block_item_inventory = false
+allowed_hotbar = ["farmersdelight"]
+allowed_mouse_pickup = ["farmersdelight"]
+# Finished food, listed in kubejs/data/modpack/tags/item/chef_food.json.
+allowed_use = ["#modpack:chef_food"]
+
+[display]
+display_as_unknown_item = false

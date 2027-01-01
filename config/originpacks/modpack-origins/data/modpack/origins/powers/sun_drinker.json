@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "minecraft:generic.luck",
+  "amount": 0,
+  "operation": "add_value",
+  "name": {
+    "translate": "Sun Drinker"
+  },
+  "description": {
+    "translate": "You heal slowly in daylight under the open sky."
+  }
+}

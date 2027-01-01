@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r1",
+ "display": {
+  "icon": {
+   "id": "create:mechanical_press"
+  },
+  "title": {
+   "translate": "Flat as Bread"
+  },
+  "description": {
+   "translate": "Press a sheet in a mechanical press"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

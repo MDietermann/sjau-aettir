@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:world_jump",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "World Key"
+  },
+  "description": {
+    "translate": "Press O to fall apart and wake up on your own island in Ginnungagap, and again to come back. Sneak and press O for your worlds, rifts, island and guests."
+  }
+}

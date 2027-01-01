@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r2",
+ "display": {
+  "icon": {
+   "id": "minecraft:golden_helmet"
+  },
+  "title": {
+   "translate": "Rank 3: Master"
+  },
+  "description": {
+   "translate": "Do two of the three tasks. Then you can use 32 origin points and 60 class points. It unlocks your ultimate (C)."
+  },
+  "frame": "challenge",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

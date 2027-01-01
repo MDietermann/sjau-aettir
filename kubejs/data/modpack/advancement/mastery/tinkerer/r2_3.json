@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r1",
+ "display": {
+  "icon": {
+   "id": "create:encased_fan"
+  },
+  "title": {
+   "translate": "Bellows of the Forge"
+  },
+  "description": {
+   "translate": "Process items in the wind of an encased fan"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

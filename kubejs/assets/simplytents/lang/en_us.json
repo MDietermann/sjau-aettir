@@ -1,0 +1,6 @@
+{
+ "block.simplytents.tent_roof_block": "Tent",
+ "block.simplytents.my_geo_block": "Tent",
+ "block.simplytents.canvas_wall_dummy_block": "Canvas Wall",
+ "block.simplytents.zip_canvas_wall_dummy_block": "Canvas Wall"
+}

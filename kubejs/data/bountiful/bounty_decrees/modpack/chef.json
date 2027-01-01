@@ -1,0 +1,10 @@
+{
+  "linkedProfessions": [],
+  "objectives": [
+    "chef_objs"
+  ],
+  "rewards": [
+    "guild_rews",
+    "_all_rews"
+  ]
+}

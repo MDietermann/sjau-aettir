@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/root",
+ "display": {
+  "icon": {
+   "id": "botania:pure_daisy"
+  },
+  "title": {
+   "translate": "Flowers that Work"
+  },
+  "description": {
+   "translate": "Make a flower that uses mana"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "minecraft:generic.fall_damage_multiplier",
+  "amount": -0.5,
+  "operation": "add_multiplied_total",
+  "name": {
+    "translate": "Light Pieces"
+  },
+  "description": {
+    "translate": "You take half as much fall damage."
+  }
+}

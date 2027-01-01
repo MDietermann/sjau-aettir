@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r1",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:rich_soil"
+  },
+  "title": {
+   "translate": "Good Black Earth"
+  },
+  "description": {
+   "translate": "Get rich soil from organic compost"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

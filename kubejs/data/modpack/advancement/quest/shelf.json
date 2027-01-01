@@ -1,0 +1,23 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "apothic_enchanting:blazing_hellshelf",
+       "apothic_enchanting:crystal_seashelf",
+       "apothic_enchanting:glowing_hellshelf",
+       "apothic_enchanting:heart_seashelf",
+       "apothic_enchanting:hellshelf",
+       "apothic_enchanting:infused_hellshelf",
+       "apothic_enchanting:infused_seashelf",
+       "apothic_enchanting:seashelf"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

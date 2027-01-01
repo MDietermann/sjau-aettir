@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:illusion_decoy",
+  "cooldown_ticks": 1,
+  "name": {
+    "translate": "The Other You"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to leave a copy of yourself behind for 6 seconds. Monsters within 12 blocks go for the copy and ignore you, except those you hit. Ready again 12 seconds after it fades."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Berserkr (Berserker)",
+  "description": "The sagas say that Odin's berserkers bit their shields and felt neither fire nor iron. Anyone who has worked a kitchen at full heat knows the feeling. The noise fades, the hands move on their own, and the gods help whoever stands between you and the hearth. Most cooks learn to calm down. You learned to bring it with you.\n\nYou can fly into a rage. You hit harder and run faster, but blows hurt you more.",
+  "icon": "minecraft:iron_axe",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:berserk_rage"
+  ]
+}

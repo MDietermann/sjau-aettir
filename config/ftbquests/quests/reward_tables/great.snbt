@@ -1,0 +1,91 @@
+{
+	id: "6729AEAF793EED55"
+	icon: {
+		id: "minecraft:ender_chest"
+		count: 1
+	}
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "7F61579BEF3FCC02"
+			type: "item"
+			item: {
+				id: "apotheosis:luminous_crystal_shard"
+				count: 1
+			}
+			count: 3
+			weight: 10.0d
+		}
+		{
+			id: "5508EFC1A654E666"
+			type: "item"
+			item: {
+				id: "apotheosis:sigil_of_socketing"
+				count: 1
+			}
+			count: 1
+			weight: 8.0d
+		}
+		{
+			id: "698CF21E122A8E61"
+			type: "item"
+			item: {
+				id: "minecraft:diamond"
+				count: 1
+			}
+			count: 5
+			weight: 8.0d
+		}
+		{
+			id: "6A43030C1D81277C"
+			type: "item"
+			item: {
+				id: "simplyswords:runefused_gem"
+				count: 1
+			}
+			count: 1
+			weight: 6.0d
+		}
+		{
+			id: "26EC8E4CC1793127"
+			type: "item"
+			item: {
+				id: "minecraft:golden_apple"
+				count: 1
+			}
+			count: 5
+			weight: 6.0d
+		}
+		{
+			id: "75C4F9B26DF2F021"
+			type: "item"
+			item: {
+				id: "apotheosis:sigil_of_withdrawal"
+				count: 1
+			}
+			count: 2
+			weight: 5.0d
+		}
+		{
+			id: "188CF0932A0A8F6B"
+			type: "item"
+			item: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+				count: 1
+			}
+			count: 1
+			weight: 5.0d
+		}
+		{
+			id: "6B5D0480D26A7521"
+			type: "item"
+			item: {
+				id: "minecraft:netherite_scrap"
+				count: 1
+			}
+			count: 2
+			weight: 4.0d
+		}
+	]
+}

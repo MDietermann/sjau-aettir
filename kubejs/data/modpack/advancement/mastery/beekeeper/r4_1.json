@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/r3",
+ "display": {
+  "icon": {
+   "id": "productivebees:gene_bottle"
+  },
+  "title": {
+   "translate": "Old Bloodline"
+  },
+  "description": {
+   "translate": "Own 8 genes of the best grade"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

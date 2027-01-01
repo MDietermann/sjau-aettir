@@ -1,0 +1,26 @@
+{
+  "content": {
+    "minecraft_pillager": {
+      "type": "entity",
+      "content": "minecraft:pillager",
+      "amount": {
+        "min": 5,
+        "max": 15
+      },
+      "unitWorth": 450,
+      "rarity": "COMMON",
+      "timeMult": 6.0
+    },
+    "minecraft_vindicator": {
+      "type": "entity",
+      "content": "minecraft:vindicator",
+      "amount": {
+        "min": 5,
+        "max": 10
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    }
+  }
+}

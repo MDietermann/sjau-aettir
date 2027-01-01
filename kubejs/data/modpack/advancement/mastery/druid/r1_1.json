@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/root",
+ "display": {
+  "icon": {
+   "id": "botania:endoflame"
+  },
+  "title": {
+   "translate": "Flowers that Give"
+  },
+  "description": {
+   "translate": "Make a flower that generates mana"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

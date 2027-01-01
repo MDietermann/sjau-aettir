@@ -1,0 +1,10 @@
+Sound mods that are bundled in this pack because they can't be linked from Modrinth:
+
+Atmosfera 1.0.2 for NeoForge 1.21.1, ported by Leclowndu93150, original by Haven-King and contributors
+  https://www.curseforge.com/minecraft/mc-mods/atmosfera-neo (MIT / Apache 2.0), unmodified
+
+Immersive Thunder 1.3.0 by netcatgirl, https://modrinth.com/mod/immersivethunder (MIT, licence inside the jar)
+  The author's NeoForge 1.21.5 build with only the version requirement changed, so it also loads on 1.21.1.
+
+Pack Sounds 1.0.0, written for this pack (MIT). It does what Armor Impact Sounds and Item Landing Sound do;
+  neither has a NeoForge 1.21.1 version. It contains no code or sounds from them.

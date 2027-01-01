@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "title": {
+    "translate": "Mjaðarvörðr (Meadkeeper)"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "productivebees:bee_cage"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/husbandry.png",
+  "starting_points": 1
+}

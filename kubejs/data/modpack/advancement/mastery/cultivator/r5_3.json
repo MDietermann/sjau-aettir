@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r4",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:master_infusion_crystal"
+  },
+  "title": {
+   "translate": "Crystal without Wear"
+  },
+  "description": {
+   "translate": "Make a master infusion crystal"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

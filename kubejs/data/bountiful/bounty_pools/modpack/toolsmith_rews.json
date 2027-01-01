@@ -1,0 +1,124 @@
+{
+  "content": {
+    "simplyswords_iron_longsword": {
+      "type": "item",
+      "content": "simplyswords:iron_longsword",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON"
+    },
+    "simplyswords_iron_katana": {
+      "type": "item",
+      "content": "simplyswords:iron_katana",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON"
+    },
+    "simplyswords_iron_rapier": {
+      "type": "item",
+      "content": "simplyswords:iron_rapier",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON"
+    },
+    "simplyswords_iron_spear": {
+      "type": "item",
+      "content": "simplyswords:iron_spear",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON"
+    },
+    "simplyswords_iron_glaive": {
+      "type": "item",
+      "content": "simplyswords:iron_glaive",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON"
+    },
+    "simplyswords_iron_claymore": {
+      "type": "item",
+      "content": "simplyswords:iron_claymore",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON"
+    },
+    "simplyswords_diamond_longsword": {
+      "type": "item",
+      "content": "simplyswords:diamond_longsword",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 9000,
+      "rarity": "EPIC"
+    },
+    "simplyswords_diamond_katana": {
+      "type": "item",
+      "content": "simplyswords:diamond_katana",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 9000,
+      "rarity": "EPIC"
+    },
+    "simplyswords_diamond_rapier": {
+      "type": "item",
+      "content": "simplyswords:diamond_rapier",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 9000,
+      "rarity": "EPIC"
+    },
+    "simplyswords_diamond_spear": {
+      "type": "item",
+      "content": "simplyswords:diamond_spear",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 9000,
+      "rarity": "EPIC"
+    },
+    "simplyswords_diamond_glaive": {
+      "type": "item",
+      "content": "simplyswords:diamond_glaive",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 9000,
+      "rarity": "EPIC"
+    },
+    "simplyswords_diamond_claymore": {
+      "type": "item",
+      "content": "simplyswords:diamond_claymore",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 9000,
+      "rarity": "EPIC"
+    }
+  }
+}

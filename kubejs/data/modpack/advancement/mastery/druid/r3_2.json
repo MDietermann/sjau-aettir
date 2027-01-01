@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r2",
+ "display": {
+  "icon": {
+   "id": "botania:brewery"
+  },
+  "title": {
+   "translate": "Brewed from Petals"
+  },
+  "description": {
+   "translate": "Make a brew in a botanical brewery"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

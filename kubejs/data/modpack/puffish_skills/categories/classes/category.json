@@ -1,0 +1,28 @@
+{
+  "unlocked_by_default": false,
+  "title": {
+    "translate": "Yggdrasill (Class Tree)"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "exclusive_root": true,
+  "starting_points": 1,
+  "colors": {
+    "connections": {
+      "excluded": {
+        "fill": "#00000000",
+        "stroke": "#00000000"
+      }
+    }
+  },
+  "background": {
+    "texture": "modpack:textures/gui/class_tree.png",
+    "width": 1840,
+    "height": 1840,
+    "position": "none"
+  }
+}

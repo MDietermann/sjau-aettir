@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r3",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:supremium_scythe"
+  },
+  "title": {
+   "translate": "Harvest without End"
+  },
+  "description": {
+   "translate": "Harvest 1500 ripe mystical crops"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

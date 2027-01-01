@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r1",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:beef_stew"
+  },
+  "title": {
+   "translate": "Ten Plates"
+  },
+  "description": {
+   "translate": "Eat 10 different meals of your craft"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

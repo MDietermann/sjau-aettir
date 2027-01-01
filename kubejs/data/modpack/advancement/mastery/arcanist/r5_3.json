@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r4",
+ "display": {
+  "icon": {
+   "id": "minecraft:enchanting_table"
+  },
+  "title": {
+   "translate": "Fifty Glyphs"
+  },
+  "description": {
+   "translate": "Learn 50 glyphs"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

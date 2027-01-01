@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r2",
+ "display": {
+  "icon": {
+   "id": "botania:terrasteel_ingot"
+  },
+  "title": {
+   "translate": "Steel from the Soil"
+  },
+  "description": {
+   "translate": "Make terrasteel"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

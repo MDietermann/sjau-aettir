@@ -1,0 +1,20 @@
+{
+  "type": "neoorigins:starting_equipment",
+  "grant_id": "modpack_druid_toolkit",
+  "stacks": [
+    {
+      "item": "botania:lexicon",
+      "count": 1
+    },
+    {
+      "item": "botania:fertilizer",
+      "count": 8
+    }
+  ],
+  "name": {
+    "translate": "The Green Book"
+  },
+  "description": {
+    "translate": "Its pages smell of rain. You start with the Lexica Botania and 8 floral fertilizer."
+  }
+}

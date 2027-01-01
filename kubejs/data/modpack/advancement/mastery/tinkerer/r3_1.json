@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r2",
+ "display": {
+  "icon": {
+   "id": "create:brass_casing"
+  },
+  "title": {
+   "translate": "Golden Age"
+  },
+  "description": {
+   "translate": "Make a brass casing"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

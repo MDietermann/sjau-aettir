@@ -1,0 +1,10 @@
+{
+  "name": "Einheri (Einherjar)",
+  "description": "In Odin's hall the chosen fall every evening and rise every morning, like barley. You know that rhythm. Whatever you cut down leaves something behind, and you gather it the way your people gather everything, until it is ripe.\n\nYour kills charge you with essence, and you can let it out in one blast.",
+  "icon": "minecraft:wheat_seeds",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:essence_burst"
+  ]
+}

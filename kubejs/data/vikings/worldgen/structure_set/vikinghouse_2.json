@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "vikings:vikinghouse_2",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 60,
+  "separation": 40,
+  "salt": 1887232897,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  }
+ }
+}

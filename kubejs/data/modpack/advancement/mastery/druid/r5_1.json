@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r4",
+ "display": {
+  "icon": {
+   "id": "botania:life_essence"
+  },
+  "title": {
+   "translate": "Guardian of Gaia"
+  },
+  "description": {
+   "translate": "Slay a gaia guardian"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

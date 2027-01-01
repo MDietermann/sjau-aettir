@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r2",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:tinkering_table"
+  },
+  "title": {
+   "translate": "Tools that Grow"
+  },
+  "description": {
+   "translate": "Make a tinkering table"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

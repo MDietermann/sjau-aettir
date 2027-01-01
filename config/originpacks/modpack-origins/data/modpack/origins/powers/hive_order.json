@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:hive_order",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Orders to the Swarm"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to send out the bees in the first row of your bee bag (O). Look at a monster and they attack it. Look at none and they circle you and sting whatever comes close. Press again to give a new order. Their genes decide how hard they sting and how long they stay out. Ready again 12 seconds after the last one is home."
+  }
+}

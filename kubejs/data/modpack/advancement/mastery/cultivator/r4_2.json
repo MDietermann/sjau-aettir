@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r3",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:supremium_essence"
+  },
+  "title": {
+   "translate": "Fifth Essence"
+  },
+  "description": {
+   "translate": "Make supremium essence"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

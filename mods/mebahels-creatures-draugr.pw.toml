@@ -1,0 +1,12 @@
+name = "mebahel-creatures-draugr-4.0.0-neoforge-1.21.1.jar"
+filename = "mebahel-creatures-draugr-4.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JGgAstX9/versions/iThBCXme/mebahel-creatures-draugr-4.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "5b2a6f9aefe0e0740b594d56c34be313894938444e539b8aa32a9b7f8eb6caa01a3096834d764f7e905364b67b5d48ef5755046cf30f37996b024bb5827c0500"
+
+[update.modrinth]
+mod-id = "JGgAstX9"
+version = "iThBCXme"

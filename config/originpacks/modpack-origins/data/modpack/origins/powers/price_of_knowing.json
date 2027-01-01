@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "minecraft:generic.max_health",
+  "amount": -4,
+  "operation": "add_value",
+  "name": {
+    "translate": "Weakness: The Price of Knowing"
+  },
+  "description": {
+    "translate": "You have 2 hearts fewer."
+  }
+}

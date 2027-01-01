@@ -1,0 +1,12 @@
+name = "disrobe-sounds-1.0.3+1.21.1+neoforge.jar"
+filename = "disrobe-sounds-1.0.3+1.21.1+neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/y8yfAwML/versions/Pd2xb5fq/disrobe-sounds-1.0.3%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "0dab2bd8a20580d522eef28a4ba03afb416f0a25f8ef8cc4f364ae12b56c20d2c760d8344b8c2371c1965e2b66d08a8f7372a3012fd77a09c3ee6f7c5645fe82"
+
+[update.modrinth]
+mod-id = "y8yfAwML"
+version = "Pd2xb5fq"

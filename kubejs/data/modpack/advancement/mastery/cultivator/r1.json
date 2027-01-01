@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:leather_helmet"
+  },
+  "title": {
+   "translate": "Rank 1: Apprentice"
+  },
+  "description": {
+   "translate": "Do two of the three tasks. Then you can use 16 origin points and 30 class points. It unlocks your second ability (X)."
+  },
+  "frame": "challenge",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

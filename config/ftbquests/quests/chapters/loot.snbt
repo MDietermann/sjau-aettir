@@ -1,0 +1,866 @@
+{
+	id: "44A51C83909B0203"
+	filename: "loot"
+	group: "4886C7855E6788F4"
+	order_index: 2
+	icon: {
+		id: "simplyswords:runefused_gem"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "363C04E83F916DF6"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "5A6F2C44DF9B63AE"
+					type: "advancement"
+					advancement: "apotheosis:progression/haven"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "788BF97DBBE88C7C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "08A0DE798A549765"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "5DCB4A89BAAB56A4"
+			x: 1.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"363C04E83F916DF6"
+			]
+			tasks: [
+				{
+					id: "2FA5F26C3EE30B42"
+					type: "advancement"
+					advancement: "apotheosis:progression/frontier"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08F8EBDFF9A89209"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "07165A690ED32B9D"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3ECFE6DFB6D48F0C"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"5DCB4A89BAAB56A4"
+			]
+			tasks: [
+				{
+					id: "35E588EB45F2CBBB"
+					type: "advancement"
+					advancement: "apotheosis:progression/ascent"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4175CA793C8C6469"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "62847FD65B6C3B13"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "51D6C747065F26C7"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "4913565438E6C285"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"3ECFE6DFB6D48F0C"
+			]
+			tasks: [
+				{
+					id: "741DF26FF2D8E80F"
+					type: "advancement"
+					advancement: "apotheosis:progression/summit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3B7B6F96CEEB9501"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2AE47821921A9CF8"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4A60A24D2D2BF3EC"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "75EC59D78D922E36"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"4913565438E6C285"
+			]
+			tasks: [
+				{
+					id: "7EB4B444326C7D4B"
+					type: "advancement"
+					advancement: "apotheosis:progression/pinnacle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1AA74FED047EBC52"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "0CC4A04AAC4D2E0E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7F223AFCBA24A7BF"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "23716BD2200E34EC"
+			x: 1.5d
+			y: 1.5d
+			icon: {
+				id: "apotheosis:salvaging_table"
+				count: 1
+			}
+			dependencies: [
+				"363C04E83F916DF6"
+			]
+			tasks: [
+				{
+					id: "06689DFEEC027739"
+					type: "item"
+					item: {
+						id: "apotheosis:salvaging_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DD13E9AD3BCE3C0"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "50C4A8E197B5A991"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "18CEC5D72D42BB91"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "apotheosis:simple_reforging_table"
+				count: 1
+			}
+			dependencies: [
+				"23716BD2200E34EC"
+			]
+			tasks: [
+				{
+					id: "69A489651636C16A"
+					type: "item"
+					item: {
+						id: "apotheosis:simple_reforging_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "359F580EC74A7658"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "52953DD0895C2DEF"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6E54A516C9C5E55B"
+			x: 4.5d
+			y: 1.5d
+			icon: {
+				id: "apotheosis:gem"
+				count: 1
+			}
+			dependencies: [
+				"18CEC5D72D42BB91"
+			]
+			tasks: [
+				{
+					id: "281E4D5FE86A8FFE"
+					type: "item"
+					item: {
+						id: "apotheosis:gem"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "31D6F41A00CD9625"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "50BEC2C0F59CE406"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3B91B7988376C4F8"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				id: "apotheosis:gem_cutting_table"
+				count: 1
+			}
+			dependencies: [
+				"6E54A516C9C5E55B"
+			]
+			tasks: [
+				{
+					id: "5705A240AC57312F"
+					type: "item"
+					item: {
+						id: "apotheosis:gem_cutting_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5E79059A14336863"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2482663074A0C884"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "30781013833ACE5C"
+			x: 1.5d
+			y: -1.5d
+			icon: {
+				id: "simplyswords:runefused_gem"
+				count: 1
+			}
+			dependencies: [
+				"363C04E83F916DF6"
+			]
+			tasks: [
+				{
+					id: "797BD4F75D5C6C83"
+					type: "item"
+					item: {
+						id: "simplyswords:runefused_gem"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2E4BBF69613E4C36"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "04A12BCF4C5BBB5F"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "621031E4FD36901B"
+			x: 3.0d
+			y: -1.5d
+			icon: {
+				id: "simplyswords:mjolnir"
+				count: 1
+			}
+			dependencies: [
+				"30781013833ACE5C"
+			]
+			tasks: [
+				{
+					id: "68DB8CF926A6D8ED"
+					type: "advancement"
+					advancement: "modpack:quest/unique"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7D985CC37F3E0AFE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0ECF4CC5C5AD41BB"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "55F3280059331390"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "170ADBFA83356E67"
+			x: 4.5d
+			y: -1.5d
+			icon: {
+				id: "nordic_structures:tyrfingr"
+				count: 1
+			}
+			dependencies: [
+				"621031E4FD36901B"
+			]
+			tasks: [
+				{
+					id: "1F8CE2027DC939FE"
+					type: "advancement"
+					advancement: "nordic_structures:tyfingroathswearadvancement"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3DBABE87435C8D5C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6AC14CA5A1681E15"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "492DACC0DC9164BB"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "54ED24950EAEB813"
+			x: 1.5d
+			y: 3.0d
+			icon: {
+				id: "magistuarmory:kettlehat"
+				count: 1
+			}
+			dependencies: [
+				"363C04E83F916DF6"
+			]
+			tasks: [
+				{
+					id: "182E0312A2E2F027"
+					type: "advancement"
+					advancement: "modpack:quest/knight"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "612206B288F0D05B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "05D8A4827CDB733F"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "4018064FDA60BEC8"
+			x: 3.0d
+			y: 3.0d
+			icon: {
+				id: "nordic_structures:urdariteingot"
+				count: 1
+			}
+			dependencies: [
+				"54ED24950EAEB813"
+			]
+			tasks: [
+				{
+					id: "08DCF961F17650F0"
+					type: "advancement"
+					advancement: "nordic_structures:urdariteadvancement"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "721E024E5B6D64E9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "335801088BD12813"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6E32FA1B8B481AA9"
+			x: 4.5d
+			y: 3.0d
+			icon: {
+				id: "artifacts:lucky_scarf"
+				count: 1
+			}
+			dependencies: [
+				"4018064FDA60BEC8"
+			]
+			tasks: [
+				{
+					id: "7F291FFDA6C7FD5A"
+					type: "advancement"
+					advancement: "artifacts:amateur_archaeologist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "09BD2E34711B1002"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6FB5BA296262FE9A"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6557903D0FB55D71"
+			x: 6.0d
+			y: 3.0d
+			icon: {
+				id: "minecraft:chest"
+				count: 1
+			}
+			dependencies: [
+				"6E32FA1B8B481AA9"
+			]
+			tasks: [
+				{
+					id: "0CB7D62B7B517A6A"
+					type: "advancement"
+					advancement: "artifacts:chest_slayer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "27D0731FA0DC793D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "0A4AA4A875E04BD1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "6543A05831AB5C91"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "2454CF594C9EC0CC"
+			x: 1.5d
+			y: -3.0d
+			icon: {
+				id: "minecraft:chest"
+				count: 1
+			}
+			dependencies: [
+				"363C04E83F916DF6"
+			]
+			tasks: [
+				{
+					id: "178938486D331B2C"
+					type: "advancement"
+					advancement: "lootr:10loot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1A12DDFD83302E57"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "65F457D50B3BE236"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "4774198F606F308A"
+			x: 3.0d
+			y: -3.0d
+			icon: {
+				id: "minecraft:gold_block"
+				count: 1
+			}
+			dependencies: [
+				"2454CF594C9EC0CC"
+			]
+			tasks: [
+				{
+					id: "3BFDC1831BB970C4"
+					type: "advancement"
+					advancement: "lootr:50loot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0C7D9637220601C6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6398D4397FF3C0A9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "6BA6000EC4D0FBF0"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "59258898600EBD30"
+			x: 1.5d
+			y: 4.5d
+			icon: {
+				id: "minecraft:enchanting_table"
+				count: 1
+			}
+			dependencies: [
+				"363C04E83F916DF6"
+			]
+			tasks: [
+				{
+					id: "79D6137D84105A08"
+					type: "advancement"
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5523859EE82974FE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "367CD1AB9BB2569D"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "2CF3045D77D98671"
+			x: 3.0d
+			y: 4.5d
+			icon: {
+				id: "apothic_enchanting:hellshelf"
+				count: 1
+			}
+			dependencies: [
+				"59258898600EBD30"
+			]
+			tasks: [
+				{
+					id: "7852C513BC7DBC0C"
+					type: "advancement"
+					advancement: "modpack:quest/shelf"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "532EB7EA3102DCFA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6ED3361E539B9C6F"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "506940E8946EC6FA"
+			x: 4.5d
+			y: 4.5d
+			icon: {
+				id: "minecraft:enchanted_book"
+				count: 1
+			}
+			dependencies: [
+				"2CF3045D77D98671"
+			]
+			tasks: [
+				{
+					id: "32AD2F6A20B2EACB"
+					type: "advancement"
+					advancement: "apothic_enchanting:60ench"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "102D8EBA617753E2"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6583AE88019CFD61"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1AB5D50393A3B468"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "2D04870A90819611"
+			x: 6.0d
+			y: 4.5d
+			icon: {
+				id: "minecraft:enchanted_book"
+				count: 1
+			}
+			dependencies: [
+				"506940E8946EC6FA"
+			]
+			tasks: [
+				{
+					id: "2C9DD77B85666263"
+					type: "advancement"
+					advancement: "apothic_enchanting:100ench"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2FF293B49BA308E2"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "1EF1A5C5B68C9962"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0F30F97D177BF34D"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+	]
+}

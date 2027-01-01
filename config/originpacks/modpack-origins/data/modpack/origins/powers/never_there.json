@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "apothic_attributes:dodge_chance",
+  "amount": 0.1,
+  "operation": "add_value",
+  "name": {
+    "translate": "Never Quite There"
+  },
+  "description": {
+    "translate": "You have a 10% chance to dodge an attack."
+  }
+}

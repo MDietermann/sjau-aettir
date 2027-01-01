@@ -1,0 +1,14 @@
+# Only settings that differ from the mod's own; the game adds the rest.
+["Tent Settings"]
+	# Packing takes everything inside along, so only the player who pitched a tent may do it.
+	restrictPickup = true
+
+[Packing]
+	# Old tents from before version 3 never existed here; no need to search every chunk for them.
+	legacyTentConversion = false
+
+["Container Limits"]
+	# A packed tent is one item. Too many full chests in it could make the server drop the player's connection.
+	maxContainersPerTent = 12
+	# No tents inside a tent's chests inside another tent.
+	allowTentsInContainers = false

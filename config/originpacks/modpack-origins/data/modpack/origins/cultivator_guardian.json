@@ -1,0 +1,10 @@
+{
+  "name": "Húskarl (Huscarl)",
+  "description": "You have stood in a field in front of a boar with nothing but a gate and an opinion. Trolls are not so different. They come for the harvest, they see you planted in the way, and they forget there was ever anything else to be angry about.\n\nYou can taunt monsters. They leave your friends alone and come for you.",
+  "icon": "minecraft:shield",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:guard_taunt"
+  ]
+}

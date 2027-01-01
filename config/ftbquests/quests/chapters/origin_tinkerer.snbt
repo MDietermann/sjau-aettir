@@ -1,0 +1,898 @@
+{
+	id: "5D09E4BF892B2E35"
+	filename: "origin_tinkerer"
+	group: "061C8E1C05710811"
+	order_index: 0
+	icon: {
+		id: "create:cogwheel"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "058A2F410114B275"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "create:cogwheel"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "605C302504E5442B"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/root"
+					criterion: ""
+				}
+			]
+			rewards: []
+			size: 1.5d
+			shape: "hexagon"
+			invisible: true
+			invisible_until_tasks: 1
+		}
+		{
+			id: "3B8648153E42340A"
+			x: 2.0d
+			y: -1.75d
+			icon: {
+				id: "create:andesite_casing"
+				count: 1
+			}
+			dependencies: [
+				"058A2F410114B275"
+			]
+			tasks: [
+				{
+					id: "736D7561F0063078"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r1_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1029DE804E4312DC"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "0250287FF2871EDD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "084B5F842EBE83D2"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "create:water_wheel"
+				count: 1
+			}
+			dependencies: [
+				"058A2F410114B275"
+			]
+			tasks: [
+				{
+					id: "7D357CA1370EA087"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r1_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "28EFB57A5B7B0122"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "32265CC8DB325039"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "215231D11C8C5640"
+			x: 2.0d
+			y: 1.75d
+			icon: {
+				id: "create:large_cogwheel"
+				count: 1
+			}
+			dependencies: [
+				"058A2F410114B275"
+			]
+			tasks: [
+				{
+					id: "707602066E8CE8E0"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r1_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0CE1EE043CE9B8FD"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "29CF53D5A7AC5DDC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6683E02A0B7FF1D6"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_helmet"
+				count: 1
+			}
+			dependencies: [
+				"3B8648153E42340A"
+				"084B5F842EBE83D2"
+				"215231D11C8C5640"
+			]
+			tasks: [
+				{
+					id: "5BCBD43AB24A3548"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "225A612BB7A51BDF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "069B0B09696DA3FE"
+					type: "item"
+					item: {
+						id: "minecraft:iron_ingot"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "5304F590CEB79DE4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4695EFD9BE04A59A"
+			x: 6.0d
+			y: -1.75d
+			icon: {
+				id: "create:mechanical_press"
+				count: 1
+			}
+			dependencies: [
+				"6683E02A0B7FF1D6"
+			]
+			tasks: [
+				{
+					id: "5472037B7022D16B"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r2_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "278388F3F0863D69"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2AFE89183B64A9BC"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "37B1309F7E09677A"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "create:mechanical_mixer"
+				count: 1
+			}
+			dependencies: [
+				"6683E02A0B7FF1D6"
+			]
+			tasks: [
+				{
+					id: "4740CB7D832F18F0"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r2_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "21A396F1EF002C1D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "650C4D4900E206B7"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7FC7646C698AD60E"
+			x: 6.0d
+			y: 1.75d
+			icon: {
+				id: "create:encased_fan"
+				count: 1
+			}
+			dependencies: [
+				"6683E02A0B7FF1D6"
+			]
+			tasks: [
+				{
+					id: "7BEB4E881D1FC6D9"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r2_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1EB1750981C98128"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "26E6626A3C4A747F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "15C58D13EA0C26F8"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			dependencies: [
+				"4695EFD9BE04A59A"
+				"37B1309F7E09677A"
+				"7FC7646C698AD60E"
+			]
+			tasks: [
+				{
+					id: "23498B9AFFCE2ACA"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0DEEC761FA70D002"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "18801F77C726996C"
+					type: "item"
+					item: {
+						id: "minecraft:copper_ingot"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "61F90449A5A243EA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0DD33E573B07B6AE"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1219CC0FF2EEC467"
+			x: 10.0d
+			y: -1.75d
+			icon: {
+				id: "create:brass_casing"
+				count: 1
+			}
+			dependencies: [
+				"15C58D13EA0C26F8"
+			]
+			tasks: [
+				{
+					id: "108968FEFA2AE8F8"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r3_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "38BCD61415212361"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2FAF37487B302424"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "5656F3A0D380FE6A"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "create:crushing_wheel"
+				count: 1
+			}
+			dependencies: [
+				"15C58D13EA0C26F8"
+			]
+			tasks: [
+				{
+					id: "6CFCD5FF12088F05"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r3_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "374684F15727377F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5F62E8FACD5974A6"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "06C1E85C12241DE8"
+			x: 10.0d
+			y: 1.75d
+			icon: {
+				id: "create:mechanical_drill"
+				count: 1
+			}
+			dependencies: [
+				"15C58D13EA0C26F8"
+			]
+			tasks: [
+				{
+					id: "531C7BA75EE01D8B"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r3_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "76730B3A024D74A6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3371B964C8998EE4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0BD0F9A298DB4E70"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"1219CC0FF2EEC467"
+				"5656F3A0D380FE6A"
+				"06C1E85C12241DE8"
+			]
+			tasks: [
+				{
+					id: "2850AEF01BBAFBEC"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3BFB58FB30EE8D11"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "3E901A47E28440E1"
+					type: "item"
+					item: {
+						id: "minecraft:gold_ingot"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "5382FBCDFE1134A9"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1BDDDCEA71D3C586"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "33637D8622D9414C"
+			x: 14.0d
+			y: -1.75d
+			icon: {
+				id: "create:precision_mechanism"
+				count: 1
+			}
+			dependencies: [
+				"0BD0F9A298DB4E70"
+			]
+			tasks: [
+				{
+					id: "06B5D422B5B12DA6"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r4_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2E9CD91B7F60A70F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "640C75D23A33284B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "23D4F54A25E0EFFD"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "59080EE477ADAB0B"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "create:mechanical_arm"
+				count: 1
+			}
+			dependencies: [
+				"0BD0F9A298DB4E70"
+			]
+			tasks: [
+				{
+					id: "1BF45C8B2BA44873"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r4_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2683A05668ED9328"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7E199125A46F8B46"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7AD6CCC6EA208257"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "76189B4FE46ADABE"
+			x: 14.0d
+			y: 1.75d
+			icon: {
+				id: "create:steam_engine"
+				count: 1
+			}
+			dependencies: [
+				"0BD0F9A298DB4E70"
+			]
+			tasks: [
+				{
+					id: "1500A62AF879899F"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r4_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7FF3B15BF50B0C62"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "0F736AB54AFCBEA4"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "439742D32557C625"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7A902DE9B93EBDEF"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_helmet"
+				count: 1
+			}
+			dependencies: [
+				"33637D8622D9414C"
+				"59080EE477ADAB0B"
+				"76189B4FE46ADABE"
+			]
+			tasks: [
+				{
+					id: "36B0957FF54A8F3A"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r4"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "06A78820E48F3EE0"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0DADC0E4E58F07F1"
+					type: "item"
+					item: {
+						id: "minecraft:blaze_rod"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "4546A11996E3071D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "06F0B4962A1E40AF"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "5BBD9672F22E6947"
+			x: 18.0d
+			y: -1.75d
+			icon: {
+				id: "create:track_station"
+				count: 1
+			}
+			dependencies: [
+				"7A902DE9B93EBDEF"
+			]
+			tasks: [
+				{
+					id: "20E03B66370A055E"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r5_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "787A1EFF6D545249"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5AAF344014309994"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2DE8C8ABD62E3647"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "3DD43F075645BE5C"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				id: "create:steam_whistle"
+				count: 1
+			}
+			dependencies: [
+				"7A902DE9B93EBDEF"
+			]
+			tasks: [
+				{
+					id: "7C3D6A5663577CC6"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r5_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "584ADA74ABFDE3C2"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7D95499C5FF4E522"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "62C9909F63AC4580"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0F7212C73307F3F9"
+			x: 18.0d
+			y: 1.75d
+			icon: {
+				id: "create:crushed_raw_iron"
+				count: 1
+			}
+			dependencies: [
+				"7A902DE9B93EBDEF"
+			]
+			tasks: [
+				{
+					id: "62C6373C5556BE03"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r5_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "797E517BFB72E65D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7A93DC53C9E1925C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1402958E57B70BE6"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6196A3961C214B1D"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_helmet"
+				count: 1
+			}
+			dependencies: [
+				"5BBD9672F22E6947"
+				"3DD43F075645BE5C"
+				"0F7212C73307F3F9"
+			]
+			tasks: [
+				{
+					id: "47D2E7AADF4497D3"
+					type: "advancement"
+					advancement: "modpack:mastery/tinkerer/r5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "46DF7505266DAB8B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "152D5DB820152ED5"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_scrap"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "2F7B3CFAD7CBEB06"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7FF716F73EAD6614"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+	]
+}

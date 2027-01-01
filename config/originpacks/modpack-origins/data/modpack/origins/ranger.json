@@ -1,0 +1,10 @@
+{
+  "name": "Veiðimaðr (Ullr's Hunter)",
+  "description": "A bow is a machine with one moving part, and you have never met a machine you couldn't improve. Ullr hunts by patience. You hunt by arithmetic, and your arithmetic says five arrows are better than one.\n\nYou can fire a fan of arrows with nothing but your hands.",
+  "icon": "minecraft:bow",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:ranger_volley"
+  ]
+}

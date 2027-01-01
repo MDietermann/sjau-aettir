@@ -1,0 +1,18 @@
+{
+  "type": "apotheosis:affix_loot_entry",
+  "stack": {
+    "count": 1,
+    "id": "magistuarmory:diamond_heavymace"
+  },
+  "weights": {
+    "ascent": {
+      "weight": 5
+    },
+    "summit": {
+      "weight": 6
+    },
+    "pinnacle": {
+      "weight": 3
+    }
+  }
+}

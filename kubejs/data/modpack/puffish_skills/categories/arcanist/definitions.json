@@ -1,0 +1,1258 @@
+{
+ "a1": {
+  "title": {
+   "translate": "Deep Well"
+  },
+  "description": {
+   "translate": "+20 maximum mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:source_gem"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 20,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a2": {
+  "title": {
+   "translate": "Deeper Well"
+  },
+  "description": {
+   "translate": "+20 maximum mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:source_gem"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 20,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a3": {
+  "title": {
+   "translate": "Steady Flow"
+  },
+  "description": {
+   "translate": "+1 mana regeneration"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:magebloom"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a4": {
+  "title": {
+   "translate": "Wide Channel"
+  },
+  "description": {
+   "translate": "+30 maximum mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:source_gem"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 30,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a5": {
+  "title": {
+   "translate": "Clear Mind"
+  },
+  "description": {
+   "translate": "+2 mana regeneration"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:magebloom"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a6": {
+  "title": {
+   "translate": "Mana Harvest"
+  },
+  "description": {
+   "translate": "Every monster you kill restores 50 mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:potion"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.mana_harvest"
+    }
+   }
+  ]
+ },
+ "a7": {
+  "title": {
+   "translate": "Small Well"
+  },
+  "description": {
+   "translate": "+20 maximum mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:source_gem"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 20,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a8": {
+  "title": {
+   "translate": "Slow Drip"
+  },
+  "description": {
+   "translate": "+1 mana regeneration"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:magebloom"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b1": {
+  "title": {
+   "translate": "Kindled Spells"
+  },
+  "description": {
+   "translate": "+0.5 spell damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": {
+   "translate": "Focused Spells"
+  },
+  "description": {
+   "translate": "+0.5 spell damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b3": {
+  "title": {
+   "translate": "Fast Learner"
+  },
+  "description": {
+   "translate": "+10% vanilla experience"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b4": {
+  "title": {
+   "translate": "Lucky Rune"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b5": {
+  "title": {
+   "translate": "Volatile Spells"
+  },
+  "description": {
+   "translate": "+1 spell damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b6": {
+  "title": {
+   "translate": "Archmage"
+  },
+  "description": {
+   "translate": "+2 spell damage\n+50 maximum mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 50,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b7": {
+  "title": {
+   "translate": "Bright Spark"
+  },
+  "description": {
+   "translate": "+0.5 spell damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b8": {
+  "title": {
+   "translate": "Page Turner"
+  },
+  "description": {
+   "translate": "+5% vanilla experience"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c1": {
+  "title": {
+   "translate": "Warded Robe"
+  },
+  "description": {
+   "translate": "+1 magic damage warding"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.warding",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c2": {
+  "title": {
+   "translate": "Thick Wards"
+  },
+  "description": {
+   "translate": "+1 magic damage warding"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.warding",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c3": {
+  "title": {
+   "translate": "Spell Shield"
+  },
+  "description": {
+   "translate": "+10% magic resistance"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_golden_apple"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:magic_resistance",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "c4": {
+  "title": {
+   "translate": "Light Feet"
+  },
+  "description": {
+   "translate": "+5% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c5": {
+  "title": {
+   "translate": "Life Thread"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c6": {
+  "title": {
+   "translate": "Runic Barrier"
+  },
+  "description": {
+   "translate": "+8% damage resistance\n+2 health"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:resistance",
+     "value": 0.08,
+     "operation": "multiply_total"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c7": {
+  "title": {
+   "translate": "Salt Circle"
+  },
+  "description": {
+   "translate": "+1 magic damage warding"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.warding",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c8": {
+  "title": {
+   "translate": "Calm Breath"
+  },
+  "description": {
+   "translate": "+5% healing received"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d1": {
+  "title": {
+   "translate": "Candle Reader"
+  },
+  "description": {
+   "translate": "+5% vanilla experience"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d2": {
+  "title": {
+   "translate": "Margin Notes"
+  },
+  "description": {
+   "translate": "+15 maximum mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:source_gem"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "d3": {
+  "title": {
+   "translate": "Good Ink"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "d4": {
+  "title": {
+   "translate": "Worn Pages"
+  },
+  "description": {
+   "translate": "+5% vanilla experience"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d5": {
+  "title": {
+   "translate": "Second Reading"
+  },
+  "description": {
+   "translate": "Experience you pick up also restores 5 mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.second_reading"
+    }
+   }
+  ]
+ },
+ "d6": {
+  "title": {
+   "translate": "Old Letters"
+  },
+  "description": {
+   "translate": "Enchanting costs you one level less"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanting_table"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.old_letters"
+    }
+   }
+  ]
+ },
+ "d7": {
+  "title": {
+   "translate": "Tidy Desk"
+  },
+  "description": {
+   "translate": "Anvils cost 15% less"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:repair_cost",
+     "value": -0.15,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "d8": {
+  "title": {
+   "translate": "Quiet Study"
+  },
+  "description": {
+   "translate": "Mana comes back faster near bookshelves and enchanting tables"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bookshelf"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.quiet_study"
+    }
+   }
+  ]
+ },
+ "e1": {
+  "title": {
+   "translate": "Travelling Cloak"
+  },
+  "description": {
+   "translate": "+3% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e2": {
+  "title": {
+   "translate": "Dream Walk"
+  },
+  "description": {
+   "translate": "+1 mana regeneration"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:magebloom"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e3": {
+  "title": {
+   "translate": "Odin's Eye"
+  },
+  "description": {
+   "translate": "+0.5 block reach"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:scaffolding"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e4": {
+  "title": {
+   "translate": "Raven's Step"
+  },
+  "description": {
+   "translate": "Fall 2 blocks further without damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e5": {
+  "title": {
+   "translate": "Shared Secrets"
+  },
+  "description": {
+   "translate": "+30 maximum mana"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:source_gem"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 30,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e6": {
+  "title": {
+   "translate": "Mimir's Well"
+  },
+  "description": {
+   "translate": "+60 maximum mana\n+2 mana regeneration"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "ars_nouveau:source_gem"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+     "value": 60,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e7": {
+  "title": {
+   "translate": "Cold Water"
+  },
+  "description": {
+   "translate": "+3% damage resistance"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:resistance",
+     "value": 0.03,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "e8": {
+  "title": {
+   "translate": "Warm Cloak"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ }
+}

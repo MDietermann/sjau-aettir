@@ -1,0 +1,911 @@
+{
+	id: "19A7BE496CB1B349"
+	filename: "voyage"
+	group: "4886C7855E6788F4"
+	order_index: 3
+	icon: {
+		id: "smallships_viking_addon:oak_longship"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "3294F83BB0ADD8D4"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:compass"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "0CA3FBA15FD2A416"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "379D3AA2CAA4DF19"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 1
+					}
+					count: 8
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "774FD0DCE78474C7"
+			x: 1.5d
+			y: 0.0d
+			icon: {
+				id: "smallships:cotton_sails"
+				count: 1
+			}
+			dependencies: [
+				"3294F83BB0ADD8D4"
+			]
+			tasks: [
+				{
+					id: "1F9507B4B9D48306"
+					type: "item"
+					item: {
+						id: "smallships:cotton_sails"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "364F4BDE787316FF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "23C9BD8ADF049A67"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "0CD7396C5243C026"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "smallships:oak_cog"
+				count: 1
+			}
+			dependencies: [
+				"774FD0DCE78474C7"
+			]
+			tasks: [
+				{
+					id: "36DF6F04281BFD44"
+					type: "advancement"
+					advancement: "modpack:quest/ship"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FA74B7EA49A0723"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6DB1175067A9889C"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3BFC9B9A05A24DF7"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "smallships_viking_addon:oak_longship"
+				count: 1
+			}
+			dependencies: [
+				"0CD7396C5243C026"
+			]
+			tasks: [
+				{
+					id: "29CD84760DCEADFB"
+					type: "advancement"
+					advancement: "modpack:quest/longship"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3A81366CA8A12FC8"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "45391AE1978D10F6"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3537C6CEF516C3A5"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "35E5D21626930691"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:crossbow"
+				count: 1
+			}
+			dependencies: [
+				"3BFC9B9A05A24DF7"
+			]
+			tasks: [
+				{
+					id: "0F15D115F53B9929"
+					type: "advancement"
+					advancement: "modpack:quest/enemyship"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "77D3A05C8B210D3E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7C40B497882FD0A9"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0302A50D55FF4EB3"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "18A49310C620A6FD"
+			x: 1.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:saddle"
+				count: 1
+			}
+			dependencies: [
+				"3294F83BB0ADD8D4"
+			]
+			tasks: [
+				{
+					id: "297BE0359C370E9F"
+					type: "advancement"
+					advancement: "modpack:quest/horse"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0ECEA752057BB641"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "4DE11D554BE30F50"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "6CD02A93E704BA63"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "horseman:copper_horn"
+				count: 1
+			}
+			dependencies: [
+				"18A49310C620A6FD"
+			]
+			tasks: [
+				{
+					id: "5C27E90A4595DC54"
+					type: "advancement"
+					advancement: "horseman:husbandry/summon_horse"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "33A52EAE72F0F217"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "77338D60A44C0728"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "77E88385EC7AC7AC"
+			x: 4.5d
+			y: 1.5d
+			icon: {
+				id: "astikorcartsredux:oak_supply_cart"
+				count: 1
+			}
+			dependencies: [
+				"6CD02A93E704BA63"
+			]
+			tasks: [
+				{
+					id: "794BAB4EF54F2D10"
+					type: "advancement"
+					advancement: "modpack:quest/cart"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "09B4A486F126813B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "52B944A006650E31"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "06905A6B803D046F"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				id: "snowyspirit:sled_oak"
+				count: 1
+			}
+			dependencies: [
+				"77E88385EC7AC7AC"
+			]
+			tasks: [
+				{
+					id: "4383D0DB8F6F867F"
+					type: "advancement"
+					advancement: "snowyspirit:adventure/ride_sled_fast"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "48A13B31A68760EC"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "4170ED1A08B48E2A"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "0FC5DD242945D5E4"
+			x: 7.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:bone"
+				count: 1
+			}
+			dependencies: [
+				"06905A6B803D046F"
+			]
+			tasks: [
+				{
+					id: "5856FEA2509A3756"
+					type: "advancement"
+					advancement: "snowyspirit:adventure/sled_with_wolf"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "204B0B9FCD1531FF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "01CF15A1F85A70E5"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "22D117872929C2D1"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "26A0ACA3879C2122"
+			x: 1.5d
+			y: -1.5d
+			icon: {
+				id: "minecraft:campfire"
+				count: 1
+			}
+			dependencies: [
+				"3294F83BB0ADD8D4"
+			]
+			tasks: [
+				{
+					id: "4A959F13572EA842"
+					type: "advancement"
+					advancement: "modpack:quest/camp"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "24828B5932EC5CC1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2A007C8DAA49E21A"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "0BE7CDC9D6A40FAB"
+			x: 3.0d
+			y: -1.5d
+			icon: {
+				id: "minecraft:iron_axe"
+				count: 1
+			}
+			dependencies: [
+				"26A0ACA3879C2122"
+			]
+			tasks: [
+				{
+					id: "682B8CD4DD80D0F8"
+					type: "kill"
+					entity: "minecraft:zombie"
+					entityTypeTag: "modpack:quest_raiders"
+					value: 20L
+				}
+			]
+			rewards: [
+				{
+					id: "1C9772C4A521E641"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "4D7CC07BDC073123"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "4E5209C8764637FF"
+			x: 4.5d
+			y: -1.5d
+			icon: {
+				id: "minecraft:totem_of_undying"
+				count: 1
+			}
+			dependencies: [
+				"0BE7CDC9D6A40FAB"
+			]
+			tasks: [
+				{
+					id: "0CF6C3A079F45E67"
+					type: "item"
+					item: {
+						id: "minecraft:totem_of_undying"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A4513E53844F70A"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "1E002F683FA2E85D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "174E46C79D788F68"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "3FFB774BA42EFDF3"
+			x: 1.5d
+			y: 3.0d
+			icon: {
+				id: "minecraft:bone"
+				count: 1
+			}
+			dependencies: [
+				"3294F83BB0ADD8D4"
+			]
+			tasks: [
+				{
+					id: "380B81132C71C900"
+					type: "kill"
+					entity: "minecraft:zombie"
+					entityTypeTag: "modpack:quest_draugr"
+					value: 15L
+				}
+			]
+			rewards: [
+				{
+					id: "1EEF5B920794385A"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1190EC8ED489A6FA"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "4D8D8A82CF306504"
+			x: 3.0d
+			y: 3.0d
+			icon: {
+				id: "mebahelcreaturesdraugr:oil_lamp"
+				count: 1
+			}
+			dependencies: [
+				"3FFB774BA42EFDF3"
+			]
+			tasks: [
+				{
+					id: "0B2A55BC2233D5DA"
+					type: "advancement"
+					advancement: "modpack:quest/crypt"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1548FF21F6520307"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6B7208784BAFF84D"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6419E37BCD89DD3C"
+			x: 4.5d
+			y: 3.0d
+			icon: {
+				id: "mebahelcreaturesdraugr:weapon/ancient_nord/ancient_nord_sword"
+				count: 1
+			}
+			dependencies: [
+				"4D8D8A82CF306504"
+			]
+			tasks: [
+				{
+					id: "0A974B61B9E34932"
+					type: "kill"
+					entity: "mebahelcreaturesdraugr:draugr_overlord"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "26010C81813D9956"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "64D96DAF276D4952"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "55A1EFC6B5785ACF"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "1A68C4C19459305E"
+			x: 6.0d
+			y: 3.0d
+			icon: {
+				id: "mebahelcreaturesdraugr:staff/dragon_priest_sparks_staff"
+				count: 1
+			}
+			dependencies: [
+				"6419E37BCD89DD3C"
+			]
+			tasks: [
+				{
+					id: "2FCF2888B59BF928"
+					type: "kill"
+					entity: "mebahelcreaturesdraugr:dragon_priest"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "567EDAEFC22DAFE6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "4D57F351394BA76F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "08F32ACC1FD80151"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "4E3FD3DCA8FF2DCE"
+			x: 7.5d
+			y: 3.0d
+			icon: {
+				id: "mebahelcreaturesdraugr:dragon_bone"
+				count: 1
+			}
+			dependencies: [
+				"1A68C4C19459305E"
+			]
+			tasks: [
+				{
+					id: "5B1A16C4FC0E98DE"
+					type: "kill"
+					entity: "mebahelcreaturesdraugr:skeletal_dragon"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1C82329CE8360B1D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "27CFA0FB127DFABC"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "13984F8E94A239DA"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "624B150645F7980A"
+			x: 1.5d
+			y: -3.0d
+			icon: {
+				id: "minecraft:spawner"
+				count: 1
+			}
+			dependencies: [
+				"3294F83BB0ADD8D4"
+			]
+			tasks: [
+				{
+					id: "1DAF91127278E94F"
+					type: "advancement"
+					advancement: "modpack:quest/dungeon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "73DCCB6F560666E4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6AE362AC2664BC7F"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "32CDB7EC3F01DA60"
+			x: 3.0d
+			y: -3.0d
+			icon: {
+				id: "minecraft:spyglass"
+				count: 1
+			}
+			dependencies: [
+				"624B150645F7980A"
+			]
+			tasks: [
+				{
+					id: "4A352DB4BFC1DF79"
+					type: "advancement"
+					advancement: "dungeons_arise:find_bandit_village"
+					criterion: ""
+				}
+				{
+					id: "7FA1CFCA54631D25"
+					type: "advancement"
+					advancement: "dungeons_arise:find_illager_windmill"
+					criterion: ""
+				}
+				{
+					id: "2BA5BE2340082CD9"
+					type: "advancement"
+					advancement: "dungeons_arise:find_mining_complex"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2A85A90023D31691"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "69BB9B56C9213B31"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "65295386D400C2DF"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "12F7546D312ADEF2"
+			x: 4.5d
+			y: -3.0d
+			icon: {
+				id: "minecraft:trident"
+				count: 1
+			}
+			dependencies: [
+				"32CDB7EC3F01DA60"
+			]
+			tasks: [
+				{
+					id: "0049C88CCC7D4608"
+					type: "advancement"
+					advancement: "dungeons_arise:find_coliseum"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7A472E28E1DFA4AF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5C07C5D9F98EC1B8"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0ED0E9AA68E61F83"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "687A1CD478EBE5C0"
+			x: 6.0d
+			y: -3.0d
+			icon: {
+				id: "minecraft:trial_key"
+				count: 1
+			}
+			dependencies: [
+				"12F7546D312ADEF2"
+			]
+			tasks: [
+				{
+					id: "0B84CA5FE2F8A964"
+					type: "advancement"
+					advancement: "minecraft:adventure/under_lock_and_key"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0BCD3AA13DCE43CC"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "04C47C50847FB3AE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0F97A8E94697EBFC"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "089CE4B963421D0B"
+			x: 7.5d
+			y: -3.0d
+			icon: {
+				id: "minecraft:feather"
+				count: 1
+			}
+			dependencies: [
+				"687A1CD478EBE5C0"
+			]
+			tasks: [
+				{
+					id: "428D13FFB830FBDB"
+					type: "advancement"
+					advancement: "dungeons_arise:find_heavenly_rider"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "34F5A7A6A2DE1410"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "07C327BA9107BFB9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3B4ABBA867114D58"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+	]
+}

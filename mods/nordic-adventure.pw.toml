@@ -1,0 +1,12 @@
+name = "nordic_structures-1.7.2-neoforge-1.21.1.jar"
+filename = "nordic_structures-1.7.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IbXFBZcX/versions/Kykp6FOY/nordic_structures-1.7.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "794da4f5e06bb8deda269e61bb2e167b40d1a7a4caed0b62294a9d1eefc7f21153c09b6c98fed667e636867b3f5b451eddf7a517371aa8e205a2c39a4fd9485b"
+
+[update.modrinth]
+mod-id = "IbXFBZcX"
+version = "Kykp6FOY"

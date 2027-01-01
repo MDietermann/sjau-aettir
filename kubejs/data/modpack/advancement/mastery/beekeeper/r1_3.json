@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:honeycomb"
+  },
+  "title": {
+   "translate": "First Harvest"
+  },
+  "description": {
+   "translate": "Let bees bring home 5 harvests while you are near"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

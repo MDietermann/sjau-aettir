@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r1",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:blank_parchment"
+  },
+  "title": {
+   "translate": "Ten Glyphs"
+  },
+  "description": {
+   "translate": "Learn 10 glyphs"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

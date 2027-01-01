@@ -1,0 +1,10 @@
+{
+  "name": "Húskarl (Huscarl)",
+  "description": "Your kin forged the finest shields in the nine worlds and then watched others carry them. Not you. You stand where the line is thinnest, rap your hammer against the rim, and explain to the trolls in plain words what you think of their mothers.\n\nYou can taunt monsters. They leave your friends alone and come for you.",
+  "icon": "minecraft:shield",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:guard_taunt"
+  ]
+}

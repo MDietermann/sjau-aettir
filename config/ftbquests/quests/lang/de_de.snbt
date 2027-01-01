@@ -1,0 +1,1527 @@
+{
+	"chapter_group.7D4F5CD86AB4CE0E.title": "Erste Schritte"
+	"chapter_group.061C8E1C05710811.title": "Dein Origin"
+	"chapter_group.4886C7855E6788F4.title": "Die neun Welten"
+	"file.0000000000000001.title": "Das Sagabuch"
+	"reward_table.05166A464EE137EF.title": "Gute Beute"
+	"reward_table.6729AEAF793EED55.title": "Reiche Beute"
+	"reward_table.1CB1481758DEBEBE.title": "Epische Beute"
+	"quest.01A8F7DF0C04E13A.title": "Willkommen in Midgard"
+	"quest.01A8F7DF0C04E13A.quest_desc": [
+		"Dieses Buch führt dich durch das Pack, F6 öffnet es. Nichts darin ist Pflicht, also such dir aus, was dir gefällt. Klicke eine Quest an, um sie zu lesen, und hol dir danach die Belohnung ab."
+	]
+	"quest.459F4E5CB270CB7C.title": "Wähle dein Blut"
+	"quest.459F4E5CB270CB7C.quest_desc": [
+		"Wähle einen Origin. Jeder der sieben kann als Einziger seine eigene Mod benutzen. Was er herstellt, lässt sich aber tauschen. Ihr werdet euch also brauchen."
+	]
+	"task.50AAD21ED2D4E25E.title": "Wähle dein Blut"
+	"quest.324CA74986B88BC0.title": "Wähle deinen Weg"
+	"quest.324CA74986B88BC0.quest_desc": [
+		"Jeder Origin hat drei Klassen zur Auswahl. Deine Klasse bestimmt, wie du kämpfst. Ihre erste Fähigkeit liegt auf R."
+	]
+	"task.326E401991A2CB8D.title": "Wähle deinen Weg"
+	"quest.22C942779C818844.title": "Was in deinen Adern fließt"
+	"quest.22C942779C818844.quest_desc": [
+		"Öffne mit K die Skillbäume. Gib einen Punkt im Baum deines Origins aus. Erfahrung dafür bekommst du durch die Arbeit mit deiner eigenen Mod."
+	]
+	"task.388104804631BFD6.title": "Was in deinen Adern fließt"
+	"quest.5B715EDD4D51D216.title": "Unter Yggdrasil"
+	"quest.5B715EDD4D51D216.quest_desc": [
+		"Yggdrasill ist ein großer Baum für alle Klassen, und jede beginnt an einer anderen Stelle. Gib dort einen Punkt aus. Erfahrung dafür bringt jedes besiegte Monster."
+	]
+	"task.4B05EA515F095A44.title": "Unter Yggdrasil"
+	"quest.2E32AF47674F538A.title": "Lehrling"
+	"quest.2E32AF47674F538A.quest_desc": [
+		"Meisterschaftsränge begrenzen, wie viele Punkte du nutzen kannst. Mit Rang 1 bekommst du deine zweite Fähigkeit auf X. Das Kapitel deines Origins zeigt dir den Weg, und unter L siehst du deine Aufgaben."
+	]
+	"task.4FDCD702462A2E95.title": "Lehrling"
+	"quest.79664E410A99AF68.title": "Meister"
+	"quest.79664E410A99AF68.quest_desc": [
+		"Rang 3 schaltet deine ultimative Fähigkeit auf C frei. Sie braucht lange, bis sie wieder bereit ist. Heb sie dir für einen wichtigen Kampf auf."
+	]
+	"task.6E3BA106D06F8FC3.title": "Meister"
+	"quest.48ECF7CD1CD7B8D7.title": "Ein Name in den Sagas"
+	"quest.48ECF7CD1CD7B8D7.quest_desc": [
+		"Erreiche Rang 5 und nutze alle deine Punkte. Die Skalden suchen schon nach Reimen."
+	]
+	"task.63B8AE210DB38D7D.title": "Ein Name in den Sagas"
+	"quest.48D2296CB3484F79.title": "Die erste Nacht"
+	"quest.48D2296CB3484F79.quest_desc": [
+		"Schlafe in einem Bett. Die Nächte gehören den Draugr."
+	]
+	"task.255C4C11650D9E75.title": "Die erste Nacht"
+	"quest.4EA28CB2252AD69B.title": "Raseneisen"
+	"quest.4EA28CB2252AD69B.quest_desc": [
+		"Schmilz Eisen. Erzadern bekommen erst Risse, bevor sie nachgeben. Bau also am selben Block weiter, bis er bricht."
+	]
+	"task.0B08F8E1C3CAC85C.title": "Raseneisen"
+	"quest.25FAF82F76FE508A.title": "Tränen der Freyja"
+	"quest.25FAF82F76FE508A.quest_desc": [
+		"Finde einen Diamanten. Du brauchst mehrere davon für Lager und Kopfgeldbretter."
+	]
+	"task.0C361FB42BF3CCBD.title": "Tränen der Freyja"
+	"quest.386CAA8C47951DEF.title": "Schildwall"
+	"quest.386CAA8C47951DEF.quest_desc": [
+		"Wehre einen Pfeil mit einem Schild ab."
+	]
+	"task.47CF5CC824B6A3FA.title": "Schildwall"
+	"quest.3D737CF92076E438.title": "Leichtes Gepäck"
+	"quest.3D737CF92076E438.quest_desc": [
+		"Stelle aus Leder, Fäden und einer Truhe einen Rucksack her. Mit I öffnest du ihn."
+	]
+	"quest.6D9048A7B3CEA61A.title": "Ein Dach aus Stoff"
+	"quest.6D9048A7B3CEA61A.quest_desc": [
+		"Stelle ein Zelt her. Richte es ein und packe es dann mit Schleichen und Klicken samt Inhalt ein. In ein Zelt passen bis zu 12 Behälter."
+	]
+	"task.575B7A6473D9A35F.title": "Ein Dach aus Stoff"
+	"quest.1C3446CCC519D1BB.title": "Mehr Platz für Beute"
+	"quest.1C3446CCC519D1BB.quest_desc": [
+		"Verbessere deinen Rucksack mit Eisen. Er bekommt mehr Fächer und Platz für Aufwertungen."
+	]
+	"quest.191170146BBB9674.title": "Sleipnirs Schritte"
+	"quest.191170146BBB9674.quest_desc": [
+		"Stelle einen Warpstein her. Er bringt dich zu jedem Wegstein, den du aktiviert hast."
+	]
+	"quest.796D49128F99F4BF.title": "Ein Stein, der den Weg kennt"
+	"quest.796D49128F99F4BF.quest_desc": [
+		"Stelle einen Wegstein her und setze ihn zu Hause hin. Aktiviere ihn mit Rechtsklick, dann findest du immer zurück."
+	]
+	"quest.34F636F3EB5E562E.title": "Huginns Augen"
+	"quest.34F636F3EB5E562E.quest_desc": [
+		"Gut zu wissen: N vergrößert die Minikarte, und mit Einfg setzt du einen Wegpunkt. Wenn du stirbst, bleiben deine Sachen bei deinem Körper. Geh also los und hol sie dir zurück."
+	]
+	"quest.1CDB5740FE028B3A.title": "Mimirs Brunnen"
+	"quest.1CDB5740FE028B3A.quest_desc": [
+		"Zeige im Inventar auf einen Gegenstand und drücke R, um zu sehen, wie er hergestellt wird. U zeigt dir, wofür man ihn braucht."
+	]
+	"quest.635313CBEE182557.title": "Blutsbrüder"
+	"quest.635313CBEE182557.quest_desc": [
+		"Ihr könnt dieses Buch als Gruppe spielen: Gründet mit dem Knopf im Inventar eine Party. Ihre Mitglieder teilen den Quest-Fortschritt, und jeder bekommt trotzdem seine eigenen Belohnungen. Das Sprachmenü liegt auf der Komma-Taste."
+	]
+	"chapter.43FF521B5E40CA11.title": "Ankunft in Midgard"
+	"quest.76BC47CD44B6A85B.title": "Rauch am Horizont"
+	"quest.76BC47CD44B6A85B.quest_desc": [
+		"Finde ein Dorf. In jedem neuen steht nahe der Mitte ein Kopfgeldbrett."
+	]
+	"task.028F7DAEF1FE1482.title": "Rauch am Horizont"
+	"quest.41BCAD2955E1D8D6.title": "Das Wort des Jarls"
+	"quest.41BCAD2955E1D8D6.quest_desc": [
+		"Nimm ein Kopfgeld vom Brett. Darauf stehen die Forderung, der Lohn und die Zeit, die dir bleibt."
+	]
+	"task.53BB9B3E4056148E.title": "Das Wort des Jarls"
+	"quest.5FFB2756D3E5A4D1.title": "Ehrlicher Lohn"
+	"quest.5FFB2756D3E5A4D1.quest_desc": [
+		"Erfülle ein Kopfgeld und gib es am Brett ab. Manche Aufträge verlangen Waren, die nur ein Origin herstellen kann. Frag also herum."
+	]
+	"task.7F94AB054CFB9827.title": "Ehrlicher Lohn"
+	"quest.09E753B41F5697EE.title": "Ein eigenes Brett"
+	"quest.09E753B41F5697EE.quest_desc": [
+		"Stelle ein Kopfgeldbrett für dein Zuhause her."
+	]
+	"quest.45F207C5AA827BF9.title": "Per Erlass"
+	"quest.45F207C5AA827BF9.quest_desc": [
+		"Hänge einen Erlass an ein Brett. Erlasse bestimmen, welche Kopfgelder dort erscheinen. Ein Erlass mit Smaragd wird zu Jarlsboð, mit Brot zu Mjöðhallarboð, mit Knochen zu Haugaboð und mit Pfeil zu Víkingarboð."
+	]
+	"task.32D57BEE4B3BDA5C.title": "Per Erlass"
+	"quest.50F1D696CBA993D4.title": "Schneller als Sleipnir"
+	"quest.50F1D696CBA993D4.quest_desc": [
+		"Erfülle ein Kopfgeld in weniger als einer Minute. Es hilft, wenn die Ware schon in deiner Truhe liegt."
+	]
+	"task.1AFB455787EFAFBA.title": "Schneller als Sleipnir"
+	"quest.76A9C13CC3B3AE8F.title": "Ein Handschlag"
+	"quest.76A9C13CC3B3AE8F.quest_desc": [
+		"Handle mit einem Dorfbewohner."
+	]
+	"task.3ECBA80C6D22D497.title": "Ein Handschlag"
+	"quest.644E75ECFF5E8D7A.title": "Sorgen im Dorf"
+	"quest.644E75ECFF5E8D7A.quest_desc": [
+		"Manche Dorfbewohner haben einen Auftrag für dich. Alt+J öffnet das Tagebuch und Alt+K die Karte dazu. Hake das hier ab, wenn du einen Auftrag erledigt hast."
+	]
+	"quest.2C82516C3069C750.title": "Held des Dorfes"
+	"quest.2C82516C3069C750.quest_desc": [
+		"Verteidige ein Dorf gegen einen Überfall."
+	]
+	"task.748411E9008AD2CC.title": "Held des Dorfes"
+	"quest.415E548B85AA4DAA.title": "Hacksilber"
+	"quest.415E548B85AA4DAA.quest_desc": [
+		"Besorge dir deine erste Münze. Quests zahlen in Münzen, und Bankiers und Kassierer in den Dörfern nehmen sie an."
+	]
+	"task.66EDB80711EE3780.title": "Hacksilber"
+	"quest.74D139E354DEB5C4.title": "Ein Beutel am Gürtel"
+	"quest.74D139E354DEB5C4.quest_desc": [
+		"Stelle eine Geldbörse her. Münzen wandern von selbst hinein. Mit Alt+L öffnest du sie."
+	]
+	"task.7BBDAA6EFF6E3181.title": "Ein Beutel am Gürtel"
+	"quest.6D16F3CCD6EEC311.title": "Die Zwergenbank"
+	"quest.6D16F3CCD6EEC311.quest_desc": [
+		"Stelle einen Geldautomaten her. Er wechselt Münzen und gibt dir ein Bankkonto."
+	]
+	"task.257F4465DD894897.title": "Die Zwergenbank"
+	"quest.2B5E2004452E5FC6.title": "Marktstand"
+	"quest.2B5E2004452E5FC6.quest_desc": [
+		"Stelle einen Händlerblock her und biete darin Waren an. Er verkauft auch, während du schläfst. So verkaufst du am besten, was nur dein Origin herstellen kann."
+	]
+	"task.19633C53C200762C.title": "Marktstand"
+	"quest.24EC2154B869BEEA.title": "Handel durch neun Welten"
+	"quest.24EC2154B869BEEA.quest_desc": [
+		"Stelle ein Handelsterminal her. Damit erreichst du Netzwerkhändler von überall."
+	]
+	"task.6AC46EBE26DB4078.title": "Handel durch neun Welten"
+	"quest.6F1F2DBAD0EF96BE.title": "Wo hab ich das nur?"
+	"quest.6F1F2DBAD0EF96BE.quest_desc": [
+		"Stelle ein Lagerterminal (Storage Terminal) her und setze es an eine Truhe. Es zeigt den ganzen Inhalt in einer Liste."
+	]
+	"quest.53C377FD1BADED92.title": "Ein einziger Hort"
+	"quest.53C377FD1BADED92.quest_desc": [
+		"Stelle einen Inventarverbinder (Inventory Connector) her. Er verbindet alle Truhen, die ihn berühren, und Inventarleisten (Inventory Trim) schließen die Lücken."
+	]
+	"quest.5E0ECE73BE8A7B8E.title": "Die lange Werkbank"
+	"quest.5E0ECE73BE8A7B8E.quest_desc": [
+		"Stelle ein Werkbankterminal (Crafting Terminal) her. Es nimmt die Zutaten direkt aus dem Lager."
+	]
+	"quest.36206AEE530BA5AA.title": "Odins Griff"
+	"quest.36206AEE530BA5AA.quest_desc": [
+		"Stelle ein kabelloses Terminal (Wireless Terminal) her und nutze dein Lager aus der Ferne. Alt+T öffnet es."
+	]
+	"chapter.0AF56FE72BD2C17D.title": "Dorf und Handel"
+	"quest.363C04E83F916DF6.title": "Stahl mit Namen"
+	"quest.363C04E83F916DF6.quest_desc": [
+		"Finde ein Ausrüstungsstück mit besonderen Eigenschaften. Seine Farbe zeigt, wie selten es ist."
+	]
+	"task.5A6F2C44DF9B63AE.title": "Stahl mit Namen"
+	"quest.5DCB4A89BAAB56A4.title": "Weltstufe: Grenzland"
+	"quest.5DCB4A89BAAB56A4.quest_desc": [
+		"Trage eine volle Garnitur solcher Ausrüstung. Dann kannst du mit Strg+T die Weltstufe erhöhen: Monster werden stärker, und die Beute wird besser."
+	]
+	"task.2FA5F26C3EE30B42.title": "Weltstufe: Grenzland"
+	"quest.3ECFE6DFB6D48F0C.title": "Weltstufe: Aufstieg"
+	"quest.3ECFE6DFB6D48F0C.quest_desc": [
+		"Trage eine volle Garnitur ungewöhnlicher Ausrüstung und erschlage einen Eindringling. Das sind Bosse, die ab dem Grenzland auftauchen."
+	]
+	"task.35E588EB45F2CBBB.title": "Weltstufe: Aufstieg"
+	"quest.4913565438E6C285.title": "Weltstufe: Gipfel"
+	"quest.4913565438E6C285.quest_desc": [
+		"Trage eine volle Garnitur seltener Ausrüstung und besiege den Wither."
+	]
+	"task.741DF26FF2D8E80F.title": "Weltstufe: Gipfel"
+	"quest.75EC59D78D922E36.title": "Weltstufe: Höhepunkt"
+	"quest.75EC59D78D922E36.quest_desc": [
+		"Befreie das End und trage eine volle Garnitur epischer Ausrüstung. Darüber kommt nur noch Asgard."
+	]
+	"task.7EB4B444326C7D4B.title": "Weltstufe: Höhepunkt"
+	"quest.23716BD2200E34EC.title": "Nichts wird weggeworfen"
+	"quest.23716BD2200E34EC.quest_desc": [
+		"Stelle einen Verwertungstisch (Salvaging Table) her und zerlege Ausrüstung, die du nicht brauchst. So bekommst du die Materialien für die nächsten Schritte."
+	]
+	"quest.18CEC5D72D42BB91.title": "Zurück ins Feuer"
+	"quest.18CEC5D72D42BB91.quest_desc": [
+		"Stelle einen einfachen Umschmiedetisch (Simple Reforging Table) her. Er gibt gewöhnlicher Ausrüstung zufällige Eigenschaften."
+	]
+	"quest.6E54A516C9C5E55B.title": "Augen des Berges"
+	"quest.6E54A516C9C5E55B.quest_desc": [
+		"Finde einen Edelstein. Er kommt in eine Fassung, und seine Wirkung hängt von der Art der Ausrüstung ab."
+	]
+	"quest.3B91B7988376C4F8.title": "Geschliffen"
+	"quest.3B91B7988376C4F8.quest_desc": [
+		"Stelle einen Edelsteinschleiftisch (Gem Cutting Table) her und verbessere damit deine Edelsteine."
+	]
+	"quest.30781013833ACE5C.title": "Eine Rune in der Klinge"
+	"quest.30781013833ACE5C.quest_desc": [
+		"Finde einen runenverschmolzenen Edelstein (Runefused Gem). Er gibt einer Waffe aus Simply Swords eine Runenkraft."
+	]
+	"quest.621031E4FD36901B.title": "Seit Jahrhunderten besungen"
+	"quest.621031E4FD36901B.quest_desc": [
+		"Finde eine der einzigartigen Waffen. Jede hat ihre ganz eigene Fähigkeit, die du mit der rechten Maustaste einsetzt."
+	]
+	"task.68DB8CF926A6D8ED.title": "Seit Jahrhunderten besungen"
+	"quest.170ADBFA83356E67.title": "Das verfluchte Schwert"
+	"quest.170ADBFA83356E67.quest_desc": [
+		"Finde Tyrfing. In der Saga muss es jedes Mal töten, wenn es gezogen wird. Such nach seinem Schrein."
+	]
+	"task.1F8CE2027DC939FE.title": "Das verfluchte Schwert"
+	"quest.54ED24950EAEB813.title": "In Eisen gehüllt"
+	"quest.54ED24950EAEB813.quest_desc": [
+		"Stelle ein Rüstungsteil aus Epic Knights her oder finde eins. Es ist schwerer als die übliche Rüstung, und die Auswahl ist groß."
+	]
+	"task.182E0312A2E2F027.title": "In Eisen gehüllt"
+	"quest.4018064FDA60BEC8.title": "Metall aus dem Brunnen der Urd"
+	"quest.4018064FDA60BEC8.quest_desc": [
+		"Schmilz einen Urdaritbarren (Urdarite Ingot). Werkzeug daraus hält länger als Eisen."
+	]
+	"task.08DCF961F17650F0.title": "Metall aus dem Brunnen der Urd"
+	"quest.6E32FA1B8B481AA9.title": "Älter als die Götter"
+	"quest.6E32FA1B8B481AA9.quest_desc": [
+		"Finde ein Artefakt. Die meisten trägst du in den zusätzlichen Plätzen neben deinem Inventar."
+	]
+	"task.7F291FFDA6C7FD5A.title": "Älter als die Götter"
+	"quest.6557903D0FB55D71.title": "Die Truhe beißt"
+	"quest.6557903D0FB55D71.quest_desc": [
+		"Besiege einen Mimik. Wenn eine Truhe unter der Erde zu schön aussieht, schlag lieber zuerst zu."
+	]
+	"task.0CB7D62B7B517A6A.title": "Die Truhe beißt"
+	"quest.2454CF594C9EC0CC.title": "Zehn Truhen"
+	"quest.2454CF594C9EC0CC.quest_desc": [
+		"Öffne 10 Beutetruhen. Jeder findet darin seine eigene Beute, also muss niemand der Erste sein."
+	]
+	"task.178938486D331B2C.title": "Zehn Truhen"
+	"quest.4774198F606F308A.title": "Fünfzig Truhen"
+	"quest.4774198F606F308A.quest_desc": [
+		"Öffne 50 Beutetruhen."
+	]
+	"task.3BFDC1831BB970C4.title": "Fünfzig Truhen"
+	"quest.59258898600EBD30.title": "Runen auf Stahl"
+	"quest.59258898600EBD30.quest_desc": [
+		"Verzaubere etwas an einem Zaubertisch."
+	]
+	"task.79D6137D84105A08.title": "Runen auf Stahl"
+	"quest.2CF3045D77D98671.title": "Feuer und Flut"
+	"quest.2CF3045D77D98671.quest_desc": [
+		"Besorge dir ein Höllenregal (Hellshelf) oder ein Seeregal (Seashelf). Besondere Regale um den Tisch bringen dich über Stufe 30 hinaus."
+	]
+	"task.7852C513BC7DBC0C.title": "Feuer und Flut"
+	"quest.506940E8946EC6FA.title": "Neun Nächte am Baum"
+	"quest.506940E8946EC6FA.quest_desc": [
+		"Verzaubere einen Gegenstand auf Stufe 60."
+	]
+	"task.32AD2F6A20B2EACB.title": "Neun Nächte am Baum"
+	"quest.2D04870A90819611.title": "Die Runen antworten"
+	"quest.2D04870A90819611.quest_desc": [
+		"Verzaubere einen Gegenstand auf Stufe 100."
+	]
+	"task.2C9DD77B85666263.title": "Die Runen antworten"
+	"chapter.44A51C83909B0203.title": "Waffen und Beute"
+	"quest.3294F83BB0ADD8D4.title": "Das ferne Ufer"
+	"quest.3294F83BB0ADD8D4.quest_desc": [
+		"Zu Hause ist, wo dein Boot liegt. Pack Essen ein und verlass das Land, das du kennst. Neue Bauten entstehen nur dort, wo noch niemand war."
+	]
+	"quest.774FD0DCE78474C7.title": "Wolle für den Wind"
+	"quest.774FD0DCE78474C7.quest_desc": [
+		"Stelle Segel her."
+	]
+	"quest.0CD7396C5243C026.title": "Weg vom Strand"
+	"quest.0CD7396C5243C026.quest_desc": [
+		"Baue ein Schiff und fahr zur See. Mit der Pfeiltaste nach oben setzt du die Segel."
+	]
+	"task.36DF6F04281BFD44.title": "Weg vom Strand"
+	"quest.3BFC9B9A05A24DF7.title": "Der Drache am Bug"
+	"quest.3BFC9B9A05A24DF7.quest_desc": [
+		"Baue ein Langschiff, eine Knorr oder einen Drakkar."
+	]
+	"task.29CD84760DCEADFB.title": "Der Drache am Bug"
+	"quest.35E5D21626930691.title": "Segel ohne Freunde"
+	"quest.35E5D21626930691.quest_desc": [
+		"Finde ein Langschiff mit Illager-Mannschaft. Die winken nicht zurück."
+	]
+	"task.0F15D115F53B9929.title": "Segel ohne Freunde"
+	"quest.18A49310C620A6FD.title": "Ein gutes Pferd"
+	"quest.18A49310C620A6FD.quest_desc": [
+		"Zähme ein Pferd."
+	]
+	"task.297BE0359C370E9F.title": "Ein gutes Pferd"
+	"quest.6CD02A93E704BA63.title": "Es kommt, wenn man ruft"
+	"quest.6CD02A93E704BA63.quest_desc": [
+		"Rufe dein Pferd mit einem Kupferhorn (Copper Horn)."
+	]
+	"task.5C27E90A4595DC54.title": "Es kommt, wenn man ruft"
+	"quest.77E88385EC7AC7AC.title": "Schwere Fracht"
+	"quest.77E88385EC7AC7AC.quest_desc": [
+		"Baue einen Karren. Reite mit deinem Pferd heran und spanne ihn mit Z an. Es gibt auch Karren zum Pflügen, Säen und Ernten."
+	]
+	"task.794BAB4EF54F2D10.title": "Schwere Fracht"
+	"quest.06905A6B803D046F.title": "Bergab"
+	"quest.06905A6B803D046F.quest_desc": [
+		"Fahre mit einem Schlitten einen Hang hinunter."
+	]
+	"task.4383D0DB8F6F867F.title": "Bergab"
+	"quest.0FC5DD242945D5E4.title": "Geri und Freki"
+	"quest.0FC5DD242945D5E4.quest_desc": [
+		"Lass einen gezähmten Wolf einen Schlitten mit Truhe ziehen."
+	]
+	"task.5856FEA2509A3756.title": "Geri und Freki"
+	"quest.26A0ACA3879C2122.title": "Rauch, der nichts Gutes heißt"
+	"quest.26A0ACA3879C2122.quest_desc": [
+		"Finde ein Räuberlager. Das sind nicht deine Vettern."
+	]
+	"task.4A959F13572EA842.title": "Rauch, der nichts Gutes heißt"
+	"quest.0BE7CDC9D6A40FAB.title": "Plündere die Plünderer"
+	"quest.0BE7CDC9D6A40FAB.quest_desc": [
+		"Besiege 20 Plünderer oder Diener."
+	]
+	"task.682B8CD4DD80D0F8.title": "Plündere die Plünderer"
+	"quest.4E5209C8764637FF.title": "Die dunkle Halle"
+	"quest.4E5209C8764637FF.quest_desc": [
+		"Besorge dir ein Totem der Unsterblichkeit."
+	]
+	"quest.3FFB774BA42EFDF3.title": "Sie gehen wieder um"
+	"quest.3FFB774BA42EFDF3.quest_desc": [
+		"Besiege 15 Draugr."
+	]
+	"task.380B81132C71C900.title": "Sie gehen wieder um"
+	"quest.4D8D8A82CF306504.title": "Das Hügelgrab"
+	"quest.4D8D8A82CF306504.quest_desc": [
+		"Finde eine Gruft, ein Fort oder eine Bastion der Draugr. Achte auf Fallen am Boden."
+	]
+	"task.0B2A55BC2233D5DA.title": "Das Hügelgrab"
+	"quest.6419E37BCD89DD3C.title": "Herr des Grabes"
+	"quest.6419E37BCD89DD3C.quest_desc": [
+		"Besiege einen Draugr-Fürsten."
+	]
+	"quest.1A68C4C19459305E.title": "Die Maske spricht"
+	"quest.1A68C4C19459305E.quest_desc": [
+		"Besiege einen Drachenpriester. Sein Stab gehorcht nur den Zauberklassen."
+	]
+	"quest.4E3FD3DCA8FF2DCE.title": "Nidhöggs Kind"
+	"quest.4E3FD3DCA8FF2DCE.quest_desc": [
+		"Besiege einen Skelettdrachen. Er ruht in einem Drachenhügel."
+	]
+	"quest.624B150645F7980A.title": "Da kratzt etwas"
+	"quest.624B150645F7980A.quest_desc": [
+		"Finde einen der großen Dungeons unter der Erde: Katakomben, eine Skelettfestung oder ein Spinnennest."
+	]
+	"task.1DAF91127278E94F.title": "Da kratzt etwas"
+	"quest.32CDB7EC3F01DA60.title": "Türme und Tavernen"
+	"quest.32CDB7EC3F01DA60.quest_desc": [
+		"Finde ein Banditendorf, eine Windmühle der Illager und einen Minenkomplex."
+	]
+	"task.4A352DB4BFC1DF79.title": "Türme und Tavernen"
+	"task.7FA1CFCA54631D25.title": "Türme und Tavernen"
+	"task.2BA5BE2340082CD9.title": "Türme und Tavernen"
+	"quest.12F7546D312ADEF2.title": "Die Arena"
+	"quest.12F7546D312ADEF2.quest_desc": [
+		"Finde das Kolosseum."
+	]
+	"task.0049C88CCC7D4608.title": "Die Arena"
+	"quest.687A1CD478EBE5C0.title": "Prüfung im Kampf"
+	"quest.687A1CD478EBE5C0.quest_desc": [
+		"Öffne einen Tresor in einer Prüfungskammer."
+	]
+	"task.0B84CA5FE2F8A964.title": "Prüfung im Kampf"
+	"quest.089CE4B963421D0B.title": "Schiffe am Himmel"
+	"quest.089CE4B963421D0B.quest_desc": [
+		"Finde den Heavenly Rider, ein Schiff, das über den Wolken fährt."
+	]
+	"task.428D13FFB830FBDB.title": "Schiffe am Himmel"
+	"chapter.19A7BE496CB1B349.title": "Auf Fahrt"
+	"quest.2327A34735DBE4E7.title": "Ein Banner im Wind"
+	"quest.2327A34735DBE4E7.quest_desc": [
+		"Gründe ein Königreich oder tritt einem bei. Drücke dafür U. Die Gründung kostet 10 Smaragde, und du brauchst ein Banner mit Muster."
+	]
+	"task.740467A64426AF93.title": "Ein Banner im Wind"
+	"quest.69F12D08CD628075.title": "Dieses Land ist unser"
+	"quest.69F12D08CD628075.quest_desc": [
+		"Beanspruche Land für euer Königreich. Mit M öffnest du die Karte dafür. Fremde können dort weder bauen noch abbauen."
+	]
+	"task.2A89E0DC8648D59F.title": "Dieses Land ist unser"
+	"quest.7285ED58DF510B81.title": "Mehr als ein Kopf"
+	"quest.7285ED58DF510B81.quest_desc": [
+		"Habt mindestens zwei Spieler in eurem Königreich."
+	]
+	"task.3919921186AA6B21.title": "Mehr als ein Kopf"
+	"quest.484A052DEC92CF9D.title": "Der erste Speer"
+	"quest.484A052DEC92CF9D.quest_desc": [
+		"Heuere einen Soldaten an. Du findest sie in Dörfern, und ein einfacher Rekrut kostet 4 Smaragde. Bleib in seiner Nähe, damit die Quest ihn zählt."
+	]
+	"task.425B32507EF4CC1A.title": "Der erste Speer"
+	"quest.2B2B99C428B3FF82.title": "Ein Kriegstrupp"
+	"quest.2B2B99C428B3FF82.quest_desc": [
+		"Hab 5 eigene Soldaten um dich. Mit Y gibst du Befehle."
+	]
+	"task.0757D0970A5264AA.title": "Ein Kriegstrupp"
+	"quest.4B5698C4180306A7.title": "Die Hird"
+	"quest.4B5698C4180306A7.quest_desc": [
+		"Hab 15 eigene Soldaten um dich. Sie brauchen Essen und Sold, also füll eine Truhe für sie."
+	]
+	"task.2EC3E93AF2E919CD.title": "Die Hird"
+	"quest.722D43E7D6EC9398.title": "Die eiserne Wache"
+	"quest.722D43E7D6EC9398.quest_desc": [
+		"Baue einen Eisengolem."
+	]
+	"task.53055CA015789350.title": "Die eiserne Wache"
+	"quest.50D29C071DA360EC.title": "Mauern und Tor"
+	"quest.50D29C071DA360EC.quest_desc": [
+		"Baut eine Mauer mit Tor um euer Zuhause. Hakt das hier ab, wenn ihr euch traut, dahinter zu schlafen."
+	]
+	"quest.10FF51616C549F07.title": "Die große Halle"
+	"quest.10FF51616C549F07.quest_desc": [
+		"Baut eine Halle mit langer Tafel und einem Feuer in der Mitte. Jedes Königreich braucht einen Ort zum Prahlen."
+	]
+	"quest.3750A9AA1733E921.title": "Donner auf der Mauer"
+	"quest.3750A9AA1733E921.quest_desc": [
+		"Stelle eine Kanone (Cannon) für eure Mauern her."
+	]
+	"quest.2B892C867F46DA95.title": "Leuchtfeuer"
+	"quest.2B892C867F46DA95.quest_desc": [
+		"Entzünde ein Leuchtfeuer in eurem Königreich."
+	]
+	"task.63D869B7EB99B3DD.title": "Leuchtfeuer"
+	"chapter.70F5B56A9AD2589D.title": "Euer Königreich"
+	"quest.5E76029E864E59CE.title": "Das Land des Feuers"
+	"quest.5E76029E864E59CE.quest_desc": [
+		"Betritt den Nether. In den alten Liedern bewacht ihn der Riese Surt, aber heute ist er wohl nicht da."
+	]
+	"quest.58BC20835193A149.title": "Hallen der Feuerriesen"
+	"quest.58BC20835193A149.quest_desc": [
+		"Finde eine Netherfestung."
+	]
+	"task.24CBA481A7D21F7C.title": "Hallen der Feuerriesen"
+	"quest.128E0D3E20227447.title": "Brennende Ruten"
+	"quest.128E0D3E20227447.quest_desc": [
+		"Besorge dir eine Lohenrute."
+	]
+	"task.0DE75426D3A5FE7E.title": "Brennende Ruten"
+	"quest.06B6022EA4A4CE8E.title": "Es brodelt"
+	"quest.06B6022EA4A4CE8E.quest_desc": [
+		"Braue einen Trank."
+	]
+	"task.6978314D558675EB.title": "Es brodelt"
+	"quest.087608D8EC900853.title": "Drei schwarze Schädel"
+	"quest.087608D8EC900853.quest_desc": [
+		"Sammle drei Witherskelettschädel und beschwöre den Wither. Tu das weit weg von deinem Zuhause."
+	]
+	"task.7101E68459DDA21F.title": "Drei schwarze Schädel"
+	"quest.500BF64669EECAFA.title": "Der Hort der Schweine"
+	"quest.500BF64669EECAFA.quest_desc": [
+		"Plündere eine Truhe in einer Bastion. Trag Gold, wenn du hingehst."
+	]
+	"task.0D4564B38B14768B.title": "Der Hort der Schweine"
+	"quest.55118B78A940A81E.title": "Tief unter der Lava"
+	"quest.55118B78A940A81E.quest_desc": [
+		"Finde antiken Schrott."
+	]
+	"task.738607D60E33918F.title": "Tief unter der Lava"
+	"quest.19100119A0A20C2E.title": "Surts Rüstung"
+	"quest.19100119A0A20C2E.quest_desc": [
+		"Trage eine volle Netheritrüstung."
+	]
+	"task.3BDFB3D5E10DABA7.title": "Surts Rüstung"
+	"quest.057D6D2DEAE851FA.title": "Gelbe Glut"
+	"quest.057D6D2DEAE851FA.quest_desc": [
+		"Besorge dir einen Cincinnasitbarren. Das Erz gibt es nur im Nether."
+	]
+	"task.082EABD0A58136A7.title": "Gelbe Glut"
+	"quest.5C901BE1CA03CDBE.title": "Eine Esse, die Hitze mag"
+	"quest.5C901BE1CA03CDBE.quest_desc": [
+		"Schmilz etwas in einer Cincinnasit-Schmiede."
+	]
+	"task.322ACBCD82D6C192.title": "Eine Esse, die Hitze mag"
+	"quest.1496593DF739D183.title": "Härter als Gold"
+	"quest.1496593DF739D183.quest_desc": [
+		"Stelle Werkzeug aus Cincinnasit her."
+	]
+	"task.12D968D400A3567B.title": "Härter als Gold"
+	"quest.2F8344384393EC6E.title": "Mit Diamantkanten"
+	"quest.2F8344384393EC6E.quest_desc": [
+		"Finde die Schmiedevorlage für Diamant auf Cincinnasit. Sie liegt in Truhen im Nether."
+	]
+	"task.136A11A5580F2414.title": "Mit Diamantkanten"
+	"quest.0EF586D994069693.title": "Blut des Felsens"
+	"quest.0EF586D994069693.quest_desc": [
+		"Finde Rubinerz im Nether."
+	]
+	"task.01C010462D37B640.title": "Blut des Felsens"
+	"quest.566DFCC751FC7548.title": "Rot und hart"
+	"quest.566DFCC751FC7548.quest_desc": [
+		"Trage Rubinausrüstung."
+	]
+	"task.03F921163DDD929D.title": "Rot und hart"
+	"quest.350B9504E0CAE3D2.title": "Flammen als Mantel"
+	"quest.350B9504E0CAE3D2.quest_desc": [
+		"Trage flammende Rubinausrüstung. Die Vorlage dafür findest du in Truhen im Nether."
+	]
+	"task.3B6656B067A4DBED.title": "Flammen als Mantel"
+	"quest.4E7026D849F3C840.title": "Ein Wald im Feuer"
+	"quest.4E7026D849F3C840.quest_desc": [
+		"Finde einen Dschungel oder einen Sumpf im Nether."
+	]
+	"task.63C74752E0372182.title": "Ein Wald im Feuer"
+	"quest.60CF5D48A1708296.title": "Ruhmreiche Vergangenheit"
+	"quest.60CF5D48A1708296.quest_desc": [
+		"Finde eine verlassene Stadt im Nether."
+	]
+	"task.750D6C8654605110.title": "Ruhmreiche Vergangenheit"
+	"quest.61B215630D298470.title": "Muspelheim vermessen"
+	"quest.61B215630D298470.quest_desc": [
+		"Besuche alle Biome von BetterNether."
+	]
+	"task.6BC49418D2DA98D6.title": "Muspelheim vermessen"
+	"chapter.6E769A31C5CD515C.title": "Muspelheim"
+	"quest.6E40FD01251D4ECA.title": "Das Auge kennt den Weg"
+	"quest.6E40FD01251D4ECA.quest_desc": [
+		"Folge einem Enderauge bis zur Festung."
+	]
+	"task.022A94B16B880CE7.title": "Das Auge kennt den Weg"
+	"quest.6BEA5BAE2A67E6DF.title": "Ginnungagap"
+	"quest.6BEA5BAE2A67E6DF.quest_desc": [
+		"Betritt das End. Vor der Welt gab es nur die Leere, und hier ist noch etwas davon übrig."
+	]
+	"quest.278741170698DE78.title": "Nidhögg fällt"
+	"quest.278741170698DE78.quest_desc": [
+		"Besiege den Enderdrachen. Zerstöre zuerst die Kristalle."
+	]
+	"task.511087AFF3689037.title": "Nidhögg fällt"
+	"quest.4914EF42622F38DB.title": "Durchs Nadelöhr"
+	"quest.4914EF42622F38DB.quest_desc": [
+		"Geh durch ein Endtransitportal zu den äußeren Inseln."
+	]
+	"task.55A9745429D89D8B.title": "Durchs Nadelöhr"
+	"quest.3D44317EC9894FE0.title": "Freyjas Federkleid"
+	"quest.3D44317EC9894FE0.quest_desc": [
+		"Finde Elytren in einer Endsiedlung."
+	]
+	"task.6EC29CB05BF84C12.title": "Freyjas Federkleid"
+	"quest.4E18813F5F74B5AE.title": "Er stirbt nie ganz"
+	"quest.4E18813F5F74B5AE.quest_desc": [
+		"Hol den Drachen mit vier Enderkristallen zurück und kämpfe noch einmal."
+	]
+	"task.0DBE46C7B29C2AAF.title": "Er stirbt nie ganz"
+	"quest.26FE0F451731D3A1.title": "Metall der Leere"
+	"quest.26FE0F451731D3A1.quest_desc": [
+		"Gewinne einen Thallasiumbarren aus dem Erz im End."
+	]
+	"quest.11FA9578C72C572F.title": "Ein richtiger Hammer"
+	"quest.11FA9578C72C572F.quest_desc": [
+		"Besorge dir einen Hammer. Auf einem Amboss macht er aus Barren Platten."
+	]
+	"task.726D735EAC5E1261.title": "Ein richtiger Hammer"
+	"quest.4B8B96DA71893A78.title": "Zwei Metalle, ein Feuer"
+	"quest.4B8B96DA71893A78.quest_desc": [
+		"Stelle einen Endsteinschmelzofen her und schmilz darin einen Terminitbarren."
+	]
+	"quest.7AB5A137BD0EDE51.title": "Glänzend wie Bifröst"
+	"quest.7AB5A137BD0EDE51.quest_desc": [
+		"Besorge dir ein Rüstungsteil und ein Werkzeug aus Terminit."
+	]
+	"task.1A161A758F418247.title": "Glänzend wie Bifröst"
+	"task.7D034FEF815B153B.title": "Glänzend wie Bifröst"
+	"quest.57E94236C3C030E6.title": "Ewiger Stahl"
+	"quest.57E94236C3C030E6.quest_desc": [
+		"Baue ein Werkzeug aus Aeternium zusammen, dem härtesten Metall des Ends."
+	]
+	"task.085FB444CEBEB394.title": "Ewiger Stahl"
+	"quest.5A44628805A4B28B.title": "Das alte Ritual"
+	"quest.5A44628805A4B28B.quest_desc": [
+		"Besorge dir einen Elementarsockel und baue den Ritualkreis auf."
+	]
+	"task.02D66BED98CBF12F.title": "Das alte Ritual"
+	"quest.6F9CE4A69B8BBA0B.title": "Der Kreis schließt sich"
+	"quest.6F9CE4A69B8BBA0B.quest_desc": [
+		"Schließe ein Infusionsritual ab."
+	]
+	"task.73654929C953C964.title": "Der Kreis schließt sich"
+	"quest.68A2C45B19528C70.title": "Ein Tor ohne Besitzer"
+	"quest.68A2C45B19528C70.quest_desc": [
+		"Finde ein ewiges Portal."
+	]
+	"task.25EAEE306592EC60.title": "Ein Tor ohne Besitzer"
+	"quest.45368001C8480658.title": "Licht im Ring"
+	"quest.45368001C8480658.quest_desc": [
+		"Entzünde ein ewiges Portal und reise hindurch."
+	]
+	"task.4A0FD47DFF6F9351.title": "Licht im Ring"
+	"task.577B16C495E60F98.title": "Licht im Ring"
+	"quest.3854A62204197A31.title": "Hier wohnt jemand"
+	"quest.3854A62204197A31.quest_desc": [
+		"Finde ein Dorf im End."
+	]
+	"task.2B25D1519093FED1.title": "Hier wohnt jemand"
+	"quest.5657522ABCD46C5A.title": "Die Leere hat Gärten"
+	"quest.5657522ABCD46C5A.quest_desc": [
+		"Besuche alle Biome von BetterEnd."
+	]
+	"task.5CF4A2C7D9D9AF56.title": "Die Leere hat Gärten"
+	"chapter.532E81BA66CCBF67.title": "Das End"
+	"quest.0EDDF9C0D432ECD2.title": "Götter in Midgard"
+	"quest.0EDDF9C0D432ECD2.quest_desc": [
+		"Fünf Götter und Ungeheuer leben in Midgard, jeder in seinem eigenen Bau. Jeder von ihnen hütet ein Stück des Weges nach Walhalla."
+	]
+	"quest.65FE13618F4AF45D.title": "Der Weg nach Hause"
+	"quest.65FE13618F4AF45D.quest_desc": [
+		"Setze die fünf Fragmente zu einem Portalzeichen (Valhalla Portal Token) zusammen."
+	]
+	"quest.5BC2FF89C707BEE5.title": "Fester Boden im Himmel"
+	"quest.5BC2FF89C707BEE5.quest_desc": [
+		"Besorge dir harte Wolke (Hard Cloud). Du findest sie im Haus der Freya. Für das Tor brauchst du einen Rahmen, der 4 Blöcke breit und 5 hoch ist."
+	]
+	"quest.1F76F3CC81A0EA34.title": "Walhalla"
+	"quest.1F76F3CC81A0EA34.quest_desc": [
+		"Benutze das Zeichen im Rahmen und tritt hindurch."
+	]
+	"quest.498B19B416316B6C.title": "Allvater"
+	"quest.498B19B416316B6C.quest_desc": [
+		"Besiege Odin. Sein Thron steht in Asgard."
+	]
+	"task.189D9CB9BDC2BE3A.title": "Allvater"
+	"quest.252D1B9DD103EA22.title": "Götterdämmerung"
+	"quest.252D1B9DD103EA22.quest_desc": [
+		"Besiege Ragnarok an seinem Altar."
+	]
+	"task.68B24DE4B7399A6C.title": "Götterdämmerung"
+	"quest.2904BA2E0E21B805.title": "Nach Ragnarök"
+	"quest.2904BA2E0E21B805.quest_desc": [
+		"Odin und Ragnarok sind gefallen, der Drache ist tot, und du hast alle Bosse von Cataclysm besiegt. Die Welt ist wieder grün, und sie gehört dir."
+	]
+	"task.722B96DAA017FF1B.title": "Nach Ragnarök"
+	"task.7A4BEF504D2EBC39.title": "Nach Ragnarök"
+	"quest.53A2F1B44E692954.title": "Der Donnerer"
+	"quest.53A2F1B44E692954.quest_desc": [
+		"Besiege Thor."
+	]
+	"task.6DBC71483FEFE2CB.title": "Der Donnerer"
+	"quest.0A2EF2DF0E5E47E9.title": "Hinab zu Hel"
+	"quest.0A2EF2DF0E5E47E9.quest_desc": [
+		"Besuche Helheim. Es liegt in der Welt hinter dem Tor."
+	]
+	"task.49D9C9ED3E1FE606.title": "Hinab zu Hel"
+	"quest.43EBB4465A8D2FBB.title": "Der Lügner"
+	"quest.43EBB4465A8D2FBB.quest_desc": [
+		"Besiege Loki."
+	]
+	"task.22F47CDF6872D9E7.title": "Der Lügner"
+	"quest.06785AB311A0A4AF.title": "Felder der Wanen"
+	"quest.06785AB311A0A4AF.quest_desc": [
+		"Besuche Vanheim, die Heimat von Freya und Njörd."
+	]
+	"task.48577FC6630B7795.title": "Felder der Wanen"
+	"quest.1E12EAE95917D889.title": "Herrin der Falken"
+	"quest.1E12EAE95917D889.quest_desc": [
+		"Besiege Freya. In ihrem Haus steckt die Wolke, die du später brauchst."
+	]
+	"task.3BE18B26D00EF761.title": "Herrin der Falken"
+	"quest.0074E614B2628555.title": "Metall der Götter"
+	"quest.0074E614B2628555.quest_desc": [
+		"Besorge dir einen Götterbarren (God Ingot)."
+	]
+	"task.49331E60BC2FD90A.title": "Metall der Götter"
+	"quest.67461B9836C8398E.title": "Der Einhändige"
+	"quest.67461B9836C8398E.quest_desc": [
+		"Besiege Tyr."
+	]
+	"task.7DBAF9E5171DB4CC.title": "Der Einhändige"
+	"quest.35DBB5009BA8A970.title": "Die Midgardschlange"
+	"quest.35DBB5009BA8A970.quest_desc": [
+		"Besiege Midgardsormr."
+	]
+	"quest.47FD6E535C41D707.title": "Die Maschine schläft"
+	"quest.47FD6E535C41D707.quest_desc": [
+		"Stelle ein Mech-Auge (Mech Eye) her. Wirf es und folge ihm zur alten Fabrik. So findest du alle diese Bosse, jeden mit seinem eigenen Auge."
+	]
+	"task.6AD78581A2BB2D16.title": "Die Maschine schläft"
+	"quest.3FA9E4FF5E8A2FA3.title": "Der Harbinger"
+	"quest.3FA9E4FF5E8A2FA3.quest_desc": [
+		"Wecke den Harbinger und besiege ihn."
+	]
+	"task.312F6E2065671706.title": "Der Harbinger"
+	"quest.6BE084BB9774FA1C.title": "Die Seelenschmiede"
+	"quest.6BE084BB9774FA1C.quest_desc": [
+		"Folge im Nether einem Monster-Auge (Monstrous Eye)."
+	]
+	"task.2129E555AC65C39B.title": "Die Seelenschmiede"
+	"quest.467AD94682D9B40F.title": "Netherit-Monstrosität"
+	"quest.467AD94682D9B40F.quest_desc": [
+		"Besiege die Netherit-Monstrosität in ihrer Schmiede."
+	]
+	"task.36845657C8F359AF.title": "Netherit-Monstrosität"
+	"quest.2C15C20CE00A6440.title": "Die brennende Arena"
+	"quest.2C15C20CE00A6440.quest_desc": [
+		"Folge im Nether einem Flammen-Auge (Flame Eye)."
+	]
+	"task.053FB06BD4304012.title": "Die brennende Arena"
+	"quest.30F01DA2829E9A99.title": "Ignis"
+	"quest.30F01DA2829E9A99.quest_desc": [
+		"Stelle brennende Asche (Burning Ashes) her, lege sie auf den Altar des Feuers und besiege Ignis."
+	]
+	"task.78CE2A15FC2ABDC5.title": "Ignis"
+	"quest.6396C0D07511EC1D.title": "Die verfallene Zitadelle"
+	"quest.6396C0D07511EC1D.quest_desc": [
+		"Folge im End einem Leeren-Auge (Void Eye)."
+	]
+	"task.69F6DAB7F32B2827.title": "Die verfallene Zitadelle"
+	"quest.2966207F897FE450.title": "Enderwächter"
+	"quest.2966207F897FE450.quest_desc": [
+		"Besiege den Enderwächter."
+	]
+	"task.0FCA8F6650504009.title": "Enderwächter"
+	"quest.31A3E197EB1C5413.title": "Die verfluchte Pyramide"
+	"quest.31A3E197EB1C5413.quest_desc": [
+		"Folge einem Wüsten-Auge (Desert Eye)."
+	]
+	"task.2E239377C362E748.title": "Die verfluchte Pyramide"
+	"quest.75084F3CA2320097.title": "Uraltes Überbleibsel"
+	"quest.75084F3CA2320097.quest_desc": [
+		"Grabe im verdächtigen Sand der Pyramide, wecke das Überbleibsel und besiege es."
+	]
+	"task.6387D013D5E95E55.title": "Uraltes Überbleibsel"
+	"quest.229A8D7D40555BA0.title": "Die versunkene Stadt"
+	"quest.229A8D7D40555BA0.quest_desc": [
+		"Folge einem Abgrund-Auge (Abyss Eye) aufs Meer hinaus."
+	]
+	"task.6FFD2185656F294F.title": "Die versunkene Stadt"
+	"quest.52770CD62E52C0DE.title": "Der Leviathan"
+	"quest.52770CD62E52C0DE.quest_desc": [
+		"Bring dem Altar des Abgrunds ein Opfer des Abgrunds (Abyssal Sacrifice) und besiege den Leviathan. Nimm Tränke der Unterwasseratmung mit."
+	]
+	"task.1BE965C61F69ABED.title": "Der Leviathan"
+	"quest.35A8EE79A9F41BF0.title": "Das vereiste Gefängnis"
+	"quest.35A8EE79A9F41BF0.quest_desc": [
+		"Folge einem verfluchten Auge (Cursed Eye)."
+	]
+	"task.7D5D21FFAA90F69B.title": "Das vereiste Gefängnis"
+	"quest.766B77D980E8B68E.title": "Maledictus"
+	"quest.766B77D980E8B68E.quest_desc": [
+		"Beschwöre Maledictus in seinem Gefängnis und besiege ihn."
+	]
+	"task.48E1EA0E1905EBCF.title": "Maledictus"
+	"quest.11635C0DF2FDF693.title": "Die Akropolis"
+	"quest.11635C0DF2FDF693.quest_desc": [
+		"Folge einem Sturm-Auge (Storm Eye)."
+	]
+	"task.61F222581A5D1535.title": "Die Akropolis"
+	"quest.619E8E3231DC4863.title": "Skylla"
+	"quest.619E8E3231DC4863.quest_desc": [
+		"Besiege Skylla, die Kaiserin der Stürme."
+	]
+	"task.0F7660D4CCE0FA0D.title": "Skylla"
+	"chapter.13555632B3801227.title": "Walhalla und die großen Bosse"
+	"chapter.5D09E4BF892B2E35.title": "Dvergasmiðr (Zwergenschmied)"
+	"quest.058A2F410114B275.title": "Dvergasmiðr (Zwergenschmied)"
+	"quest.058A2F410114B275.quest_desc": [
+		"In Create dreht sich alles. Eine Quelle wie das Wasserrad erzeugt Drehung, Wellen und Zahnräder leiten sie weiter, und Maschinen verbrauchen sie. Halte W über einem Gegenstand aus Create, dann siehst du eine kurze Vorführung."
+	]
+	"task.605C302504E5442B.title": "Dvergasmiðr (Zwergenschmied)"
+	"quest.3B8648153E42340A.title": "In Legierung gefasst"
+	"quest.3B8648153E42340A.quest_desc": [
+		"Stelle ein Andesitgehäuse her. Stelle aus Andesit und Eisenklumpen Andesitlegierung her und benutze sie an einem entrindeten Stamm."
+	]
+	"task.736D7561F0063078.title": "In Legierung gefasst"
+	"quest.084B5F842EBE83D2.title": "Der Fluss arbeitet für dich"
+	"quest.084B5F842EBE83D2.quest_desc": [
+		"Treibe etwas mit einem Wasserrad an. Lass Wasser über das Rad fließen und setze eine Welle daran."
+	]
+	"task.7D357CA1370EA087.title": "Der Fluss arbeitet für dich"
+	"quest.215231D11C8C5640.title": "Großes Rad, kleines Rad"
+	"quest.215231D11C8C5640.quest_desc": [
+		"Verbinde ein großes Zahnrad mit einem kleinen. Ein großes Zahnrad dreht ein kleines daneben doppelt so schnell, das braucht aber auch doppelt so viel Kraft."
+	]
+	"task.707602066E8CE8E0.title": "Großes Rad, kleines Rad"
+	"quest.6683E02A0B7FF1D6.title": "Rang 1: Lehrling"
+	"quest.6683E02A0B7FF1D6.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine zweite Fähigkeit auf X frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.5BCBD43AB24A3548.title": "Rang 1: Lehrling"
+	"quest.4695EFD9BE04A59A.title": "Flach wie Fladenbrot"
+	"quest.4695EFD9BE04A59A.quest_desc": [
+		"Presse ein Blech in einer mechanischen Presse. Stelle ein Depot zwei Blöcke unter die Presse, oder ein Becken zum Verdichten."
+	]
+	"task.5472037B7022D16B.title": "Flach wie Fladenbrot"
+	"quest.37B1309F7E09677A.title": "Von Eisen gerührt"
+	"quest.37B1309F7E09677A.quest_desc": [
+		"Mische etwas in einem mechanischen Mixer. Stelle ein Becken zwei Blöcke unter den Mixer. Mit einem Lohenbrenner darunter wird aus Kupfer und Zink auch Messing."
+	]
+	"task.4740CB7D832F18F0.title": "Von Eisen gerührt"
+	"quest.7FC7646C698AD60E.title": "Blasebalg der Schmiede"
+	"quest.7FC7646C698AD60E.quest_desc": [
+		"Verarbeite Gegenstände im Luftstrom eines ummantelten Lüfters. Stelle Wasser, Feuer oder Lava vor den Lüfter. Wasser wäscht, Feuer räuchert und Lava schmilzt."
+	]
+	"task.7BEB4E881D1FC6D9.title": "Blasebalg der Schmiede"
+	"quest.15C58D13EA0C26F8.title": "Rang 2: Geselle"
+	"quest.15C58D13EA0C26F8.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.23498B9AFFCE2ACA.title": "Rang 2: Geselle"
+	"quest.1219CC0FF2EEC467.title": "Goldenes Zeitalter"
+	"quest.1219CC0FF2EEC467.quest_desc": [
+		"Stelle einen Messingrahmen her. Benutze einen Messingbarren an einem entrindeten Stamm. Messing öffnet dir alles, was mitdenkt."
+	]
+	"task.108968FEFA2AE8F8.title": "Goldenes Zeitalter"
+	"quest.5656F3A0D380FE6A.title": "Ymirs Zähne"
+	"quest.5656F3A0D380FE6A.quest_desc": [
+		"Treibe ein Paar Mahlwerkräder an. Setze zwei Räder mit einem Block Abstand und lass sie gegeneinander drehen. Sie verdoppeln dein Erz."
+	]
+	"task.6CFCD5FF12088F05.title": "Ymirs Zähne"
+	"quest.06C1E85C12241DE8.title": "Es bewegt sich!"
+	"quest.06C1E85C12241DE8.quest_desc": [
+		"Baue ein bewegliches Konstrukt mit Bohrern, Sägen oder Erntemaschinen. Setze Bohrer an einen mechanischen Kolben, ein Lager oder einen Lorenmonteur. Sekundenkleber hält die Blöcke zusammen."
+	]
+	"task.531C7BA75EE01D8B.title": "Es bewegt sich!"
+	"quest.0BD0F9A298DB4E70.title": "Rang 3: Meister"
+	"quest.0BD0F9A298DB4E70.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine ultimative Fähigkeit auf C frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.2850AEF01BBAFBEC.title": "Rang 3: Meister"
+	"quest.33637D8622D9414C.title": "Klein und genau"
+	"quest.33637D8622D9414C.quest_desc": [
+		"Baue ein Präzisionsgetriebe zusammen. Beginne mit einem Goldblech und lass Einsatzgeräte Zahnrad, großes Zahnrad und Eisenklumpen anbringen, fünfmal hintereinander."
+	]
+	"task.06B5D422B5B12DA6.title": "Klein und genau"
+	"quest.59080EE477ADAB0B.title": "Eine dritte Hand"
+	"quest.59080EE477ADAB0B.quest_desc": [
+		"Lass einen mechanischen Arm einen Gegenstand bewegen. Klicke erst an, wo der Arm nehmen und wo er ablegen soll, und setze ihn danach."
+	]
+	"task.1BF45C8B2BA44873.title": "Eine dritte Hand"
+	"quest.76189B4FE46ADABE.title": "Muspelheims Atem"
+	"quest.76189B4FE46ADABE.quest_desc": [
+		"Gewinne Kraft aus einer Dampfmaschine. Setze die Maschine an einen Flüssigkeitstank voll Wasser und heize ihn von unten mit Lohenbrennern."
+	]
+	"task.1500A62AF879899F.title": "Muspelheims Atem"
+	"quest.7A902DE9B93EBDEF.title": "Rang 4: Altmeister"
+	"quest.7A902DE9B93EBDEF.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.36B0957FF54A8F3A.title": "Rang 4: Altmeister"
+	"quest.5BBD9672F22E6947.title": "Eiserner Sleipnir"
+	"quest.5BBD9672F22E6947.quest_desc": [
+		"Baue deinen ersten Zug zusammen. Verlege Gleise, setze einen Bahnhof daran und baue den Zug mit Zugrahmen auf seinen Drehgestellen."
+	]
+	"task.20E03B66370A055E.title": "Eiserner Sleipnir"
+	"quest.3DD43F075645BE5C.title": "Volldampf"
+	"quest.3DD43F075645BE5C.quest_desc": [
+		"Betreibe einen Kessel auf höchster Stufe. Die höchste Stufe braucht einen großen Tank, viel Wasser und viele heiß brennende Lohenbrenner."
+	]
+	"task.7C3D6A5663577CC6.title": "Volldampf"
+	"quest.0F7212C73307F3F9.title": "Berge zermahlen"
+	"quest.0F7212C73307F3F9.quest_desc": [
+		"Betreibe Mahlwerkräder mit voller Geschwindigkeit. Volle Geschwindigkeit sind 256 Umdrehungen pro Minute. Rotationsgeschwindigkeitsregler bringen dich dorthin."
+	]
+	"task.62C6373C5556BE03.title": "Berge zermahlen"
+	"quest.6196A3961C214B1D.title": "Rang 5: Legende"
+	"quest.6196A3961C214B1D.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.47D2E7AADF4497D3.title": "Rang 5: Legende"
+	"chapter.4942B876C159B36B.title": "Lokaburr (Lokis Spross)"
+	"quest.713705265B0F94DE.title": "Lokaburr (Lokis Spross)"
+	"quest.713705265B0F94DE.quest_desc": [
+		"Dein Körper ist ein Schwarm winziger Würfel. Du beginnst mit der Schwarmform, dem Heimsprung auf O und deiner eigenen kleinen Insel. Die anderen Fähigkeiten von Skin Deep kaufst du mit Erfahrungsstufen."
+	]
+	"task.65CEB4A5AE7656A5.title": "Lokaburr (Lokis Spross)"
+	"quest.3C5AB7F47CBF3816.title": "Auseinanderfallen"
+	"quest.3C5AB7F47CBF3816.quest_desc": [
+		"Verbringe 10 Minuten in Schwarmform. Die Zeit wird zusammengezählt, du musst es also nicht am Stück schaffen."
+	]
+	"task.1EED11A00DDDCA34.title": "Auseinanderfallen"
+	"quest.3973002DF4E3297E.title": "Mehr als ein Trick"
+	"quest.3973002DF4E3297E.quest_desc": [
+		"Besitze 4 Skin-Deep-Fähigkeiten, die Schwarmform zählt mit. Öffne den Fähigkeitenbildschirm von Skin Deep und gib dort deine Stufen aus. Warte nicht zu lange, denn beim Sterben gehen Stufen verloren."
+	]
+	"task.0E4392A3AE3DA638.title": "Mehr als ein Trick"
+	"quest.2D7863310422C178.title": "Von einer Wolke gebissen"
+	"quest.2D7863310422C178.quest_desc": [
+		"Töte 10 Monster in Schwarmform. Kämpfe als Schwarm. Einzelne Zombies sind ein guter Anfang."
+	]
+	"task.19C35C0CEC49B097.title": "Von einer Wolke gebissen"
+	"quest.7EB11EF3F41AED30.title": "Rang 1: Lehrling"
+	"quest.7EB11EF3F41AED30.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine zweite Fähigkeit auf X frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.58AA4F76D1646279.title": "Rang 1: Lehrling"
+	"quest.7DAB49CA7389B431.title": "Geborgte Gestalt"
+	"quest.7DAB49CA7389B431.quest_desc": [
+		"Ersticke eine Kreatur, damit du ihre Gestalt kennst. Umhülle eine Kreatur mit deinem Schwarm, bis nichts mehr übrig ist. Danach kannst du ihre Gestalt annehmen."
+	]
+	"task.1882190AD772F3F3.title": "Geborgte Gestalt"
+	"quest.413C3D00E387D0C1.title": "Eine Handvoll Ichs"
+	"quest.413C3D00E387D0C1.quest_desc": [
+		"Besitze 8 Skin-Deep-Fähigkeiten. Auch Quests geben Erfahrung, und die zählt für diese Fähigkeiten."
+	]
+	"task.5A3DDAB2E1FA12FC.title": "Eine Handvoll Ichs"
+	"quest.43456FCA925E0622.title": "In Einzelteilen zu Hause"
+	"quest.43456FCA925E0622.quest_desc": [
+		"Verbringe eine Stunde in Schwarmform. Mit Schleichen und O öffnest du das Menü deiner Welten. Dort steht jede Welt, die du schon zu Fuß betreten hast."
+	]
+	"task.510E293B7D7271D2.title": "In Einzelteilen zu Hause"
+	"quest.5C48353207321236.title": "Rang 2: Geselle"
+	"quest.5C48353207321236.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.0A7E980982D2736B.title": "Rang 2: Geselle"
+	"quest.01E148B021217D24.title": "Fünf Gesichter"
+	"quest.01E148B021217D24.quest_desc": [
+		"Kenne die Gestalten von 5 Arten von Kreaturen. Auch Nutztiere zählen. Fang bei einem Dorf an."
+	]
+	"task.214870A09FC3E9FB.title": "Fünf Gesichter"
+	"quest.1D914DEF1021285D.title": "Gut geübt"
+	"quest.1D914DEF1021285D.quest_desc": [
+		"Besitze 13 Skin-Deep-Fähigkeiten. Dafür brauchst du viele Stufen. Ein dunkler Ort zum Kämpfen hilft."
+	]
+	"task.2356D926E497BA16.title": "Gut geübt"
+	"quest.5EC8522C911DA6C2.title": "Der Schwarm jagt"
+	"quest.5EC8522C911DA6C2.quest_desc": [
+		"Töte 100 Monster in Schwarmform. Dungeons sind voller Opfer, und die engen Gänge passen zu einem Schwarm."
+	]
+	"task.4F7F5C1E8BA68D45.title": "Der Schwarm jagt"
+	"quest.6B17C014B0DD9EDD.title": "Rang 3: Meister"
+	"quest.6B17C014B0DD9EDD.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine ultimative Fähigkeit auf C frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.27042329DD9E1808.title": "Rang 3: Meister"
+	"quest.64712686994652FF.title": "Lokis Kleiderschrank"
+	"quest.64712686994652FF.quest_desc": [
+		"Kenne die Gestalten von 12 Arten von Kreaturen. Im Nether und im Meer gibt es Gestalten, die du sonst nirgends findest."
+	]
+	"task.33F384B1A95DDF36.title": "Lokis Kleiderschrank"
+	"quest.7D568B3AC305D481.title": "Fast alles"
+	"quest.7D568B3AC305D481.quest_desc": [
+		"Besitze 18 Skin-Deep-Fähigkeiten. Jetzt sind nur noch die teuren Fähigkeiten übrig."
+	]
+	"task.1479A3F6ADFFACDE.title": "Fast alles"
+	"quest.1E82398088BD1A9B.title": "Kein Körper mehr"
+	"quest.1E82398088BD1A9B.quest_desc": [
+		"Verbringe 4 Stunden in Schwarmform. Niemand fragt mehr, welcher der Würfel du bist."
+	]
+	"task.4AB60A46D3E757DD.title": "Kein Körper mehr"
+	"quest.7F48DE594DD4B6FE.title": "Rang 4: Altmeister"
+	"quest.7F48DE594DD4B6FE.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.58E53D36DD1951BF.title": "Rang 4: Altmeister"
+	"quest.702E390EE8A2A27A.title": "Mutter der Ungeheuer"
+	"quest.702E390EE8A2A27A.quest_desc": [
+		"Kenne die Gestalten von 25 Arten von Kreaturen. Suche in allen Welten. Mit P kannst du Wesen verbannen, die dir im Weg sind."
+	]
+	"task.4977CFC7AAF7CB15.title": "Mutter der Ungeheuer"
+	"quest.22F496740FC5C8C8.title": "Nichts mehr zu lernen"
+	"quest.22F496740FC5C8C8.quest_desc": [
+		"Besitze 23 Skin-Deep-Fähigkeiten. Loki würde bei dir Unterricht nehmen."
+	]
+	"task.09FFF44A94D256FB.title": "Nichts mehr zu lernen"
+	"quest.53617C7E13B7E1C7.title": "Die Sonne verschlingen"
+	"quest.53617C7E13B7E1C7.quest_desc": [
+		"Töte 500 Monster in Schwarmform. Fenrirs Söhne jagen die Sonne über den Himmel. Du bist schneller."
+	]
+	"task.5E6F45B69AFF2D0F.title": "Die Sonne verschlingen"
+	"quest.18EC757C63EA8A7E.title": "Rang 5: Legende"
+	"quest.18EC757C63EA8A7E.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.5EF8EFE808119D28.title": "Rang 5: Legende"
+	"chapter.62A77F047D786310.title": "Rúnameistari (Runenmeister)"
+	"quest.4AFF1421B27966AF.title": "Rúnameistari (Runenmeister)"
+	"quest.4AFF1421B27966AF.quest_desc": [
+		"In Ars Nouveau setzt du deine Zauber aus Glyphen zusammen: erst eine Form, dann eine Wirkung. Schreibe sie mit B im Zauberbuch. Das abgenutzte Notizbuch erklärt dir alle Geräte."
+	]
+	"task.617FB6EA282AA457.title": "Rúnameistari (Runenmeister)"
+	"quest.496680E08D642236.title": "Erste Worte"
+	"quest.496680E08D642236.quest_desc": [
+		"Wirke 50 Zauber. Projektil und Abbauen ist ein guter erster Zauber. Mana kommt von selbst zurück."
+	]
+	"task.6F5996857510F6B5.title": "Erste Worte"
+	"quest.175D35FB97131815.title": "Licht in Flaschen"
+	"quest.175D35FB97131815.quest_desc": [
+		"Stelle ein Quellglas her. Ein Quellglas speichert Source. Ein Quelllink daneben füllt es, der vulkanische zum Beispiel aus brennbaren Dingen wie Holz und Kohle."
+	]
+	"task.7538835F7571AA2A.title": "Licht in Flaschen"
+	"quest.7F2921D14BC9930C.title": "Von Magie durchdrungen"
+	"quest.7F2921D14BC9930C.quest_desc": [
+		"Stelle eine Imbuement-Kammer her. Lege Amethyst oder Lapis hinein. Nach einer Weile wird daraus ein Quelljuwel, mit Source in der Nähe geht es schneller."
+	]
+	"task.5FB98BA21184EF17.title": "Von Magie durchdrungen"
+	"quest.6FB608C89C04891B.title": "Rang 1: Lehrling"
+	"quest.6FB608C89C04891B.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine zweite Fähigkeit auf X frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.6F0BB235A6D90BB0.title": "Rang 1: Lehrling"
+	"quest.7CDB45D24CE93437.title": "Die Maschine summt"
+	"quest.7CDB45D24CE93437.quest_desc": [
+		"Stelle einen Bezaubernden Apparat her. Setze ihn auf einen arkanen Kern und stelle Podeste darum. Die Zutaten kommen auf die Podeste."
+	]
+	"task.24516192DEF2FF4E.title": "Die Maschine summt"
+	"quest.0D0DDC9EC7D21279.title": "Blaue Felder"
+	"quest.0D0DDC9EC7D21279.quest_desc": [
+		"Beschaffe Magebloom-Samen. Die Samen stellst du mit dem Bezaubernden Apparat her. Aus der Pflanze wird Magieblütenfaser für Roben."
+	]
+	"task.3ADF678DB4D97BE8.title": "Blaue Felder"
+	"quest.66D2B3DDB57FDE92.title": "Zehn Glyphen"
+	"quest.66D2B3DDB57FDE92.quest_desc": [
+		"Lerne 10 Glyphen. Schreibe neue Glyphen am Tisch des Schreibers. Sie kosten Zutaten und Erfahrung."
+	]
+	"task.75614896714DDC79.title": "Zehn Glyphen"
+	"quest.7D4779625C111A95.title": "Rang 2: Geselle"
+	"quest.7D4779625C111A95.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.679AA6E4B7CA29D2.title": "Rang 2: Geselle"
+	"quest.4BA9A522C54C69C9.title": "Ein dickeres Buch"
+	"quest.4BA9A522C54C69C9.quest_desc": [
+		"Stelle das Zauberbuch des Magiers her. Das neue Buch fasst Glyphen der zweiten Stufe."
+	]
+	"task.7DC88AFC5778E92F.title": "Ein dickeres Buch"
+	"quest.3C3197D4064C5ADF.title": "Feuer, das zuhört"
+	"quest.3C3197D4064C5ADF.quest_desc": [
+		"Stelle ein Ritual-Kohlenbecken her. Lege eine Ritualtafel in das Becken und entzünde es. Rituale können das Wetter ändern oder Tiere rufen."
+	]
+	"task.3DEAE6E429A029ED.title": "Feuer, das zuhört"
+	"quest.784D9267C3FA3233.title": "Ein kleiner Helfer"
+	"quest.784D9267C3FA3233.quest_desc": [
+		"Gewinne einen Sternbunkel für dich. Wirf einem wilden Sternbunkel einen Goldklumpen zu. Danach trägt es Gegenstände für dich."
+	]
+	"task.28B5EC6BBFD386AA.title": "Ein kleiner Helfer"
+	"quest.7A4B63962729DC74.title": "Rang 3: Meister"
+	"quest.7A4B63962729DC74.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine ultimative Fähigkeit auf C frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.3580F14CC693608C.title": "Rang 3: Meister"
+	"quest.7DC9B6459E000736.title": "Huginns Vetter"
+	"quest.7DC9B6459E000736.quest_desc": [
+		"Binde einen Vertrauten an dich. Das Ritual der Bindung macht einen Helfer am Becken zu deinem Vertrauten."
+	]
+	"task.0FA88E6CF68C200C.title": "Huginns Vetter"
+	"quest.23D8806F65F07249.title": "Tür in der Luft"
+	"quest.23D8806F65F07249.quest_desc": [
+		"Öffne ein Warpportal. Baue einen Rahmen aus Quellstein und wirf eine Warp-Schriftrolle hinein, die einen Ort kennt. Das Portal braucht Source in der Nähe."
+	]
+	"task.5F1022E1F791117C.title": "Tür in der Luft"
+	"quest.1D179300C7C00CA6.title": "Vierundzwanzig Runen"
+	"quest.1D179300C7C00CA6.quest_desc": [
+		"Lerne 24 Glyphen, eine für jede alte Rune. Odin hing für seine Runen neun Nächte am Baum. Du brauchst nur Tinte."
+	]
+	"task.3061872A53940F33.title": "Vierundzwanzig Runen"
+	"quest.7F5E05C2A647087B.title": "Rang 4: Altmeister"
+	"quest.7F5E05C2A647087B.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.1B88BF03D0A93A06.title": "Rang 4: Altmeister"
+	"quest.7E7FE6879701715F.title": "Das letzte Buch"
+	"quest.7E7FE6879701715F.quest_desc": [
+		"Stelle das Zauberbuch des Erzmagiers her. Du brauchst dafür seltene Zutaten und einen Tribut der Wilden."
+	]
+	"task.55D2257A666A71C3.title": "Das letzte Buch"
+	"quest.5D843C34E545DBE1.title": "Drei Köpfe fallen"
+	"quest.5D843C34E545DBE1.quest_desc": [
+		"Erschlage die Wilden-Chimäre. Beschwöre sie mit dem Ritual, das die Wilden ruft. Bring Freunde mit."
+	]
+	"task.35966BE1FE076369.title": "Drei Köpfe fallen"
+	"quest.34B75DE31D1DFF2C.title": "Fünfzig Glyphen"
+	"quest.34B75DE31D1DFF2C.quest_desc": [
+		"Lerne 50 Glyphen. Bei so vielen Glyphen weiß niemand mehr, was du als Nächstes wirkst."
+	]
+	"task.7EE435470653CADD.title": "Fünfzig Glyphen"
+	"quest.5D1003646C5060FB.title": "Rang 5: Legende"
+	"quest.5D1003646C5060FB.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.7E601AE215F5ED9F.title": "Rang 5: Legende"
+	"chapter.23EFB786AFFF54AE.title": "Arinvörðr (Herdhüter)"
+	"quest.2AFB80F82FF40232.title": "Arinvörðr (Herdhüter)"
+	"quest.2AFB80F82FF40232.quest_desc": [
+		"Bei Farmer's Delight geht es um Messer, Brett, Topf und Pfanne. Dein Essen hält alle länger auf den Beinen als Brot, und nur du kannst es kochen."
+	]
+	"task.617C96F103DCF072.title": "Arinvörðr (Herdhüter)"
+	"quest.4A453FB168A67531.title": "Essen ist fertig"
+	"quest.4A453FB168A67531.quest_desc": [
+		"Stelle einen Kochtopf auf. Der Topf braucht Hitze von unten: ein Lagerfeuer, einen Herd oder Lava."
+	]
+	"task.3A23439072BA3A84.title": "Essen ist fertig"
+	"quest.619A254284C359D7.title": "Achte auf deine Finger"
+	"quest.619A254284C359D7.quest_desc": [
+		"Schneide etwas auf einem Schneidebrett. Lege etwas auf das Brett und benutze ein Messer daran. Kohl, Zwiebeln und Tomaten wachsen wild."
+	]
+	"task.65B13AEDA86C8A44.title": "Achte auf deine Finger"
+	"quest.2882E02A82121E0F.title": "Vier Teller"
+	"quest.2882E02A82121E0F.quest_desc": [
+		"Iss 4 verschiedene Gerichte deines Handwerks. Salat, Sandwich, Wrap, Suppe: Fang einfach an."
+	]
+	"task.15C5BB5061D6F8BC.title": "Vier Teller"
+	"quest.291B357F731643C5.title": "Rang 1: Lehrling"
+	"quest.291B357F731643C5.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine zweite Fähigkeit auf X frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.5630EC27E06C31CC.title": "Rang 1: Lehrling"
+	"quest.68D31F4AB657C221.title": "Pfanne über dem Feuer"
+	"quest.68D31F4AB657C221.quest_desc": [
+		"Stelle eine Bratpfanne auf. Stelle die Pfanne beim Schleichen auf eine Hitzequelle. Du kannst auch mit ihr in der Hand braten."
+	]
+	"task.3866B370B8F970FA.title": "Pfanne über dem Feuer"
+	"quest.0A4DB99FBA7FB1AC.title": "Gute schwarze Erde"
+	"quest.0A4DB99FBA7FB1AC.quest_desc": [
+		"Gewinne reichhaltige Erde aus organischem Kompost. Setze organischen Kompost und warte. Wasser und Pilze daneben machen es schneller."
+	]
+	"task.19A35CF6A5A3EBBF.title": "Gute schwarze Erde"
+	"quest.07627E524BA864A0.title": "Zehn Teller"
+	"quest.07627E524BA864A0.quest_desc": [
+		"Iss 10 verschiedene Gerichte deines Handwerks. Der Topf zeigt dir mit der Buchtaste Rezepte."
+	]
+	"task.0DA78B2F2DD47E48.title": "Zehn Teller"
+	"quest.091821D1416B5C65.title": "Rang 2: Geselle"
+	"quest.091821D1416B5C65.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.1C998D6246CA1FC3.title": "Rang 2: Geselle"
+	"quest.4FD4EEB90A72A7F7.title": "Eine Tafel für die Halle"
+	"quest.4FD4EEB90A72A7F7.quest_desc": [
+		"Tische ein Festmahl auf. Ein Festmahl macht die ganze Halle satt. Mit einer Schüssel nimmst du dir eine Portion."
+	]
+	"task.5F633D36B1DA37C5.title": "Eine Tafel für die Halle"
+	"quest.4816723E472BC51C.title": "Kost für den Weg"
+	"quest.4816723E472BC51C.quest_desc": [
+		"Iss ein Gericht, das dich lange nährt. Warme, sättigende Gerichte halten den Hunger minutenlang fern."
+	]
+	"task.1AB7E5A4F7DD5487.title": "Kost für den Weg"
+	"quest.70112AF3C1FDD2BC.title": "Hundert Schüsseln"
+	"quest.70112AF3C1FDD2BC.quest_desc": [
+		"Koche 100 Gerichte. Koche mehr, als du isst, und verkaufe den Rest. Mjöðhallarboð-Kopfgelder bezahlen gutes Essen."
+	]
+	"task.58F1CA8ED07F00B4.title": "Hundert Schüsseln"
+	"quest.73728C0D00F79107.title": "Rang 3: Meister"
+	"quest.73728C0D00F79107.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine ultimative Fähigkeit auf C frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.111D19A469594C13.title": "Rang 3: Meister"
+	"quest.1F1C55ED724886BE.title": "Unter den Bäumen"
+	"quest.1F1C55ED724886BE.quest_desc": [
+		"Ernte eine ausgewachsene Pilzkolonie. Pflanze einen Pilz im Schatten auf reichhaltige Erde und ernte die volle Kolonie mit einer Schere."
+	]
+	"task.041B4C8DD74FC882.title": "Unter den Bäumen"
+	"quest.0CBC10FD8173DEF0.title": "Tomaten am Seil"
+	"quest.0CBC10FD8173DEF0.quest_desc": [
+		"Ernte Tomaten, die an einem Seil hochgewachsen sind. Hänge Strohseile über die Tomatenpflanze, damit sie klettern kann."
+	]
+	"task.36FA5BCD2821CFA7.title": "Tomaten am Seil"
+	"quest.210466FBFA90A750.title": "Zwanzig Teller"
+	"quest.210466FBFA90A750.quest_desc": [
+		"Iss 20 verschiedene Gerichte deines Handwerks. Reis wächst im Wasser, und Fisch und Schinken bringen neue Gerichte."
+	]
+	"task.5FC99B19F023F52A.title": "Zwanzig Teller"
+	"quest.037040F09CAA9DF8.title": "Rang 4: Altmeister"
+	"quest.037040F09CAA9DF8.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.0E93F4E6E4D1FF37.title": "Rang 4: Altmeister"
+	"quest.6C65AF1896E35542.title": "Andhrimnir ebenbürtig"
+	"quest.6C65AF1896E35542.quest_desc": [
+		"Iss jedes Gericht auf der Liste des Meisterkochs. Bei den Fortschritten unter L siehst du, welche Gerichte dir noch fehlen."
+	]
+	"task.61AAC156D07E1E19.title": "Andhrimnir ebenbürtig"
+	"quest.7F0555411F257398.title": "Die schwarze Klinge"
+	"quest.7F0555411F257398.quest_desc": [
+		"Stelle ein Netheritküchenmesser her. Verbessere ein Diamantmesser am Schmiedetisch mit Netherit."
+	]
+	"task.429D705021C07E65.title": "Die schwarze Klinge"
+	"quest.223FD268E5EAD14A.title": "Ein Heer satt machen"
+	"quest.223FD268E5EAD14A.quest_desc": [
+		"Koche 500 Gerichte. Das sind eine Menge schmutzige Schüsseln."
+	]
+	"task.41C77ABCB61BD26E.title": "Ein Heer satt machen"
+	"quest.2AD838629132019E.title": "Rang 5: Legende"
+	"quest.2AD838629132019E.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.268C1998E4097C93.title": "Rang 5: Legende"
+	"chapter.596A99F904E8E53A.title": "Gullsáðmaðr (Goldsäer)"
+	"quest.66F668AFF42D6425.title": "Gullsáðmaðr (Goldsäer)"
+	"quest.66F668AFF42D6425.quest_desc": [
+		"In Mystical Agriculture wachsen Metalle und Edelsteine auf dem Feld. Alles beginnt mit Inferium: Das bekommst du aus seinem Erz, von Monstern und bald von deinen Pflanzen."
+	]
+	"task.029F04E7CFB6F472.title": "Gullsáðmaðr (Goldsäer)"
+	"quest.161ED6E469D81C1A.title": "Seltsame Samen"
+	"quest.161ED6E469D81C1A.quest_desc": [
+		"Ernte 32 reife mystische Pflanzen. Pflanze Inferiumsamen. Jede Ernte bringt dir Essenz."
+	]
+	"task.1CB8067346F00FCD.title": "Seltsame Samen"
+	"quest.6FE13B56ACF0B46F.title": "Ein Altar auf dem Feld"
+	"quest.6FE13B56ACF0B46F.quest_desc": [
+		"Stelle einen Infusionsaltar her. Stelle den Altar auf und setze acht Infusionssockel darum. Hier entstehen deine Samen."
+	]
+	"task.40ED4B2899E0E4B0.title": "Ein Altar auf dem Feld"
+	"quest.1798B4ACCA9F2F4F.title": "Zweite Essenz"
+	"quest.1798B4ACCA9F2F4F.quest_desc": [
+		"Stelle Prudentiumessenz her. Vier Inferiumessenzen und ein Infusionskristall ergeben eine Prudentiumessenz."
+	]
+	"task.402A71774344CAC4.title": "Zweite Essenz"
+	"quest.7338A1876EEB6885.title": "Rang 1: Lehrling"
+	"quest.7338A1876EEB6885.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine zweite Fähigkeit auf X frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.39DDAEA862ED4AA0.title": "Rang 1: Lehrling"
+	"quest.48C3BDB93CAAA2DD.title": "Drei Furchen"
+	"quest.48C3BDB93CAAA2DD.quest_desc": [
+		"Ernte 3 Arten mystischer Pflanzen. Natur-, Wasser-, Erd- und Feuersamen sind ein günstiger Anfang."
+	]
+	"task.65E867549730EBC0.title": "Drei Furchen"
+	"quest.21AEF1A4D927BCB7.title": "Dritte Essenz"
+	"quest.21AEF1A4D927BCB7.quest_desc": [
+		"Stelle Tertiumessenz her. Vier Essenzen einer Stufe ergeben eine der nächsten. Der Kristall nutzt sich dabei jedes Mal etwas ab."
+	]
+	"task.6C9D0CE172DBFA7F.title": "Dritte Essenz"
+	"quest.12C4B705618306E0.title": "Volle Scheunen"
+	"quest.12C4B705618306E0.quest_desc": [
+		"Ernte 250 reife mystische Pflanzen. Essenz-Ackerland und Wachstumsbeschleuniger unter dem Feld machen es schneller."
+	]
+	"task.4213B6B46E844EA1.title": "Volle Scheunen"
+	"quest.1418D297B6A12E3F.title": "Rang 2: Geselle"
+	"quest.1418D297B6A12E3F.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.4A2000F94D75209D.title": "Rang 2: Geselle"
+	"quest.6086341E5DCEAE6D.title": "Acht Furchen"
+	"quest.6086341E5DCEAE6D.quest_desc": [
+		"Ernte 8 Arten mystischer Pflanzen. Auch Eisen, Kupfer und Kohle wachsen. Verkaufe, was du nicht brauchst."
+	]
+	"task.2AF018E674D65E44.title": "Acht Furchen"
+	"quest.0DA39D7E6A529646.title": "Vierte Essenz"
+	"quest.0DA39D7E6A529646.quest_desc": [
+		"Stelle Imperiumessenz her. Imperium brauchst du für die Samen edler Metalle und Steine."
+	]
+	"task.5084812CDEE66F2F.title": "Vierte Essenz"
+	"quest.56F5A87CE16DAB0E.title": "Werkzeug, das wächst"
+	"quest.56F5A87CE16DAB0E.quest_desc": [
+		"Stelle einen Basteltisch her. An diesem Tisch setzt du Erweiterungen in Rüstung und Werkzeug aus Essenz ein."
+	]
+	"task.4E594B6840BF4D82.title": "Werkzeug, das wächst"
+	"quest.32784CDB4EAD5C61.title": "Rang 3: Meister"
+	"quest.32784CDB4EAD5C61.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine ultimative Fähigkeit auf C frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.283FF50023BAD0BD.title": "Rang 3: Meister"
+	"quest.6C56BCD754EE4C01.title": "Fünfzehn Furchen"
+	"quest.6C56BCD754EE4C01.quest_desc": [
+		"Ernte 15 Arten mystischer Pflanzen. Für jeden neuen Samen brauchst du die passende Essenz und etwas vom Material selbst."
+	]
+	"task.4FD21780324DE4EB.title": "Fünfzehn Furchen"
+	"quest.2F9F3C33DBD721B8.title": "Fünfte Essenz"
+	"quest.2F9F3C33DBD721B8.quest_desc": [
+		"Stelle Supremiumessenz her. Supremium ist die höchste der gewöhnlichen Essenzen."
+	]
+	"task.6BFBAA43BFB178DE.title": "Fünfte Essenz"
+	"quest.0E6E314F633FE282.title": "Ernte ohne Ende"
+	"quest.0E6E314F633FE282.quest_desc": [
+		"Ernte 1500 reife mystische Pflanzen. Eine Sense erntet gleich eine ganze Fläche."
+	]
+	"task.25C99C087F1B6477.title": "Ernte ohne Ende"
+	"quest.61582F68101C9A05.title": "Rang 4: Altmeister"
+	"quest.61582F68101C9A05.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.702C9FD434F4AE78.title": "Rang 4: Altmeister"
+	"quest.15B3A92D126F24D5.title": "Die Essenz erwecken"
+	"quest.15B3A92D126F24D5.quest_desc": [
+		"Stelle erweckte Supremiumessenz her. Dafür brauchst du den Erweckungsaltar und Essenzen der vier Elemente."
+	]
+	"task.0C772C4E82A997D4.title": "Die Essenz erwecken"
+	"quest.5554A6465F8097B3.title": "Freyrs Garten"
+	"quest.5554A6465F8097B3.quest_desc": [
+		"Ernte 25 Arten mystischer Pflanzen. Freyr selbst würde sich an deinen Zaun lehnen und staunen."
+	]
+	"task.1156C4DFDC217211.title": "Freyrs Garten"
+	"quest.0AFB3EFA367BC352.title": "Kristall ohne Abnutzung"
+	"quest.0AFB3EFA367BC352.quest_desc": [
+		"Stelle einen Meister-Infusionskristall her. Er nutzt sich nie ab. Das war also der letzte Kristall, den du herstellen musst."
+	]
+	"task.77D38332DAC9F8E1.title": "Kristall ohne Abnutzung"
+	"quest.79D4EF36B509AA25.title": "Rang 5: Legende"
+	"quest.79D4EF36B509AA25.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.5379598EE6CAB63E.title": "Rang 5: Legende"
+	"chapter.64F3C1ECEA7214D1.title": "Mjaðarvörðr (Methüter)"
+	"quest.3A9956B0BCE13DB8.title": "Mjaðarvörðr (Methüter)"
+	"quest.3A9956B0BCE13DB8.quest_desc": [
+		"Du zauberst keine Bienen herbei, du fängst sie. Mit O öffnest du deine Bienentasche. Die Bienen in der ersten Reihe leihen dir ihre Stärken, und als Schwarmjarl kannst du sie losschicken."
+	]
+	"task.3BAD3F7C4AB5CAA1.title": "Mjaðarvörðr (Methüter)"
+	"quest.52FA93DC80399FC7.title": "Erste Freundin"
+	"quest.52FA93DC80399FC7.quest_desc": [
+		"Setze eine Biene in deine Bienentasche. Benutze einen Bienenkäfig (Bee Cage) an einer wilden Biene und lege den Käfig in die Tasche."
+	]
+	"task.3EE8E9915D39512C.title": "Erste Freundin"
+	"quest.02FEDB6CC8659156.title": "Kleiner Schwarm"
+	"quest.02FEDB6CC8659156.quest_desc": [
+		"Setze 4 Bienenarten in deine Bienentasche. In jeder Landschaft gibt es andere Nester. Achte auf Holz, Sand und Stein mit Löchern."
+	]
+	"task.41199088143BB5AB.title": "Kleiner Schwarm"
+	"quest.297D68DDF9E26475.title": "Erste Ernte"
+	"quest.297D68DDF9E26475.quest_desc": [
+		"Lass Bienen in deiner Nähe 5 Ernten heimbringen. Siedle Bienen in einem Stock an und pflanze ihre Blumen daneben. Bleib in der Nähe, bis sie heimkommen."
+	]
+	"task.3DCA409D017890B2.title": "Erste Ernte"
+	"quest.1B7D7626AEF6C8C4.title": "Rang 1: Lehrling"
+	"quest.1B7D7626AEF6C8C4.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine zweite Fähigkeit auf X frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.29C323B6F183B20D.title": "Rang 1: Lehrling"
+	"quest.672EC8EFB01C1914.title": "Zehn Stimmen"
+	"quest.672EC8EFB01C1914.quest_desc": [
+		"Setze 10 Bienenarten in deine Bienentasche. Mit 10 Arten öffnet sich ein vierter Platz in der ersten Reihe."
+	]
+	"task.432D92B9DA9CB7BA.title": "Zehn Stimmen"
+	"quest.55D9E5B2EE2EDE9F.title": "Kinderstube"
+	"quest.55D9E5B2EE2EDE9F.quest_desc": [
+		"Züchte 8 Bienen. Füttere zwei Bienen mit ihren Blumen. Manche Paare bekommen Nachwuchs einer neuen Art."
+	]
+	"task.64850EA7FADEAA8B.title": "Kinderstube"
+	"quest.4EF15C0587D93733.title": "Fleißiger Stock"
+	"quest.4EF15C0587D93733.quest_desc": [
+		"Lass Bienen in deiner Nähe 60 Ernten heimbringen. In einen erweiterten Bienenstock (Advanced Beehive) mit Aufsatz (Expansion Box) passen mehr Bienen."
+	]
+	"task.64AC6587921DCD60.title": "Fleißiger Stock"
+	"quest.0D74F23834921CDD.title": "Rang 2: Geselle"
+	"quest.0D74F23834921CDD.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.5380CE0952C8B3BC.title": "Rang 2: Geselle"
+	"quest.4492AFECBBC9F510.title": "Gutes Blut"
+	"quest.4492AFECBBC9F510.quest_desc": [
+		"Besitze ein Gen der besten Stufe. Die Gene siehst du an der Biene im Käfig. Der Nachwuchs kommt nach den Eltern, also züchte die besten miteinander."
+	]
+	"task.3C37C5CDB4FD6D61.title": "Gutes Blut"
+	"quest.639D57EFDCD1FF55.title": "Weite Wiese"
+	"quest.639D57EFDCD1FF55.quest_desc": [
+		"Setze 18 Bienenarten in deine Bienentasche. Bienen, die Metalle und Edelsteine tragen, bekommst du durch Zucht."
+	]
+	"task.1D25690005A8011A.title": "Weite Wiese"
+	"quest.7988089C58863AF1.title": "Stechende Hilfe"
+	"quest.7988089C58863AF1.quest_desc": [
+		"Lass deine Bienen 25 Monster besiegen. Schicke deinen Schwarm auf Monster. Ein schlechtes Gemüt macht den Stich stärker."
+	]
+	"task.5D88084B107DDD68.title": "Stechende Hilfe"
+	"quest.254CF1C182D18C52.title": "Rang 3: Meister"
+	"quest.254CF1C182D18C52.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine ultimative Fähigkeit auf C frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.12917DF67444ACA9.title": "Rang 3: Meister"
+	"quest.1BD87291559A242C.title": "Alte Blutlinie"
+	"quest.1BD87291559A242C.quest_desc": [
+		"Besitze 8 Gene der besten Stufe. Produktivität macht deine Stärken größer, Ausdauer die Nachteile kleiner."
+	]
+	"task.09250AB91EB451AC.title": "Alte Blutlinie"
+	"quest.501C8589F4785E14.title": "Fünfundzwanzig Stimmen"
+	"quest.501C8589F4785E14.quest_desc": [
+		"Setze 25 Bienenarten in deine Bienentasche. Mit 25 Arten öffnet sich der fünfte Platz."
+	]
+	"task.129E898F88838934.title": "Fünfundzwanzig Stimmen"
+	"quest.2AC09666B2130A7D.title": "Fließender Honig"
+	"quest.2AC09666B2130A7D.quest_desc": [
+		"Lass Bienen in deiner Nähe 600 Ernten heimbringen. Jetzt lohnen sich mehrere Stöcke nebeneinander."
+	]
+	"task.05CEC3D2AAB0EC7D.title": "Fließender Honig"
+	"quest.48AD7CDECA5E81E8.title": "Rang 4: Altmeister"
+	"quest.48AD7CDECA5E81E8.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.08CBE8B31BFF3125.title": "Rang 4: Altmeister"
+	"quest.31A7EA24F1331CD0.title": "Vollkommene Brut"
+	"quest.31A7EA24F1331CD0.quest_desc": [
+		"Besitze 20 Gene der besten Stufe. Vollkommene Eltern bekommen meist auch vollkommene Kinder."
+	]
+	"task.558AD3DA97E52A31.title": "Vollkommene Brut"
+	"quest.344B7288F18E4BCC.title": "Vierzig Stimmen"
+	"quest.344B7288F18E4BCC.quest_desc": [
+		"Setze 40 Bienenarten in deine Bienentasche. Such auch im Nether und im End."
+	]
+	"task.1F72C5C4D6FA3632.title": "Vierzig Stimmen"
+	"quest.62CEF101DA065719.title": "Goldene Halle"
+	"quest.62CEF101DA065719.quest_desc": [
+		"Lass Bienen in deiner Nähe 2500 Ernten heimbringen. Eine Zentrifuge (Centrifuge) holt das Metall aus den Waben."
+	]
+	"task.057475DC1375AE3A.title": "Goldene Halle"
+	"quest.7ED822DA9C826D1F.title": "Rang 5: Legende"
+	"quest.7ED822DA9C826D1F.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.5D700492D348F0DC.title": "Rang 5: Legende"
+	"chapter.49F088C179AAA2A1.title": "Rótarvörðr (Wurzelhüter)"
+	"quest.686DB9C2FC2494FB.title": "Rótarvörðr (Wurzelhüter)"
+	"quest.686DB9C2FC2494FB.quest_desc": [
+		"Botania ist Magie aus Blumen. Aus mystischen Blumen werden Blütenblätter und daraus Blumen, die Mana erzeugen oder verbrauchen. Die Lexica Botania erklärt dir alles Schritt für Schritt."
+	]
+	"task.4112B5EFA260CD9F.title": "Rótarvörðr (Wurzelhüter)"
+	"quest.30DEEA59C5EEC3B5.title": "Blumen, die geben"
+	"quest.30DEEA59C5EEC3B5.quest_desc": [
+		"Stelle eine Blume her, die Mana erzeugt. Wirf Blütenblätter und danach einen Samen in eine mit Wasser gefüllte Blütenapotheke. Die Endoflamme verbrennt Kohle."
+	]
+	"task.1E0400D9CCB1246A.title": "Blumen, die geben"
+	"quest.2FCF01AD2E9BBD83.title": "Ein Becken voll Licht"
+	"quest.2FCF01AD2E9BBD83.quest_desc": [
+		"Stelle ein Manabecken her. Lebestein entsteht aus Stein neben einem reinen Gänseblümchen. Ein Manaverbreiter bringt das Mana von der Blume ins Becken."
+	]
+	"task.050A86F155198683.title": "Ein Becken voll Licht"
+	"quest.1E6B03F589444CBE.title": "Blumen, die arbeiten"
+	"quest.1E6B03F589444CBE.quest_desc": [
+		"Stelle eine Blume her, die Mana verbraucht. Das reine Gänseblümchen zählt. Setze Stein und Stämme um es herum."
+	]
+	"task.377555BDC8AFBCE2.title": "Blumen, die arbeiten"
+	"quest.1ED3EED0BA641D91.title": "Rang 1: Lehrling"
+	"quest.1ED3EED0BA641D91.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine zweite Fähigkeit auf X frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.46309651B19F8989.title": "Rang 1: Lehrling"
+	"quest.14707E499CE64447.title": "Rune auf lebendem Fels"
+	"quest.14707E499CE64447.quest_desc": [
+		"Stelle eine Rune auf dem Runenaltar her. Wirf die Zutaten auf den Altar, fülle ihn mit Mana, lege Lebestein dazu und benutze den Stab des Waldes."
+	]
+	"task.6FE5D98E2433E9FF.title": "Rune auf lebendem Fels"
+	"quest.53B7A06CF1136879.title": "Funken im Hain"
+	"quest.53B7A06CF1136879.quest_desc": [
+		"Stelle einen Funken her. Funken über den Becken schicken Mana schneller hin und her als jeder Manaverbreiter."
+	]
+	"task.09727A485B96F0A9.title": "Funken im Hain"
+	"quest.631EFA5A91B39893.title": "Schmuck der Wildnis"
+	"quest.631EFA5A91B39893.quest_desc": [
+		"Trage ein selbst gemachtes Schmuckstück. Stelle einen Ring oder Anhänger her und trage ihn in den zusätzlichen Plätzen deines Inventars."
+	]
+	"task.5DA572CD7880B60A.title": "Schmuck der Wildnis"
+	"quest.1FB68342DB1FA757.title": "Rang 2: Geselle"
+	"quest.1FB68342DB1FA757.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.60B5D6EFBA834A3F.title": "Rang 2: Geselle"
+	"quest.0DDDD193E4CF62A6.title": "Stahl aus der Erde"
+	"quest.0DDDD193E4CF62A6.quest_desc": [
+		"Stelle Terrastahl her. Baue die terrestrische Agglomerationsplatte und wirf Manadiamant, Manaperle und Manastahlbarren darauf. Das braucht ein halbes Becken Mana."
+	]
+	"task.32D203CEBF90178A.title": "Stahl aus der Erde"
+	"quest.76AD1ABDB817A63F.title": "Aus Blüten gebraut"
+	"quest.76AD1ABDB817A63F.quest_desc": [
+		"Braue etwas in einer botanischen Brauerei. Stelle eine Managlasampulle in die Brauerei und gib die Zutaten dazu. Das Gebräu reicht für mehrere Schlucke."
+	]
+	"task.7C02450A16CB115C.title": "Aus Blüten gebraut"
+	"quest.6509EB099C762968.title": "Licht als Waffe"
+	"quest.6509EB099C762968.quest_desc": [
+		"Feuere einen Mana-Blaster ab. Er verschießt Manastöße. Linsen verändern ihre Wirkung."
+	]
+	"task.12C42B8EC1CFC199.title": "Licht als Waffe"
+	"quest.703DC067828C7C2A.title": "Rang 3: Meister"
+	"quest.703DC067828C7C2A.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Er schaltet deine ultimative Fähigkeit auf C frei. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.7D172B2474E7052C.title": "Rang 3: Meister"
+	"quest.7E1DBF225B86459C.title": "Weg nach Alfheim"
+	"quest.7E1DBF225B86459C.quest_desc": [
+		"Öffne das Portal nach Alfheim. Baue den Rahmen aus Lebeholz mit einem Elfenportal-Herzstück und zwei Naturapylonen über Manabecken."
+	]
+	"task.23AAF797A16EEEE2.title": "Weg nach Alfheim"
+	"quest.7348C39B0BA7A6DE.title": "Von der Erde bewaffnet"
+	"quest.7348C39B0BA7A6DE.quest_desc": [
+		"Stelle eine Waffe aus Terrastahl her. Die Terraklinge schickt mit jedem Hieb einen Lichtstrahl los."
+	]
+	"task.415B3855FEEDF6AC.title": "Von der Erde bewaffnet"
+	"quest.00EF26006E2D7F72.title": "Worte in Blüten"
+	"quest.00EF26006E2D7F72.quest_desc": [
+		"Baue einen Manaverzauberer. Er überträgt Verzauberungen von Büchern auf deine Ausrüstung und verlangt dafür nur Mana."
+	]
+	"task.36424D9CD7CF0657.title": "Worte in Blüten"
+	"quest.70E9D8C479B7A8DA.title": "Rang 4: Altmeister"
+	"quest.70E9D8C479B7A8DA.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.5E42CEC1F09D500D.title": "Rang 4: Altmeister"
+	"quest.59760FEC609133EE.title": "Wächter Gaias"
+	"quest.59760FEC609133EE.quest_desc": [
+		"Erschlage einen Wächter Gaias. Opfere einen Terrastahlbarren an einem Leuchtfeuer, um das vier Gaiapylone stehen. Trag gute Rüstung."
+	]
+	"task.76EC03BD0312C785.title": "Wächter Gaias"
+	"quest.3C551F964CEC7481.title": "Freyjas Federn"
+	"quest.3C551F964CEC7481.quest_desc": [
+		"Trage eine Flügel-Tiara mit Flügeln. Die Tiara machst du aus dem, was der Wächter zurücklässt. Mit ihr fliegst du, solange du Mana hast."
+	]
+	"task.149CDE20164C401E.title": "Freyjas Federn"
+	"quest.2E6D9B798114E50B.title": "Gnade eines Traums"
+	"quest.2E6D9B798114E50B.quest_desc": [
+		"Erschlage den gestärkten Wächter Gaias. Nimm statt Terrastahl einen Gaia-Seelenbarren. Diesmal ist er viel stärker."
+	]
+	"task.0A8E76E3D41EECD2.title": "Gnade eines Traums"
+	"quest.38BDA3733DF51997.title": "Rang 5: Legende"
+	"quest.38BDA3733DF51997.quest_desc": [
+		"Erfülle zwei der drei Aufgaben dieses Rangs. Außerdem kannst du ab jetzt mehr Fähigkeitspunkte nutzen."
+	]
+	"task.4982A114147641D4.title": "Rang 5: Legende"
+}

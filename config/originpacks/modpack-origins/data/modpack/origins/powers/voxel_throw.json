@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:voxel_throw",
+  "cooldown_ticks": 20,
+  "name": {
+    "translate": "Loyal Moons"
+  },
+  "description": {
+    "translate": "Up to six cubes orbit you and grow back one by one, shaped from the ground you stand on. Each blocks one attack. Press the Class Skill key (R) to throw them all."
+  }
+}

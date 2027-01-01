@@ -1,0 +1,898 @@
+{
+	id: "4942B876C159B36B"
+	filename: "origin_voxel"
+	group: "061C8E1C05710811"
+	order_index: 1
+	icon: {
+		id: "minecraft:slime_block"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "713705265B0F94DE"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:slime_block"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "65CEB4A5AE7656A5"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/root"
+					criterion: ""
+				}
+			]
+			rewards: []
+			size: 1.5d
+			shape: "hexagon"
+			invisible: true
+			invisible_until_tasks: 1
+		}
+		{
+			id: "3C5AB7F47CBF3816"
+			x: 2.0d
+			y: -1.75d
+			icon: {
+				id: "minecraft:slime_ball"
+				count: 1
+			}
+			dependencies: [
+				"713705265B0F94DE"
+			]
+			tasks: [
+				{
+					id: "1EED11A00DDDCA34"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r1_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08AE6569B6DF5459"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "1F99833066E2912E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "3973002DF4E3297E"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:book"
+				count: 1
+			}
+			dependencies: [
+				"713705265B0F94DE"
+			]
+			tasks: [
+				{
+					id: "0E4392A3AE3DA638"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r1_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2780E33ABB21119F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "32DD450687982A3A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "2D7863310422C178"
+			x: 2.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			dependencies: [
+				"713705265B0F94DE"
+			]
+			tasks: [
+				{
+					id: "19C35C0CEC49B097"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r1_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4C894E48BF1A67C8"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "6F56132A50ABB327"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7EB11EF3F41AED30"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_helmet"
+				count: 1
+			}
+			dependencies: [
+				"3C5AB7F47CBF3816"
+				"3973002DF4E3297E"
+				"2D7863310422C178"
+			]
+			tasks: [
+				{
+					id: "58AA4F76D1646279"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0DDA5355474F4AA2"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2E383221521B93DA"
+					type: "item"
+					item: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "08BE1F143F02062F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7DAB49CA7389B431"
+			x: 6.0d
+			y: -1.75d
+			icon: {
+				id: "minecraft:lead"
+				count: 1
+			}
+			dependencies: [
+				"7EB11EF3F41AED30"
+			]
+			tasks: [
+				{
+					id: "1882190AD772F3F3"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r2_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7658EE481E9F6294"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2C2742C140D3FF48"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "413C3D00E387D0C1"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:writable_book"
+				count: 1
+			}
+			dependencies: [
+				"7EB11EF3F41AED30"
+			]
+			tasks: [
+				{
+					id: "5A3DDAB2E1FA12FC"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r2_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "014E479C9410B7C4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "15AB3012E8B81E81"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "43456FCA925E0622"
+			x: 6.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:slime_block"
+				count: 1
+			}
+			dependencies: [
+				"7EB11EF3F41AED30"
+			]
+			tasks: [
+				{
+					id: "510E293B7D7271D2"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r2_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DFDA8A2533B0AA8"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6014B3682448AC44"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "5C48353207321236"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			dependencies: [
+				"7DAB49CA7389B431"
+				"413C3D00E387D0C1"
+				"43456FCA925E0622"
+			]
+			tasks: [
+				{
+					id: "0A7E980982D2736B"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "27D99F33AF355BE5"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "566AF78034869BC8"
+					type: "item"
+					item: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "3F10875CB5EAC7EA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2A29C493B12464BB"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "01E148B021217D24"
+			x: 10.0d
+			y: -1.75d
+			icon: {
+				id: "minecraft:carved_pumpkin"
+				count: 1
+			}
+			dependencies: [
+				"5C48353207321236"
+			]
+			tasks: [
+				{
+					id: "214870A09FC3E9FB"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r3_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5E019AF8B0BF34F9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "167CB7CF50E37DBC"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1D914DEF1021285D"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:bookshelf"
+				count: 1
+			}
+			dependencies: [
+				"5C48353207321236"
+			]
+			tasks: [
+				{
+					id: "2356D926E497BA16"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r3_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "24DFA1490EF1C9FF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3CCB3483EDE3CADF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "5EC8522C911DA6C2"
+			x: 10.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:diamond_sword"
+				count: 1
+			}
+			dependencies: [
+				"5C48353207321236"
+			]
+			tasks: [
+				{
+					id: "4F7F5C1E8BA68D45"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r3_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7FF93B96AFA4392C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3C96E2CCCEB7216E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6B17C014B0DD9EDD"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"01E148B021217D24"
+				"1D914DEF1021285D"
+				"5EC8522C911DA6C2"
+			]
+			tasks: [
+				{
+					id: "27042329DD9E1808"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "507C2383FED142BB"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "45178E215E8DBC25"
+					type: "item"
+					item: {
+						id: "minecraft:ender_pearl"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "62B560419005FF79"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "32A0143BFE09037B"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "64712686994652FF"
+			x: 14.0d
+			y: -1.75d
+			icon: {
+				id: "minecraft:armor_stand"
+				count: 1
+			}
+			dependencies: [
+				"6B17C014B0DD9EDD"
+			]
+			tasks: [
+				{
+					id: "33F384B1A95DDF36"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r4_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "46C254741C3CB65E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "203AFF1DBECEF94F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "764C0EA9FDEEA7FD"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7D568B3AC305D481"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:enchanted_book"
+				count: 1
+			}
+			dependencies: [
+				"6B17C014B0DD9EDD"
+			]
+			tasks: [
+				{
+					id: "1479A3F6ADFFACDE"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r4_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "765B1C11794AE43E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6965852E3ED9388E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "000F6F0800FC138A"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1E82398088BD1A9B"
+			x: 14.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:end_crystal"
+				count: 1
+			}
+			dependencies: [
+				"6B17C014B0DD9EDD"
+			]
+			tasks: [
+				{
+					id: "4AB60A46D3E757DD"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r4_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "34A26FA519090D0E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7404C418C01C0240"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4D1F3AB25DA7B7BB"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7F48DE594DD4B6FE"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_helmet"
+				count: 1
+			}
+			dependencies: [
+				"64712686994652FF"
+				"7D568B3AC305D481"
+				"1E82398088BD1A9B"
+			]
+			tasks: [
+				{
+					id: "58E53D36DD1951BF"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r4"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "78CB3734563BB9C7"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "78E87E5171A0F339"
+					type: "item"
+					item: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "161E40B9DBB061D9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "42E2EA158686ADE1"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "702E390EE8A2A27A"
+			x: 18.0d
+			y: -1.75d
+			icon: {
+				id: "minecraft:dragon_head"
+				count: 1
+			}
+			dependencies: [
+				"7F48DE594DD4B6FE"
+			]
+			tasks: [
+				{
+					id: "4977CFC7AAF7CB15"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r5_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3BDA0536D156922D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "58670FAA11B1F1DC"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "452E3FCA54C9D69D"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "22F496740FC5C8C8"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:nether_star"
+				count: 1
+			}
+			dependencies: [
+				"7F48DE594DD4B6FE"
+			]
+			tasks: [
+				{
+					id: "09FFF44A94D256FB"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r5_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "10CFC52D7C46AB4E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7ADDACF50B8FB0C0"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "19187DD2AA47F20B"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "53617C7E13B7E1C7"
+			x: 18.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:netherite_sword"
+				count: 1
+			}
+			dependencies: [
+				"7F48DE594DD4B6FE"
+			]
+			tasks: [
+				{
+					id: "5E6F45B69AFF2D0F"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r5_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "069B79DF55F56792"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0F42A33682D26EEA"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "552F77D924E0CBA3"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "18EC757C63EA8A7E"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_helmet"
+				count: 1
+			}
+			dependencies: [
+				"702E390EE8A2A27A"
+				"22F496740FC5C8C8"
+				"53617C7E13B7E1C7"
+			]
+			tasks: [
+				{
+					id: "5EF8EFE808119D28"
+					type: "advancement"
+					advancement: "modpack:mastery/voxel/r5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "740F07DCE7CAE8AA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "58FDC21FF2DD7C7B"
+					type: "item"
+					item: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					count: 64
+				}
+				{
+					id: "30B98EA35613D476"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "60C280D5CAD7EC05"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+	]
+}

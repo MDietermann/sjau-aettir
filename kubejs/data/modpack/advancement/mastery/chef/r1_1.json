@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/root",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:cooking_pot"
+  },
+  "title": {
+   "translate": "Dinner's Ready"
+  },
+  "description": {
+   "translate": "Put down a cooking pot"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

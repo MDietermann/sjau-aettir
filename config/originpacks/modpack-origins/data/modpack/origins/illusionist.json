@@ -1,0 +1,10 @@
+{
+  "name": "Útgarðarefr (Trickster)",
+  "description": "In the hall of Utgard, Thor wrestled an old woman and lost. She was old age itself, and the whole hall was a trick. You have studied that evening closely. You leave copies of yourself the way others leave footprints. They stand very still, they look very brave, and they have never once complained about being hit.\n\nYou can leave a decoy behind. Monsters attack it and leave you alone.",
+  "icon": "minecraft:ender_eye",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:illusion_decoy"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r2",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:starbuncle_charm"
+  },
+  "title": {
+   "translate": "A Small Helper"
+  },
+  "description": {
+   "translate": "Win over a starbuncle"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

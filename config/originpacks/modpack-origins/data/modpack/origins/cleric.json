@@ -1,0 +1,10 @@
+{
+  "name": "Eirarhönd (Eir's Hand)",
+  "description": "Eir taught the healers, and the first thing she taught them was honey. It closes wounds, it cools fevers and it never spoils. The dead who walk can't stand the smell of it, which you have always counted as a second blessing.\n\nYou can heal yourself and your friends, and burn the undead.",
+  "icon": "minecraft:golden_apple",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:cleric_heal"
+  ]
+}

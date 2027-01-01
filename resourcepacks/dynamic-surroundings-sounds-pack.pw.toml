@@ -1,0 +1,12 @@
+name = "DynamicSurroundings_R26.zip"
+filename = "DynamicSurroundings_R26.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/x1a4wWrm/versions/LagkF0SW/DynamicSurroundings_R26.zip"
+hash-format = "sha512"
+hash = "5cb6a4094b9133f4d349d266a24073e2f52c021ca4d0680cd0cc29756c9ca6dcf7a99b0d3d113b75a80bafa3ceb843c58a18f0f5f7dbe37a098b212cbd601d0e"
+
+[update.modrinth]
+mod-id = "x1a4wWrm"
+version = "LagkF0SW"

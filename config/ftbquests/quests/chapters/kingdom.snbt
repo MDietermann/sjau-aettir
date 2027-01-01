@@ -1,0 +1,431 @@
+{
+	id: "70F5B56A9AD2589D"
+	filename: "kingdom"
+	group: "4886C7855E6788F4"
+	order_index: 4
+	icon: {
+		id: "minecraft:red_banner"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "2327A34735DBE4E7"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:white_banner"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "740467A64426AF93"
+					type: "advancement"
+					advancement: "modpack:quest/faction"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1F36F2F3181B57AF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "4A0418B639DE5731"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "69F12D08CD628075"
+			x: 1.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:filled_map"
+				count: 1
+			}
+			dependencies: [
+				"2327A34735DBE4E7"
+			]
+			tasks: [
+				{
+					id: "2A89E0DC8648D59F"
+					type: "advancement"
+					advancement: "modpack:quest/claim"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0378AA17B6B61764"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6BF753ECCED8428D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "442C33F39429B9EA"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "7285ED58DF510B81"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"69F12D08CD628075"
+			]
+			tasks: [
+				{
+					id: "3919921186AA6B21"
+					type: "advancement"
+					advancement: "modpack:quest/allies"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "36B96E9DE7B4A0E8"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "41A5BC832FC64B33"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "484A052DEC92CF9D"
+			x: 1.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			dependencies: [
+				"2327A34735DBE4E7"
+			]
+			tasks: [
+				{
+					id: "425B32507EF4CC1A"
+					type: "advancement"
+					advancement: "modpack:quest/recruit1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "715D3600F21929FF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "607716B1D7AF3E0E"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2B2B99C428B3FF82"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:crossbow"
+				count: 1
+			}
+			dependencies: [
+				"484A052DEC92CF9D"
+			]
+			tasks: [
+				{
+					id: "0757D0970A5264AA"
+					type: "advancement"
+					advancement: "modpack:quest/recruit5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0E82B3BF4DA0A1DF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "539C8C6FCB8CD4EA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "221E6BB2B03E8183"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "4B5698C4180306A7"
+			x: 4.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:diamond_sword"
+				count: 1
+			}
+			dependencies: [
+				"2B2B99C428B3FF82"
+			]
+			tasks: [
+				{
+					id: "2EC3E93AF2E919CD"
+					type: "advancement"
+					advancement: "modpack:quest/recruit15"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0916D2E6144E53BD"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5E35E463A972B1F1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2672E73BE7A430EF"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "722D43E7D6EC9398"
+			x: 1.5d
+			y: -1.5d
+			icon: {
+				id: "minecraft:carved_pumpkin"
+				count: 1
+			}
+			dependencies: [
+				"2327A34735DBE4E7"
+			]
+			tasks: [
+				{
+					id: "53055CA015789350"
+					type: "advancement"
+					advancement: "minecraft:adventure/summon_iron_golem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7877E62ED1E7257A"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "4D634A6534EFED73"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "50D29C071DA360EC"
+			x: 3.0d
+			y: -1.5d
+			icon: {
+				id: "minecraft:stone_brick_wall"
+				count: 1
+			}
+			dependencies: [
+				"722D43E7D6EC9398"
+			]
+			tasks: [
+				{
+					id: "537ED5444AFA9748"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2863476ACFBEB63E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "0029C8E95B5549C9"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "10FF51616C549F07"
+			x: 4.5d
+			y: -1.5d
+			icon: {
+				id: "minecraft:lantern"
+				count: 1
+			}
+			dependencies: [
+				"50D29C071DA360EC"
+			]
+			tasks: [
+				{
+					id: "785DB905EFCBB396"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5124C4A8CE0E8E34"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "017A63772269935D"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "3750A9AA1733E921"
+			x: 6.0d
+			y: -1.5d
+			icon: {
+				id: "supplementaries:cannon"
+				count: 1
+			}
+			dependencies: [
+				"10FF51616C549F07"
+			]
+			tasks: [
+				{
+					id: "14C1BC4000B1F478"
+					type: "item"
+					item: {
+						id: "supplementaries:cannon"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "26DB26D5DDFCA133"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "60FFD652FA036313"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2B892C867F46DA95"
+			x: 7.5d
+			y: -1.5d
+			icon: {
+				id: "minecraft:beacon"
+				count: 1
+			}
+			dependencies: [
+				"3750A9AA1733E921"
+			]
+			tasks: [
+				{
+					id: "63D869B7EB99B3DD"
+					type: "advancement"
+					advancement: "minecraft:nether/create_beacon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7805F590CF5001B0"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "265E44DF32FC68DE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "13EA0F01C28E5275"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+	]
+}

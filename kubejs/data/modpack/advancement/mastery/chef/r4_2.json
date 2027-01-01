@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r3",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:tomato"
+  },
+  "title": {
+   "translate": "Tomatoes on a Rope"
+  },
+  "description": {
+   "translate": "Harvest tomatoes that climbed a rope"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

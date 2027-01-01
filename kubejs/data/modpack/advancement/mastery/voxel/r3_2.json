@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r2",
+ "display": {
+  "icon": {
+   "id": "minecraft:bookshelf"
+  },
+  "title": {
+   "translate": "Well Practiced"
+  },
+  "description": {
+   "translate": "Own 13 Skin Deep skills"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

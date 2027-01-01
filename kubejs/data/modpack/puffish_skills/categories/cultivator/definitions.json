@@ -1,0 +1,1266 @@
+{
+ "a1": {
+  "title": {
+   "translate": "Long Rows"
+  },
+  "description": {
+   "translate": "+0.5 block reach"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:scaffolding"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a2": {
+  "title": {
+   "translate": "Field Walker"
+  },
+  "description": {
+   "translate": "+5% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "a3": {
+  "title": {
+   "translate": "Wide Sweep"
+  },
+  "description": {
+   "translate": "+0.5 block reach"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:scaffolding"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a4": {
+  "title": {
+   "translate": "Terraces"
+  },
+  "description": {
+   "translate": "Walk up full blocks without jumping"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_stairs"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.step_height",
+     "value": 0.4,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a5": {
+  "title": {
+   "translate": "Lucky Harvest"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a6": {
+  "title": {
+   "translate": "Living Soil"
+  },
+  "description": {
+   "translate": "Your crops grow twice as fast, and up to 6 blocks around you"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone_meal"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.living_soil"
+    }
+   }
+  ]
+ },
+ "a7": {
+  "title": {
+   "translate": "Long Rake"
+  },
+  "description": {
+   "translate": "+0.5 block reach"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:scaffolding"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a8": {
+  "title": {
+   "translate": "Early Riser"
+  },
+  "description": {
+   "translate": "+3% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b1": {
+  "title": {
+   "translate": "Strong Back"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": {
+   "translate": "Sun Hardened"
+  },
+  "description": {
+   "translate": "+1 armor"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b3": {
+  "title": {
+   "translate": "Fresh Air"
+  },
+  "description": {
+   "translate": "+10% healing received"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b4": {
+  "title": {
+   "translate": "Firm Footing"
+  },
+  "description": {
+   "translate": "+20% knockback resistance"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b5": {
+  "title": {
+   "translate": "Harvest Feast"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b6": {
+  "title": {
+   "translate": "Deep Roots"
+  },
+  "description": {
+   "translate": "+4 health\n+5% damage resistance"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:resistance",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b7": {
+  "title": {
+   "translate": "Barley Broth"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b8": {
+  "title": {
+   "translate": "Rough Hands"
+  },
+  "description": {
+   "translate": "+1 armor"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c1": {
+  "title": {
+   "translate": "Scythe Swing"
+  },
+  "description": {
+   "translate": "+4% melee damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.04,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "c2": {
+  "title": {
+   "translate": "Reaping"
+  },
+  "description": {
+   "translate": "+4% melee damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.04,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "c3": {
+  "title": {
+   "translate": "Quick Cuts"
+  },
+  "description": {
+   "translate": "+5% attack speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_sword"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c4": {
+  "title": {
+   "translate": "Threshing"
+  },
+  "description": {
+   "translate": "+5% critical hit chance"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_sword"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_chance",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c5": {
+  "title": {
+   "translate": "Digger"
+  },
+  "description": {
+   "translate": "+10% block breaking speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c6": {
+  "title": {
+   "translate": "Reaper"
+  },
+  "description": {
+   "translate": "+10% melee damage\n+20% critical hit damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_damage",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c7": {
+  "title": {
+   "translate": "Whetstone"
+  },
+  "description": {
+   "translate": "+3% melee damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.03,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "c8": {
+  "title": {
+   "translate": "Spade Work"
+  },
+  "description": {
+   "translate": "+15% speed with shovels"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 0.15,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "d1": {
+  "title": {
+   "translate": "Full Baskets"
+  },
+  "description": {
+   "translate": "+0.5 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "d2": {
+  "title": {
+   "translate": "Good Seed"
+  },
+  "description": {
+   "translate": "+0.5 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "d3": {
+  "title": {
+   "translate": "Water Carrier"
+  },
+  "description": {
+   "translate": "+10% swim speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "dolphins_grace"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d4": {
+  "title": {
+   "translate": "Straw Hat"
+  },
+  "description": {
+   "translate": "+10% healing from a full stomach"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "d5": {
+  "title": {
+   "translate": "Light Feet"
+  },
+  "description": {
+   "translate": "You never trample farmland"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.light_feet"
+    }
+   }
+  ]
+ },
+ "d6": {
+  "title": {
+   "translate": "Second Harvest"
+  },
+  "description": {
+   "translate": "Ripe crops have a 20% chance to drop everything twice"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.second_harvest"
+    }
+   }
+  ]
+ },
+ "d7": {
+  "title": {
+   "translate": "Almanac"
+  },
+  "description": {
+   "translate": "+10% vanilla experience"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d8": {
+  "title": {
+   "translate": "Field Lunch"
+  },
+  "description": {
+   "translate": "Harvesting a ripe crop has a 20% chance to fill one hunger point"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:carrot"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.field_lunch"
+    }
+   }
+  ]
+ },
+ "e1": {
+  "title": {
+   "translate": "Fence Builder"
+  },
+  "description": {
+   "translate": "+5% block breaking speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e2": {
+  "title": {
+   "translate": "Good Neighbours"
+  },
+  "description": {
+   "translate": "+10% damage by tamed animals"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:tamed_damage",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "e3": {
+  "title": {
+   "translate": "Cart Track"
+  },
+  "description": {
+   "translate": "+10% speed for animals you ride"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:saddle"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mount_speed",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "e4": {
+  "title": {
+   "translate": "Dry Boots"
+  },
+  "description": {
+   "translate": "Fall 2 blocks further without damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e5": {
+  "title": {
+   "translate": "Stone Cellar"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e6": {
+  "title": {
+   "translate": "Freyr's Blessing"
+  },
+  "description": {
+   "translate": "+2 luck\n+10% healing received\n+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e7": {
+  "title": {
+   "translate": "Wood Pile"
+  },
+  "description": {
+   "translate": "+15% speed when chopping wood"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_axe"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 0.15,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "e8": {
+  "title": {
+   "translate": "Scarecrow"
+  },
+  "description": {
+   "translate": "Mobs notice you 10% later"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "invisibility"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ }
+}

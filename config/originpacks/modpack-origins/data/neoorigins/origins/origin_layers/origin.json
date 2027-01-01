@@ -1,0 +1,16 @@
+{
+  "replace": true,
+  "order": 1,
+  "name": "origins.layer.origin",
+  "origins": [
+    "modpack:tinkerer",
+    "modpack:voxel",
+    "modpack:arcanist",
+    "modpack:chef",
+    "modpack:cultivator",
+    "modpack:beekeeper",
+    "modpack:druid"
+  ],
+  "allow_random": false,
+  "enabled": true
+}

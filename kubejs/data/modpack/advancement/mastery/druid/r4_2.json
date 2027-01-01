@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r3",
+ "display": {
+  "icon": {
+   "id": "botania:terra_sword"
+  },
+  "title": {
+   "translate": "Armed by the Earth"
+  },
+  "description": {
+   "translate": "Make a weapon of terrasteel"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

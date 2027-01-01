@@ -1,0 +1,12 @@
+name = "msjeifix-0.0.1.jar"
+filename = "msjeifix-0.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nVAlrYmz/versions/qsAjsnyf/msjeifix-0.0.1.jar"
+hash-format = "sha512"
+hash = "d12f59a4a569f5ec7473cf975e3435b616713aff63fec763266c874dea069301f688e53caf20bf86579455969cce4ca9da10ff44cd06077d365697a050ed696b"
+
+[update.modrinth]
+mod-id = "nVAlrYmz"
+version = "qsAjsnyf"

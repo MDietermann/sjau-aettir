@@ -1,0 +1,30 @@
+# Ars Nouveau belongs to the Arcanist. kubejs/server_scripts/origin_stages.js grants
+# and removes this stage, so it needs no triggers.
+[stage]
+id = "modpack:ars_nouveau"
+display_name = "Ars Nouveau"
+description = "Only the Rúnameistari (Runemaster) can use Ars Nouveau."
+icon = "ars_nouveau:novice_spell_book"
+# Personal, so an FTB Teams party with a Arcanist in it does not share Ars Nouveau.
+team_stage = false
+hidden = true
+
+[items]
+locked = ["mod:ars_nouveau"]
+
+[blocks]
+locked = ["mod:ars_nouveau"]
+
+# Covers recipes that turn Ars Nouveau items into vanilla ones.
+[recipes]
+locked_ids = ["mod:ars_nouveau"]
+
+# Everyone may carry and trade Ars Nouveau items. Using, placing and crafting stay locked.
+[enforcement]
+block_item_pickup = false
+block_item_inventory = false
+allowed_hotbar = ["ars_nouveau"]
+allowed_mouse_pickup = ["ars_nouveau"]
+
+[display]
+display_as_unknown_item = false

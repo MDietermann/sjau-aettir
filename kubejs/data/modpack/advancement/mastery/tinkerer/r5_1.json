@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r4",
+ "display": {
+  "icon": {
+   "id": "create:track_station"
+  },
+  "title": {
+   "translate": "Iron Sleipnir"
+  },
+  "description": {
+   "translate": "Assemble your first train"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

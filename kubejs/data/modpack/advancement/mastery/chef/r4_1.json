@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r3",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:brown_mushroom_colony"
+  },
+  "title": {
+   "translate": "Under the Trees"
+  },
+  "description": {
+   "translate": "Harvest a grown mushroom colony"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

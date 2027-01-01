@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/r2",
+ "display": {
+  "icon": {
+   "id": "productivebees:gene"
+  },
+  "title": {
+   "translate": "Good Blood"
+  },
+  "description": {
+   "translate": "Own a gene of the best grade"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+# Botania belongs to the Druid. kubejs/server_scripts/origin_stages.js grants
+# and removes this stage, so it needs no triggers.
+[stage]
+id = "modpack:botania"
+display_name = "Botania"
+description = "Only the Rótarvörðr (Rootwarden) can use Botania."
+icon = "botania:lexicon"
+# Personal, so an FTB Teams party with a Druid in it does not share Botania.
+team_stage = false
+hidden = true
+
+[items]
+locked = ["mod:botania"]
+
+[blocks]
+locked = ["mod:botania"]
+
+# Covers recipes that turn Botania items into vanilla ones.
+[recipes]
+locked_ids = ["mod:botania"]
+
+# Everyone may carry and trade Botania items. Using, placing and crafting stay locked.
+[enforcement]
+block_item_pickup = false
+block_item_inventory = false
+allowed_hotbar = ["botania"]
+allowed_mouse_pickup = ["botania"]
+
+[display]
+display_as_unknown_item = false

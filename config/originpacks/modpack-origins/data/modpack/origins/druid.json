@@ -1,0 +1,15 @@
+{
+  "name": "Rótarvörðr (Rootwarden)",
+  "description": "Three sisters tend the roots of the world. One spring they asked you to help, and you never quite went home. The Norns water the great tree, and you look after the small green things in its shade. The flowers know your name. They turn sun and rain into mana, and share it only with those patient enough to sit among them.\n\nOnly the Rótarvörðr (Rootwarden) can draw mana from flowers with Botania.",
+  "icon": "minecraft:allium",
+  "impact": "medium",
+  "order": 7,
+  "powers": [
+    "modpack:sun_drinker",
+    "modpack:quiet_heart",
+    "modpack:far_from_light",
+    "modpack:second_ability",
+    "modpack:ultimate",
+    "modpack:druid_toolkit"
+  ]
+}

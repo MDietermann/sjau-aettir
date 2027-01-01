@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "title": {
+    "translate": "Lokaburr (Lokiborn)"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:slime_block"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/end.png",
+  "starting_points": 1
+}

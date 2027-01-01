@@ -1,0 +1,15 @@
+{
+  "name": "Dvergasmiðr (Dwarven Smith)",
+  "description": "You were born to the sound of hammers, under a mountain that never slept. Your forefathers Brokkr and Sindri made the hammer of Thor on a bet, and they won it. Where others see a river, you see a wheel waiting to turn. Gods and kings have swords. It is your kind who decided what the swords were made on.\n\nOnly the Dvergasmiðr (Dwarven Smith) can build and run the machines of Create.",
+  "icon": "minecraft:piston",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:mountain_hands",
+    "modpack:forge_eyes",
+    "modpack:heavy_bones",
+    "modpack:second_ability",
+    "modpack:ultimate",
+    "modpack:tinkerer_toolkit"
+  ]
+}

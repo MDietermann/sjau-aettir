@@ -1,0 +1,3090 @@
+hash-format = "sha256"
+
+[[files]]
+file = "CREDITS-cinematic.txt"
+hash = "34fa9db255f8efdd0a4dbb12c7856d55c79d61d324dfb5d575767babd7ec501e"
+
+[[files]]
+file = "CREDITS-sounds.txt"
+hash = "f5a46a74cc816f84e8aa2efcb8a8ba3215f115c4b73f6d53020dda2ef7f94b42"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "8713ba8b83931a2f339552a09d39cd5891ea988589e93669b207d5bb6cbd060c"
+
+[[files]]
+file = "config/bclib/client.json"
+hash = "c984c70ba147cd3c61af13c2ba29afaae17c01cde831febccd12f061a14e424f"
+
+[[files]]
+file = "config/bountiful/bountiful.json"
+hash = "e9a31ee38235a5479b6d2f1259c784c9f85047537272e2843024c1d2f11c6a31"
+
+[[files]]
+file = "config/cinematic-client.toml"
+hash = "0e81d63c8b013b7ca205975d75951342863b38b6aec26801ce67d2f25731b181"
+
+[[files]]
+file = "config/dsurround/configs/dsurround/biomes.json"
+hash = "141f1fbd1844ff6c602f8f0d65f3b18487a5300fc2c480b548e2d43797f1ae17"
+
+[[files]]
+file = "config/dsurround/dsurround.json"
+hash = "8b5ad8441f3d2f973ba4a903212fe78328efbebac612fcec45df121a841994b0"
+
+[[files]]
+file = "config/eg_particle_interactions_config.json"
+hash = "a15453c7eb50eeba076d478664404ecc6e8a7df9b7af1ece0032b18ee71b49f8"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "ddadec0f82ef8988ab3147fac0574ff3e6f772b1b7946229eb5312c5be159a00"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arrival.snbt"
+hash = "eb1ec1989f4b4dd7d50cbf7046d6cce1406572e946f5715e48eb9a4e61da1f84"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/end.snbt"
+hash = "9262ea8e8957cc5665f83b03e1d60b298b0ed8fad0b5a8fc5dee9bf3e68ba06a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/kingdom.snbt"
+hash = "37be2e72808bf75aab4767b0b797412352b975a3e54030a96c4e477c1424d6ff"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/loot.snbt"
+hash = "b990ffbfb63b2312f038547eff62d9a69a424bd9b07dcc6da9f0e0f964d1db53"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/nether.snbt"
+hash = "fb2b119cc11789d9a9e7c031f2cdde5ab9f2e6ff64997a4e58badedf5bc4b462"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/origin_arcanist.snbt"
+hash = "2ebe5f33a7c9531dd8a81e6547bd86d8561bdbaf15aa8baed81655328cfbb632"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/origin_beekeeper.snbt"
+hash = "6ee116e8e0f8a20d5ae265d39983dfea83e1978763a3fd35953f29e1900a0e66"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/origin_chef.snbt"
+hash = "c9a7f89f06cb6d4238f356e756d4f04d6a9a46e895c423a4299a773e53607f6d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/origin_cultivator.snbt"
+hash = "1d2280d58351162dc1c0f1eb5da9f5aa8d07c88c7b585a5194246661ed04520f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/origin_druid.snbt"
+hash = "b09c22bf3923a1c1da9c1a90db2fa7a0e0bc46a2aac8e06fddd5a465c5c06bbd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/origin_tinkerer.snbt"
+hash = "f152b46b13ea16ef3ec79d692aa46199960000b406e83bc15e52c664239e7696"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/origin_voxel.snbt"
+hash = "64c5dc058d8190cfb16d52ef49fa9f55c612ca22c535827ba25cf45356de0f2f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/valhalla.snbt"
+hash = "dff4ec70d06039986b265583615c8c0d719468f4576d7c1abbd8cee2fe55422f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/village.snbt"
+hash = "39c6ade7a4bff95244fd6afec74fbf4b3030384316bc749464bca146cb8fd4e0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/voyage.snbt"
+hash = "ed78263a58541b64f639778f0f0febdac7605ad23495fcc8b7c3be478eb8743e"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "df0cebf3855a539dbd8f66aaa929c084c11d31d977b684992e03200c8995d93c"
+
+[[files]]
+file = "config/ftbquests/quests/lang/de_de.snbt"
+hash = "d1e08bb31caf103204e1de88f239a5b3e1cc20db21ebfa84e22feb2f59a27c82"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "fb94133692b2d5f555067dda2571579ccecad98628ee0a0e7efe0a507a3392dd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/epic.snbt"
+hash = "e8bde35c062e1e422982432c72ea8ad24d391a02afbc67ba34969378c2a52a86"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/good.snbt"
+hash = "cd38377172745f1a34ae96cfeb8acf9f8216e67481ade143e9f298a1d85e4f67"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/great.snbt"
+hash = "af5bf942266d66537b2d4f6b770be970a408bda98a473a63a9895dcb13d39986"
+
+[[files]]
+file = "config/iris.properties"
+hash = "ed616ccf8cb14e6dd4f9955a01e26efe5ace448076be72b5c3366308721feeb0"
+preserve = true
+
+[[files]]
+file = "config/mebahelcreaturesdraugr/creatures/spawns.json"
+hash = "ea71206715e45080e23939c705d0611092a900396de1a2bee5c1d290e09e9079"
+
+[[files]]
+file = "config/mebahelrpgrquest/hud_layout.json"
+hash = "8ae221ba94b7dd3aa29371d42740896c8a63add8e4b3b12b842c60a1f2531936"
+
+[[files]]
+file = "config/mebahelrpgrquest/mebahelrpgrquest_config.json"
+hash = "af3570ecd8a25b59b8b4d9007b065d51ada9c30f63a5d2dd925a7f86b1ad1824"
+
+[[files]]
+file = "config/modpack_bees.json"
+hash = "6a1a24945bd1955d17ec3324f4ea0f76319e10059d74bd671161eb534d549ba8"
+
+[[files]]
+file = "config/openpartiesandclaims-server.toml"
+hash = "5cb0c9d60d2fe251df08b0d895112903badda3681eae94efe9a6306109e39f46"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/arcanist.json"
+hash = "96b19552441cf29c86a31f3e3278575afb0e1265295092a81d75c681a2882f6c"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/arcanist_illusionist.json"
+hash = "cb1232dbc3fe1bf775fbdafcda6f8de0a276ae132352c0ddb0ddbacd5958170d"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/beekeeper.json"
+hash = "5e1c10f4edf7de7aa1f00ad374eb0539ce3cf6974834cedfc8e97cf036a01648"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/beekeeper_ranger.json"
+hash = "cdf4b67880f29533cd4ed8e15a86e456c86b9405cfde5b016c19865031325aab"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/chef.json"
+hash = "cbe53077e58e9ea802472fdae1139214aed84c8029dc4e15087e438e6ba428a1"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/chef_berserker.json"
+hash = "7f9015072fd1d1f19d0d142bab70ea950e6908117ccec4c1c8d7a5c11bc7c4ca"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/chef_rogue.json"
+hash = "5af6b8cdb6e6e0bd29ac2d71e7c1db9ad54c435261a7f2c94642ceeacd708141"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/cleric.json"
+hash = "693bdfb1da40bd884095f62f6855c6f677d58ff8dc9247fb437ccbb5e6b26316"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/cultivator.json"
+hash = "4c1b922abc10430c7af823535e9a939d5c01da582cfce0677cbe99207cb1ef03"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/cultivator_berserker.json"
+hash = "73956d62856c97c669d9cbc0d6b2631f22720ce992c47402886ac2a7c68af608"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/cultivator_guardian.json"
+hash = "4f5254880ecfa79bfa90a790d009f3f35a8584bfb2484839fee5159d134f6e5b"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/druid.json"
+hash = "bb6ec36b0dd45bfff110873a8d7354b6c8db6ce1fa6435e1e5062190248c9542"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/druid_cleric.json"
+hash = "52fa70bcf1afbd611b121c9c2a4a8f98d988a764795e9612be284e49caff4741"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/druid_duelist.json"
+hash = "efc455cc418d5dc8ad77e64c735c0e7338afc011db89a87dec5e19048f69ff45"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/duelist.json"
+hash = "f434d3c69e30983f19b6ede13a3d7aed5ff38b03f5f79a0b2fc31c95d9427afb"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/engineer.json"
+hash = "b09216fdb78b0c52b6eae60c8248213770dc36d00723c0173f3a710f562e5c2b"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/essencebound.json"
+hash = "197f88fbdc42cf5d4b6f13320cfc905f2ebef0e35a513b7a2ced9e7441cfb015"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/feastmaster.json"
+hash = "94c31903f86485b77c9d8768488087a84c432638e6818cc50e22c86b190e6e55"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/guardian.json"
+hash = "48cd5afac1db3c137dec772f873c6b35c32d92cde487517b491b0331ea37656f"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/hive_commander.json"
+hash = "9b32616541133a11ddf086725cc934ed533390f999325c3c2b5c9ead0449ca2a"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/illusionist.json"
+hash = "1e175d4f3cf5800a68040e794808d08652af0e371406bc4e1f50ae8ed64582d7"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/always_hungry.json"
+hash = "c136b2745a0e14bfc7b8efd7ea6a02af65fb43eb0976dd84eaf62ee834d7a833"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/arcanist_toolkit.json"
+hash = "95e4d964ca9509d5bffc26a06f98dea860492f75653e00d7c059334517e039f6"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/bee_bag.json"
+hash = "e9b6ac34b395f0fdafc06f9ebc07b5cdfd16201ef44d6f126e390a1d39cf3b6c"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/beekeeper_toolkit.json"
+hash = "facccdb367f32613febedb1a03e56af721f5a3bf27b402af1457e7967f8d79d8"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/berserk_rage.json"
+hash = "9b223259fc0f828a43a42db93d7558cd94131b8bee64f56fb7e0b3b77e2231c7"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/chef_toolkit.json"
+hash = "9018edcca5e09ba73fdd826b4a281ccb367929f4b4a53aadd85b542b6af6301a"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/cleric_heal.json"
+hash = "498ad4c76c5a9b27af7e4a34c616401c8a6f0e7e9cee4294c3adc6be9938b171"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/cultivator_toolkit.json"
+hash = "840ee06874bebd2f94eb02abdadbd99baa4331693d7690fbdced64f124440194"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/druid_toolkit.json"
+hash = "cd13d37d41886361e458f4f88dd1a60d09a7040e1b5bf1a769c658ded8f65b87"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/duelist_dash.json"
+hash = "edc1acf2687938c38b284310c3d351cdcf8ee1162b0e7c6e4e8b7dd69da479e3"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/engineer_turret.json"
+hash = "f99037a081769e2e676f4130dbf8a7b68c619350ad481582c6337e1ffbc0f603"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/essence_burst.json"
+hash = "1e0ed3d53b18ef454ffb8e39f7ff8056552640a7ce9399d499fbb162caac6f65"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/far_from_light.json"
+hash = "65d195cc7f452212517362bfdcb7423c48abe091d1ee96788851cff7ce0e61fc"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/feast_throw.json"
+hash = "905d429b19b460c18f03d196f50d06cedd95a784cf4ea35473ae2f9b323da7ba"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/field_rest.json"
+hash = "2052c775cb4a212e3e00ab8d6f874842bd320fde0a2beb43cbe58e73ec9dee08"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/forge_eyes.json"
+hash = "42eefc2f99a07b45d7d33f8d9f69583bd55282170757b6434c1909ceacf21e28"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/form_bear.json"
+hash = "f704281732945002959805838bb7d4bb660ef02fd33ee06bb7c91ecc417f2fbb"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/form_fenrir.json"
+hash = "d886f67c236a403da2544a470df42f6b3fb0139131b5d163f4341149ca45abad"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/form_hawk.json"
+hash = "d217f4f5d145cd32fba7f51e0c331cf438f58f8b5d35fe0350ff5760fc7176cb"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/form_wings.json"
+hash = "cae8543d3fef5e53f58157253730216313b3a57041617e4f939b87047cf7731d"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/form_wolf.json"
+hash = "25990291fabc4151938113dc19904740520f4951bba499c407e7bf49e70a96b7"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/good_appetite.json"
+hash = "466dee0faa84f30fc8d9ba5ca6b508a253d20e0d73bd2a07c1744703584e6c99"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/green_shadow.json"
+hash = "7b7388e8c187a85230705d4b7319678cfcca34a81f14cbceb129714b09f8787f"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/guard_taunt.json"
+hash = "5ada8da6c2cba48d0a8b0cbc2d0ced34a72c14e312ad38b7bb460498ca2deb80"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/hearth_skin.json"
+hash = "89a5590bc81f5db1815cfd5d6b0bf35b8bb1a67b14c8991f5692d4803be3496a"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/heavy_bones.json"
+hash = "e0af7278121681c86f58ae4eaad05f24d9e5de2d0910d3779826db9fca140cde"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/hive_friend.json"
+hash = "72978042417cd875b4f14d4f66733af4a06cfe302e23dbbc0be615ca299407a0"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/hive_order.json"
+hash = "4c8ddd0a4eef4414f83800880c0d3459546e2dd13ce9acd95471682c8c90b129"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/homesick.json"
+hash = "da1868d64f3a6d5557a151da3c496ca8f39d77692e5a2bf0a6218b69841a114a"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/honey_blood.json"
+hash = "04f095748bb6b61d5fc709cf1c771aeb1bf6b88bd94ac944e44b444f8ae4c939"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/illusion_decoy.json"
+hash = "950feb324cfec82600e7e8b0531ce7ade74473e6aeca681813630e371de6e882"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/light_pieces.json"
+hash = "e21b97fe22991e64124f7db4c88db61a3667e324c59068a8184953378b4a11fb"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/loose_fit.json"
+hash = "8d21df2748384c396c0894590e6e84cd93095eec94d731851584a844922914e0"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/mountain_hands.json"
+hash = "ff085f66e30a6f75a05b203dd7aac054f176c04d139a3d50a711a3adb34ea05e"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/never_there.json"
+hash = "59f6c99a3427a0bd1f4cb1c0a231a606ebda72253a6ea1f8b206f65211bf6440"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/odins_thirst.json"
+hash = "f6d8cd9edecef9577f7bcdfc77515234fbcd4a13bb1ca70c3480f2608b136b2c"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/price_of_knowing.json"
+hash = "bdcf7adb4e7a1fbf376d4c02de2977301c5e08f538dee2ee8ceef6a1009a0b2d"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/quiet_heart.json"
+hash = "d4f84b5d15a7360ee317b383ad8bc71239e7e245d207d05bcb6a438e7085edbd"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/ranger_volley.json"
+hash = "2e0f03c3a2117fd2ff3c9b5fa1f42c344396f7e0b9358b82156395980cc954d1"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/rogue_hide.json"
+hash = "9f510cf19b3c40ab8cc9062eb2efa2abfb3be2f4b2556a59632716b44932730b"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/rune_draw.json"
+hash = "71703083859385bc6c1bce30cffc47796028b384c361c90c2ba9e6e001dd1deb"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/rune_skin.json"
+hash = "3ad8f270a57e31e2967686a7d6f7ef2a9208944ffacdac6784d413f96215f2fa"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/second_ability.json"
+hash = "ecbf0575120a1307e9f36a30f1541afbbb967a5034d68e83e5b66f4f39802a68"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/shape_change.json"
+hash = "fa9675b53089d74e06ac96de90ff9a48a87e62ef3d1d6fd2ed39ff5284dcb1ae"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/sun_drinker.json"
+hash = "b67978ed7f1159648dae75196982194fb87262cf1ebfb53a804e92b93f013a13"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/tinkerer_toolkit.json"
+hash = "d870eeae797335dbd55aa5a8acb4db7af9edb0b4371dd9e9a4f6aec7e6b3d5d6"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/ultimate.json"
+hash = "1646e8751986b6d400fa448c757ec960f770b683989f16032d6a13832b5f4865"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/voxel_throw.json"
+hash = "6a86e3e8603fd2862ec07b09daa0e3c2cfaf0d8abeb3500f51c19c35f4b0cfd7"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/wax_skin.json"
+hash = "7e701bec713d5b391aa2e74c9610a0ea21a906bb1fdbc044a6382a3cf9c1dac1"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/world_bend.json"
+hash = "8e1bb9815f6c44868bcecf4c739261cd050813dc9bed01e499485b90ec78f449"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/powers/world_jump.json"
+hash = "02f853644d9451dfb2bed8c9890ed2205b897bd13fdf8cc778e2b25b94b9dd20"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/ranger.json"
+hash = "c71101f4df506744a859cf0b6d31d1b2f1176155221cd99adc2c1c0e7c197453"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/rogue.json"
+hash = "73d50c4cc39c531b119973343d1dda559b618cfc1a0db021b910759bc95f5318"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/runecaster.json"
+hash = "3cc5397a576929ab141613ef76fd805442f9bc92090e8a8f966f2fe848205ecf"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/shapeshifter.json"
+hash = "6ee0eb17fd8d307f205b606fc5357bdf14ed2a5a18a95b923b418fe71f8286de"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/tinkerer.json"
+hash = "16006fcf28f0def9bd8557989d3891f2b164a2dc66dd371cea0d15c223b32ccc"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/voxel.json"
+hash = "5fa533f2777f5212a664dbe828623a670a7cedc51e14bb83e78f4d04e4939d07"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/modpack/origins/voxelmancer.json"
+hash = "3f6cc6da24bfe6acbeaca8822dfcc5b78ca2efd3fbffcb85457441ba1caa004e"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/neoorigins/origins/origin_layers/class.json"
+hash = "d9c3f7b4719d2015c1474d8bca6b67cbfa1c982add3a8c23e58e257eb1d4a0f0"
+
+[[files]]
+file = "config/originpacks/modpack-origins/data/neoorigins/origins/origin_layers/origin.json"
+hash = "40c5b64e0ad9f7ce9de087b247c44c8f803ae5e659f6d3372f9004c070e28dcb"
+
+[[files]]
+file = "config/originpacks/modpack-origins/pack.mcmeta"
+hash = "f0d3be55a9a2623aa71799aa97b6248c48886383c300ca0e70ab1c843e69a4e2"
+
+[[files]]
+file = "config/progressivestages/progressivestages.toml"
+hash = "6facab523c447dad8910a6df003811c3d523a87b7bd1f15bb4b9cc0ec79a7e08"
+
+[[files]]
+file = "config/progressivestages/stages/ars_nouveau.toml"
+hash = "bb3308201f5d80fe463fa6d353a371eb4c783aba19699c2900c405f01ebf9baa"
+
+[[files]]
+file = "config/progressivestages/stages/botania.toml"
+hash = "9747123741cbc2e1709e703c396562e7075a6eae695858d6c532fd86bc4c1132"
+
+[[files]]
+file = "config/progressivestages/stages/create.toml"
+hash = "ae5b88e170576a9684e2994f0519e302d6d569d9862f69c06b0dc3a79af47379"
+
+[[files]]
+file = "config/progressivestages/stages/farmersdelight.toml"
+hash = "874eb248b51a385a2c81d2a9690a2f5aef58e940bc897b1aa3c9bc8d7c01ca29"
+
+[[files]]
+file = "config/progressivestages/stages/mysticalagriculture.toml"
+hash = "b1673405eb20018fa1d266f8a9b5a9fa187572e7e7ee3909a1ce9b2998758f29"
+
+[[files]]
+file = "config/progressivestages/stages/productivebees.toml"
+hash = "4659320e892e22b2f53c19c77e1ed108843408d78017f14ce69ea97f4e157976"
+
+[[files]]
+file = "config/recruits-server.toml"
+hash = "cfd7f551b8a05e6497b4b770aec41d3bac225ab9adc08f801c2faf5148613177"
+
+[[files]]
+file = "config/simplytents-common.toml"
+hash = "23f9fc438f47ff4e491c3fc3c5b259922c07305ed9535a45ff8732d2d4ca6084"
+
+[[files]]
+file = "config/sophisticatedbackpacks-server.toml"
+hash = "f464cbe0036cb1e98b73f1fc12afbd7e8b212fd1b75131d3434dec69b1e1672e"
+
+[[files]]
+file = "config/streamsreflowing-client.properties"
+hash = "3b86b93cb6aab4dc22bfc3ab87f5341c86fac755d35a99592ec191506d7d4ac2"
+
+[[files]]
+file = "config/subtle_effects/blocks.toml"
+hash = "f76d6b2afc39785fdecf7fd800557cf506dbb00803f80ad0f72ee3334cd3d88c"
+
+[[files]]
+file = "config/subtle_effects/general.toml"
+hash = "5b7790fe27eebbb0c78535a66fc6a9f48e1082c674b91f5dab3b061c55c48820"
+
+[[files]]
+file = "config/subtle_effects/items.toml"
+hash = "80e41b54cc502369acdf5406c5f4a81331bed72a18e861aab27c23c366b82197"
+
+[[files]]
+file = "config/wover/client.json"
+hash = "89617bcba14668cf42e039e769b8b5b51e5d685f4942460dfbb070566acb57df"
+
+[[files]]
+file = "kubejs/assets/bountiful/lang/de_de.json"
+hash = "5bb540fec29de6ea8de02c9acea0a8acd1c3419d20f4f5743e2d08d0ddb3c0da"
+
+[[files]]
+file = "kubejs/assets/bountiful/lang/en_us.json"
+hash = "9e8ccf8eb0c3618d1e2f00effe9c512a6d90c5701f79873119b391425eaeeded"
+
+[[files]]
+file = "kubejs/assets/modpack/lang/de_de.json"
+hash = "e3f408432f7c84a1cc4b4857ef3214d1d26104adf1b412ec8b00b0f76cb79be4"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/class_tree.de_de.png"
+hash = "27d2930eb3a5411163013e231452c8373248c6dd2feb3d707fa047329f2673f3"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/class_tree.png"
+hash = "16cf9c0ec31abe8ea67c9e3a3ef8a8adb82ca666e5f259abf3d7c9cb870a393f"
+
+[[files]]
+file = "kubejs/assets/neoorigins/textures/gui/themes/parchment/scroll_close_short.png"
+hash = "8cd937a0876dda64d2226ca92384b424a355433c9731a19b7b7adbb637ba2e3a"
+
+[[files]]
+file = "kubejs/assets/neoorigins/textures/gui/themes/parchment/scroll_open_short.png"
+hash = "332776d71dc32c836c5fe027597ef4aaf939c81c6e75c7e0b5bb697492f65390"
+
+[[files]]
+file = "kubejs/assets/orecracker/lang/de_de.json"
+hash = "af9c494b1cea4a1f91de0c775c7a2d541ffb856c3eb47f68d882aa281024bc5e"
+
+[[files]]
+file = "kubejs/assets/puffish_skills/lang/de_de.json"
+hash = "f5bd573c72f5fb912c6ac903c1914ac1d5caf87d8899920329bcffb55e0c2e80"
+
+[[files]]
+file = "kubejs/assets/simplytents/lang/de_de.json"
+hash = "3dc9c6bbf142bd67739e57e5d8f9d82e99eebcca28aec32740dc244fd805a493"
+
+[[files]]
+file = "kubejs/assets/simplytents/lang/en_us.json"
+hash = "0d2bffd8bf8642f7014e362830538072a3679dc4bf70f4104be2ff3b58af49a2"
+
+[[files]]
+file = "kubejs/assets/vikings/lang/de_de.json"
+hash = "d7390a09d8966d02da14cf4b846012ffb2781b45b1f3ba9f458af3017cc5ee72"
+
+[[files]]
+file = "kubejs/assets/vikings/lang/en_us.json"
+hash = "b3160c293f3b59eeafdfbfbd3742d14703262904845f963db44079db63d6ca64"
+
+[[files]]
+file = "kubejs/client_scripts/admin_role.js"
+hash = "f164672485bbeb4133cdd595daa5822f5b197b212ae353cda7ae1303d24d860b"
+
+[[files]]
+file = "kubejs/client_scripts/staff_tooltip.js"
+hash = "33b9f0e0a47dedf4eeb03d00a75d256eaa3e1b9ca3c717ef85dc85ba84d83e0f"
+
+[[files]]
+file = "kubejs/client_scripts/world_walker_keys.js"
+hash = "f01cec94f2972cbd2b7a57c337a8dc605831afd120cc39f8f10fd39447df3079"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/modpack/chef.json"
+hash = "38493b6e43f9ff5b7b6a42134e5886e414624dc1dca17b477c33a1e3830f06b0"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/modpack/grave.json"
+hash = "85e445d601e5a8857cd5a92b7479fc591729236548b2b7b9a875ee72c26c13bf"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/modpack/guild.json"
+hash = "f09872434b98fd5d53108137475eb218d3aefc314c4b3c785462eabe87284aff"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_decrees/modpack/raid.json"
+hash = "379fe296979310216e37347881b9ca8ac1dd3116ac3f8aed6f786d2ed551584b"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/modpack/armorer_rews.json"
+hash = "01d0060525db70d6301f0ae07ed2ee9a02d6fafa4a542e07d726b2424efe7996"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/modpack/grave_objs.json"
+hash = "59066072fda827b6b66c401e4e6b7f60ab9708f6c11b010cda9e9d751df16762"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/modpack/guild_objs.json"
+hash = "4d8d6f1d19b8c4602a714c6a73955e63a7bb1c8bec9521e9514abc8adeb86c14"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/modpack/guild_rews.json"
+hash = "3b957e75940d95253a043c7e6b0423f634d3cbc4d9554204e4d7ac35a371e41e"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/modpack/raid_objs.json"
+hash = "5e28f44641baf80c414cefa2b369ac7047d7dbe9e9b42314f55eaec60f0da04d"
+
+[[files]]
+file = "kubejs/data/bountiful/bounty_pools/modpack/toolsmith_rews.json"
+hash = "b18e4bf355fd730a2b05d1ba397e915c386610831c85a5f2ba268978b7f4e707"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/tags/worldgen/biome/has_structure/draugr_crypt.json"
+hash = "0b7094ae72afb69aba37439c7e8a36db2696ef2b44a9e9d0ba90bf91757809d6"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/worldgen/structure_set/dragon_mound.json"
+hash = "25968961c05911cd1261d6167a4a68bc6015ebc65c390508892c1074f3c9c807"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/worldgen/structure_set/dragon_priest_mound.json"
+hash = "1715f69a20f24cf5fd5416bcf9fab43f07c4f0b13323497a6f82be10eb393732"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/worldgen/structure_set/draugr_bastion.json"
+hash = "fdc4623673daa1ebdd241ebf30f1e7d42ac7ec3e5fd8b2fac421c5944b840494"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/worldgen/structure_set/draugr_fort.json"
+hash = "62ef2f7db33ae15cb92aa166c7627222e4a4ab0be6181e40c0d11cd271983bdd"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/worldgen/structure_set/draugr_tower.json"
+hash = "9f69c4d99ff80864037400a8b906dbc53bab5152ccbd66bec1343f81dabd7614"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/worldgen/structure_set/ruin.json"
+hash = "10fb0573618323e88969bd7736301e974c496f9097adaee7afdf833d080cd0a1"
+
+[[files]]
+file = "kubejs/data/mebahelcreaturesdraugr/worldgen/structure_set/simple_grave.json"
+hash = "8ff0eb61550469ec8d213109b7cbc60e11054ab86ea06f5fc1c66596f61a8ef7"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/structure/pillager_outpost.json"
+hash = "fde794c63d4ed52892c5727941531d41d1579eb2a7e3aca9548a2412aa79542c"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/structure/village_plains.json"
+hash = "4d362ab2d724ed45e4cc1e5051709e2941021fa96fd816dc5517edd0c273d4bf"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/structure/villages.json"
+hash = "4d362ab2d724ed45e4cc1e5051709e2941021fa96fd816dc5517edd0c273d4bf"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r1.json"
+hash = "2fda70501f8a8bfa60b6da6f5a64ca128f86300f1f9e2b6ab3a437d8d3f044f0"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r1_1.json"
+hash = "d666806e61c09f2393d0b10712168d9a55fb6ea4467a749fa5cac1951f7bcfe8"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r1_2.json"
+hash = "61c85fa597964c8889b6327a07e5802123c62de539b415b2839d81b40abadcea"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r1_3.json"
+hash = "1edb531cda65d949b8850c061332ac5e675aa5d35ecb29ef7a13bdd7ed0cc42b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r2.json"
+hash = "0dd96bf6cf8bdd5ffaebbd6b125b5dfbefb63b93c8a364838e7a9be06bba5262"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r2_1.json"
+hash = "228467a963b9a02de51d3f12348e0aaa30428d10933c50d3ba3233058dc006a6"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r2_2.json"
+hash = "f2f269bdc750bb9881d9471ee17a65b1265488cef112b2879a23dfedd4f943ba"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r2_3.json"
+hash = "dbb9c863df4a4c4828c5c7a30df1c1da1a8fde779d4f9bc9c916ed7755af9bf1"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r3.json"
+hash = "ae0b49523af81c507360d9779b5490ee7a89f95f50a84a7a43961320eec7ee94"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r3_1.json"
+hash = "84e8c31f83bac80f614c4e63e28afb07d7ea77462729ae0b788110ac0ce9e9f2"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r3_2.json"
+hash = "846ab5c513a75f49774288bc86726520fb9531045873c2f17089dd5b11999134"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r3_3.json"
+hash = "05b49c4c8ba12cf201fb15b10b3de5953ad3f9a0be26a9d903700b1d4b6bc3e9"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r4.json"
+hash = "9cd41a60bd7356264957cad3605d1c7f5e2e81c5e55635d47e63f4aa011a3f53"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r4_1.json"
+hash = "51024811420f9b3c39fe0ad7dc9fed54cb517b0dd5d9b96ab8142c9140353276"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r4_2.json"
+hash = "0d894d8bd54276528f2745be4025e7fc64a07e369a2e252111e86e6514246536"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r4_3.json"
+hash = "7c2df154c6f45d1e8f646f99f72dcb69ae1ef5aa137b1809fece56d5fc9ea05d"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r5.json"
+hash = "8cf9c7c653760b5e9e9a1d292cd67c23850b5c7c35309775adc719b4d4a58726"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r5_1.json"
+hash = "f6de8835d6adb36c95e9ce785d6ec76f37f91dc66fa588c3258ce03bebd3452a"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r5_2.json"
+hash = "47a85bf0a227384cfccace3174eb8e15c921f302a23bcd9c82ce24afcbd38fde"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/r5_3.json"
+hash = "3ba793fd3f580f0146c7244a7db49455f489ef685e595f6e7260e09e50ebbdf8"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/arcanist/root.json"
+hash = "0ef53f40e181b144b8868f388a0efc948571029cae1acbbf92e51a6468566423"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r1.json"
+hash = "138acbb9822bf5004ccb827fc4af85544ecbada7d3946cbe88aa0f2ef5db7ac3"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r1_1.json"
+hash = "c2b85f96adb99d07424be39e1ceb9e5863e755719379c7d461cfe40ffb7ebc41"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r1_2.json"
+hash = "a0165fa099110527a67fdb9f50d636ef9bf52bbc57215a64fa37229c2e77c358"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r1_3.json"
+hash = "f4b346a1a33be4026350ec7e692031745580e8982dc50cdbccbee3e41ada37b3"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r2.json"
+hash = "6045baf7b95b70ee1df7294b241251bb2608969d6986489fe604ea3c393114de"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r2_1.json"
+hash = "76e4bd10ffeca2030b93e153c0186e57bf0cbcf152c349387df6d721b571e7ec"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r2_2.json"
+hash = "76230aac5bf1ff9aad140d4f82d28f2257ea219d5cb10b4f92141c2a52d96f9a"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r2_3.json"
+hash = "095233cdf774ef09c60010fea7deeb1b17c00c88c1a1fe15afd712af42436024"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r3.json"
+hash = "4ac4d8d89da97cbb1dd60426f7b30e16fbf715dd8266a60136c7c25f8b035d5d"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r3_1.json"
+hash = "8cb967864f5a5d6d46be62c7c280739b817b1e5bbade2c7317e0f1af427123e4"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r3_2.json"
+hash = "17a2fb6e52fe9aba5028b07039d5bd9155183eb3c7754a0ec5692cd09d2dd656"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r3_3.json"
+hash = "a0b8bfb9d2ae7588975f38df8ccd74bcc348464578563a7a2458fd9bbe721a42"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r4.json"
+hash = "dd07bf083af27b31827c2e8f347569eccd3d46d2753077117b9405ba9fb27dc5"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r4_1.json"
+hash = "99dc4ac6d73cd11fd68915453e7d61c843c0abc9bae6b2c1abed111b326f1697"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r4_2.json"
+hash = "a305027644d60ab8401b399c9001e7359db40a4835b5235a83018f9a8a99add8"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r4_3.json"
+hash = "646dffffd19a19df7b61b7e4d4e0f19f8ec71099d60edc575ebd4c5c04f61806"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r5.json"
+hash = "b6767ddbfc16678b17f218a5995a68ac78e0001a273a151d17bffabd793a5c42"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r5_1.json"
+hash = "4f21cda63aec057d8465ae014766bdeb92da6409cc9dd35a9bacf5371ecf22b7"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r5_2.json"
+hash = "c91ab82df406516253bac2c1dc0512b5789abfcf8f1d3a7d696f529808d5f39d"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/r5_3.json"
+hash = "c1dcebaa64e621397ec27741ade9fff803afa4c3d4b4c393c0f84a90671e16f2"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/beekeeper/root.json"
+hash = "efb513142d8318e83ad99ec10216f2858d25d9126401e4189fded75fa92eb073"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r1.json"
+hash = "b8a3afebb455dcba15ed03d681dcc3d12b8530cd6864d926564201bc5e118ea8"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r1_1.json"
+hash = "480f9488d18fbbc25a3c848343d04720244d12e50d2e5f81ee6a0e0f2d3c1072"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r1_2.json"
+hash = "e018f3a4cfbf9d161e51fa208fabaa77789455845d0d76a270d2b1e3a08c75a4"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r1_3.json"
+hash = "36c17c74e99a5e1b5e23104c54eada12a364d93a640ac923b2a1d93c0a793a7e"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r2.json"
+hash = "6934bc182bea07ec7bd0f9fc4db055b8448567d2f2cba3ea72ab35dc4d4478b7"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r2_1.json"
+hash = "11c3f5b9e4b117c0d657da3960d9f2c3cf75f5a050d4ce2732367e6e9155dee9"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r2_2.json"
+hash = "e391f1edc015d3a0e193fc7bf1eb1479d6c8830554ec571b1848a8f2d3711fa0"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r2_3.json"
+hash = "4d02695f39fce37c64a1d510a33506687939d2206c4ae16c6c45c907bb6e0ad5"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r3.json"
+hash = "35292e6cba8a7efcb0f035c7a5274088968b629cc621b92220e18dd3e3151efe"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r3_1.json"
+hash = "24dc0a1cd1ed0bb9f162d34e33789b9a430528db1fee00db50c130a69ff9fd65"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r3_2.json"
+hash = "e7efd2436122e263850efef268add3784cd898f6807646477d1e9129f073a999"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r3_3.json"
+hash = "06d8dd991b464fbacbccc517885bd66043ad4fa80496c7c500ac57a0fd2258d7"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r4.json"
+hash = "06139b8ed40310f2f7bbc6ee5e7291c2ff0e9571ade39be9d7c8c78511f2f9fc"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r4_1.json"
+hash = "c9d7c5ca641db4faf1010502e72c49bb82d844af3677ec002e8d0a53ad05772b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r4_2.json"
+hash = "062dab1429a37f2e5f5263e9c47b1ee30311622fc6d5bf574406c01302ffd096"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r4_3.json"
+hash = "70a6eaeed75f78e1afa15dcf270750b7049d0c97865d60505c8874669bb7ce2b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r5.json"
+hash = "1187894de2a542adcea1841636f96ddf000a0705188b64b6c05cbbc486c1109b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r5_1.json"
+hash = "c0a84f9d9442c22c8a31e2a769b795bd52ae52b5e735d62b8ef70b8ef7b0e11f"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r5_2.json"
+hash = "feca0af1dd02a21785a4f54cb761fbe7248d74931172132a693d625e0b178e18"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/r5_3.json"
+hash = "25d9f570e842968cfa54e75583b9c8872dd713387daf9d3c32d2b4f58edddd49"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/chef/root.json"
+hash = "29bb05fce03214c044f6f727e6b3ca38fe6c5ef211f78f4d48b8d951c9b5267a"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r1.json"
+hash = "63b94615a4f112cac02fe9e0fe943bf978531fcd491ca6ab0bddc288c68e3b63"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r1_1.json"
+hash = "14d3fd60f817c1f241994bc869a8cb741b2214f12b24e8aa1ec1d34fd6b2c35e"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r1_2.json"
+hash = "bdab16f91eb23671503e154d9f766dfd5fa6ca2f2b74fa23ca5fd0d3889c45bd"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r1_3.json"
+hash = "dba7ac5d19d7fe112f36359d75c5c494d8cb4a661ac3a62e3c50e6998e03ccf9"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r2.json"
+hash = "b33ff9f3aad878b52804d4d9a4ee57a5b82eaa9038cd696d0a79cc05e2949a1b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r2_1.json"
+hash = "c812a90ae0f5a5f9363b5eb024a111941b5dc282a54385a542dfc7aa6070d4ba"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r2_2.json"
+hash = "65ea69c0c5659f70f3b05e181aa4c3775b81638cfe37e2b6ba4b912a61e4a4d1"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r2_3.json"
+hash = "ac0ec598bb2cbb6246c684187eed822097fab35233205218b9bfdf49b0f60943"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r3.json"
+hash = "5cac36a2bd07171e7bba8092f0526ede2fd0017a1ccef8eb68a38c370e24e01c"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r3_1.json"
+hash = "2774df77416c9df14cd24ce0dc340ef77c4c75158e904d80131f7dbcb6e7c1b4"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r3_2.json"
+hash = "0a5bffef3217998cdbdaf94ebd95649020bbdcd66e53e560e9d33b0c80dc7f95"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r3_3.json"
+hash = "3d13a0b43cc943aac8f63e4143fce8176c7205feb56c1c3219297bfff4ea0449"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r4.json"
+hash = "3d90a7fe47ee93352ffba308434d8115b5a868bfb9f794ce84389a937bfb3248"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r4_1.json"
+hash = "c30895ad5553aa4549ef00fbc19870c8d6dbc55fbc4f88f5ff9d24ef0afc8232"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r4_2.json"
+hash = "dd743c7fb029058c1f39fac7d40e2906a583e89d40508fc4ca504326a629ac51"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r4_3.json"
+hash = "7fbaa4208d6c20c3758f779184500b252870a6e4f848e794324be436af50abd0"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r5.json"
+hash = "29fc169385f7834575f9a41c2e5679ea89dbf8ed039a9e3e07b6499d1643e6d3"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r5_1.json"
+hash = "0baf31876450fe2511389cafa0f7f8685569a8dc6207ea3a481d9a6424144d0b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r5_2.json"
+hash = "e76657073b6ccb03b72c887d94392052f657e0a192903aeddbe23485ada75104"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/r5_3.json"
+hash = "22df35b70f28b4211bff0520375a4cf4f9c6960d33f7944952b5d0a10c46c0ce"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/cultivator/root.json"
+hash = "a5afa65732752a3575db98ec04532d883a99bb376bf1576c2dda64011e3054fe"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r1.json"
+hash = "a81e5145b799d07a06c90e6b8d1fe5f1abb03e15265650ea0cadc6d62921ed4d"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r1_1.json"
+hash = "9838142fdd8143a8b88eccb9f7902100a16aa3c4d174f1fc9a556cddec747cf0"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r1_2.json"
+hash = "963eeab7aaa7c249c4ff6f6989e75a1e9d368a308f61f0efe3897ed7288919a6"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r1_3.json"
+hash = "87985f87b897663aa4368560459f4ad3f365367b8c44e89fd517ff9632cc6a58"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r2.json"
+hash = "c248a08c4e80f414aad325509cfb9a5763a47ebf91b760ab369a627122a829e7"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r2_1.json"
+hash = "580b4622e811df1134bba1cbd47a0796c04ebcdadab7999e16670bd4e8a14b50"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r2_2.json"
+hash = "26ab291373b5c2391f740d8046aae9bc642774ba529d88f2df1d4cab6478727b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r2_3.json"
+hash = "9654739ef201afa9786db9f1fc67d5ea79a02668a8a80e8a94f88088eebbc97b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r3.json"
+hash = "e147f1b7e69a4baf37b9f66eefd8c4fcd6613b12332db6b5f39839cdc12ebc00"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r3_1.json"
+hash = "0aeb0c589b3d500423540ed0939571c08bd78a5d89d5b73680791eb5829bc8ac"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r3_2.json"
+hash = "8a43457694552bc958c1e89205bc722eba60eeeaf11166fd31af056423eccf23"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r3_3.json"
+hash = "52906b676013d2cc4380493c2b83af326caf2786f3548d12f844ae141c5e22fa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r4.json"
+hash = "53bb57cd5b945372489d1f5121445c495da94a2285be4b87560ccac8d9059336"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r4_1.json"
+hash = "765afd5901310e8404f25b44d03ff72b70a35047dcf6e3e2a30bcee931aca028"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r4_2.json"
+hash = "08c1fe643c3dc0a5bb35f97d17181fcbdade13a0a6b3b8b458710737f88032a4"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r4_3.json"
+hash = "313defe4fe8c15d0075e1e5c57c84bdb32cd2f978c199041e893c37add4fe1d6"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r5.json"
+hash = "5fe97af3f56bcd24d5e64d3aab30ae19471faf3faf32f9218f56282ff0a72a63"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r5_1.json"
+hash = "002efac48149ac6f70d1d232974273cc39f264997dc155d64738cb79c0fd9b90"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r5_2.json"
+hash = "8e478d8dbf42911543fdf7128a37ae524b0bf48f651d2fce779d823723763e89"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/r5_3.json"
+hash = "7fb017128d233d697bb20a7bec36992bf6d1eb61669298d50775329daeb86e99"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/druid/root.json"
+hash = "f1814e132ce28d5472ee81bed2c8b3ac19e3ad164cdc08ce57e2773d6dd79f0d"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r1.json"
+hash = "32dc5e903f014d5e07c5153a7acbb95471e871349d59a553167cbfa52205ac29"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r1_1.json"
+hash = "1f2e572a594d567f8f9b29e2056d9b26f50c58cd602ea7a99f90891801446fbc"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r1_2.json"
+hash = "37d1df8f6dcdd4cdaa240f9f7c605a6f217ab464426b748752bfad6b389862fb"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r1_3.json"
+hash = "745007f80f25a19a0510fb32cb7d394911b5835f9dec83f9102ca95b7d252c56"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r2.json"
+hash = "66d5ce785401cd4815d05006f9926005ccb21e5ea294399b0d9263f62730b29a"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r2_1.json"
+hash = "116a5c816c82d4e3ceb9c74684644db7172531f269523a7f9355af3ca964b0ed"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r2_2.json"
+hash = "8db1a2b2de25294c39b0e37425e1929b7a52e0ffcf71e1a1b98b432619c902b3"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r2_3.json"
+hash = "db4d8a1d02385248edd9906be6e6083e992a97f858aaa6ddf38c011fbd4b011f"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r3.json"
+hash = "9f7dd253d82178df35732accf8e1fad8ca14a8638809450755803317d6d67ab5"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r3_1.json"
+hash = "ac3711538316fa334281930655b13fd8db990287de5dde7c443676a6d2acf0c9"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r3_2.json"
+hash = "9001cdc81afed582a315a2d06ff03b4fb1409839de06586a64e9e291dfdf6707"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r3_3.json"
+hash = "5f66b3c1c3b31eb945d5b033360ae1d329dc1b76db318cb8d5beb865030293f6"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r4.json"
+hash = "767317e8fd740294b27767291e9cf660cb82cd2ddd0eb9b88297b157f4625d12"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r4_1.json"
+hash = "73b896a9e8bd7b710bd3b15bbf32ec5f1de8ab3dd5d35d25090fd01dedf3df75"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r4_2.json"
+hash = "d66e9edd4b46d9671e9d0ac22f5bbda695fd49658f19522811f4f417f9520724"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r4_3.json"
+hash = "ec9b393c30f7852b8ad81f2ed23aa2412653a0225ec7853843cdfaa88ed41afe"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r5.json"
+hash = "abcd88dfa160dc06962972c30f544b913b33680f14985310ae55137755ae4e96"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r5_1.json"
+hash = "f1c8fd60f5947dce8f0a5a743acfa46ddfd1061209617c98a6db01fa76f69112"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r5_2.json"
+hash = "27b1f63e610753a1b5b7d3b07c37b2e76070c645d1ebe3532dd2db27f3218523"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/r5_3.json"
+hash = "d47cf62858bb97e2e112f4b8457730a2dc6a63c8c86a93bbe09c89e28a15bde4"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/tinkerer/root.json"
+hash = "e05bbae8adf1730310cd375e5cb3f4b5251f7e599174a8791de5351debe888a7"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r1.json"
+hash = "745c4c992e16746f784012ef9953484a89f52c80d46457167961bbe3435da6dc"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r1_1.json"
+hash = "51b17700de5ff81f11897794662e3fdf56f2d622620a6310555a1d531edc0d0e"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r1_2.json"
+hash = "cb30635b5e0b928fb7323af1b78ac5ea16c3dbcab5961ab44bc6040cdaa45702"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r1_3.json"
+hash = "fb020ee10bc0e047baa85ead62ca42b1557b69209e92600c9e2e4654901aa566"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r2.json"
+hash = "4d40a5cf2f81681f6d1cbd78cb2b0fb565c477ad5bd41080c0da54460ffea54b"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r2_1.json"
+hash = "3beb19faaa9fa46a9f6ddd620abe1c9eb96115611a38320afb24794edc598108"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r2_2.json"
+hash = "031c76ad99657faa1fe3e90123b5cb9c0b9751cd806e045b734e979c7ad6f789"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r2_3.json"
+hash = "b25a1d790fdbec6a421a7322b682119669d91f850ddbf70af0fcd8e78a6c49c4"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r3.json"
+hash = "d0a3ad49a6e89639afccd5c13a20ed0a50b1867adf7ed6379bdb011ec808a618"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r3_1.json"
+hash = "301ab953037ebe379287ee45598c7f92f608441223241ed8a23492eb7a917a6f"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r3_2.json"
+hash = "9b63de7f28d06a854aa04304b205e6579b587735c28b3b78597385766b03ad24"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r3_3.json"
+hash = "7e7dfc649beba46e7c5956109f8fce26006a2fecb3d0944227865df978c33504"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r4.json"
+hash = "3674f0d041c22b2332103b64137b6547bd461bcf41b9425c724b6c30a043ddf2"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r4_1.json"
+hash = "241f37c2282133d05cb42749dc21e30b955687f4492e209229ef9e1a8672e295"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r4_2.json"
+hash = "4b052a43a4619358e094df0c12311ae581326b038f464fd320dae146580da996"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r4_3.json"
+hash = "4526966b1f0faecbd5f909c36d0de5fac6f95a55cfba44bb03ef88e2d7a67ff3"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r5.json"
+hash = "5424f6d1ebf6ab875f32394035f22a911b8edfd571280486672a377685750445"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r5_1.json"
+hash = "e6ee3ed6d3e82688a91ad2b2933c7ba06b49288eb29b81452e849052ce37dfb6"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r5_2.json"
+hash = "de7572d69f9f886a738b41ad8e62c248e14ed30d5b9ff119c0b61dfabf57f682"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/r5_3.json"
+hash = "51a071fa66791de534101f4e7a1a5c4005992be93b9a982fd396a930d767bf9c"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/mastery/voxel/root.json"
+hash = "daccaa93b0fb8a6839ba8ab281c136dc1e60ea84cebd67e58e6768c8a3c6ed0e"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/allies.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/camp.json"
+hash = "e1fca9beddfb3b370ec7ecfc5f090b69c4b02178ea496b81e81757538fc2ab37"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/cart.json"
+hash = "2908917e7a27e523b8742db21d32476a897015f6635d4371683b902a9a0d69c7"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/claim.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/class.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/class_points.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/crypt.json"
+hash = "1ef7c66be1f7cc2656ec524c5bbd3b14b6b04300ceb0e6da8cc03e0e4d12a3af"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/dungeon.json"
+hash = "66bfc7686ee64c079431c8ce01be8c95166422f82dd39247761509ccd3a3143d"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/enemyship.json"
+hash = "9f24b433b08c45071aec9037166ca3490b19ee799662dd25e703775c25e9f98c"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/faction.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/horse.json"
+hash = "5e05c5fc1f17b05f3199c681c3b4e22a2200520b0d78c55c7b516539fd117bd7"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/knight.json"
+hash = "534c5cd0438e16dce31777dc6f212872ff1ff091aa35b192df5149a79cb52a71"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/longship.json"
+hash = "191676f84ac19422a50b4fa7295c453133dca814a5a5c6d41c770c024bd60713"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/netherwild.json"
+hash = "dd5a846bf6c9c12ccf2a9712b3d2e028c18852e0493be68e2df148239f911bb9"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/origin.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/origin_points.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/rank1.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/rank3.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/rank5.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/recruit1.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/recruit15.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/recruit5.json"
+hash = "03a7fe8fbc26d704ae03bfbd2186f96612a8b9572d850f6840f6b0bfa591f0aa"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/shelf.json"
+hash = "e76a779f9c74c9db8632117dc4496fbadaab91d95c9c95999550d32206f70d82"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/ship.json"
+hash = "84dcc860ad434ce8cba75f9878aea7c38f98c0f2e7bb951e46a6df892d67f583"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/tent.json"
+hash = "0ccd6cb25f79878f5c9de2e8386ebb527139bb845b6bdfed48736d2dbf2a15c3"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/unique.json"
+hash = "88c4f06039905806a0a2052075b6c13b96de92e19ce2bc911b961bf6c710e675"
+
+[[files]]
+file = "kubejs/data/modpack/advancement/quest/village.json"
+hash = "23d983a5903be297f503b815e85b9a97b310a3713cd2f2559d5abf8d8e6d786c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/bone_boots.json"
+hash = "c573ea35843f6f82f600807f5dfbe8444a3784527036a1ad8375a067e0845a83"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/bone_chestplate.json"
+hash = "af696b41d20ef8ec1bd540880938b9d881fce2b619ca75830dd98ec32014cd86"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/bone_helmet.json"
+hash = "5478a5b3903fc79550edc943443a2ad4e4ca53cbced5381e0091edd4baa3927c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/bone_leggings.json"
+hash = "dc3a25cec88902e35e300bee265876660a82a3e0888dc1f36406241555cb1cea"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/divine_boots.json"
+hash = "b6a637c9257929970837f88f071cdcfb4ff1d181d4b88ae136f3bc75f464f623"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/divine_chestplate.json"
+hash = "0d02a44b73e1f6686f6a7f1a0942b4885f8e776411b62d035f05b876d08675ba"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/divine_helmet.json"
+hash = "192c600b844bf6a4225fe0a39c64a7d786580c384fd858d991571362a83918e8"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/divine_leggings.json"
+hash = "c394fa6dd73f1a047e8a709c240861e81cf27281fced8dc5021c8255288c824d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/heavy_boots.json"
+hash = "9dad1e63b2b0d14dea02817ccb19cf2b7abf2f653cdfa92e9335b37e166cb526"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/heavy_chestplate.json"
+hash = "83ef05aae3d6bc7cae5dd1be1cc13189a1ca70dfe922015edc869e5aad0fe568"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/heavy_helmet.json"
+hash = "e20112a07091d0dc884b48a47472fbc12fbc6d6891bc8e1944264967a0c9f053"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/heavy_leggings.json"
+hash = "a221d2efbd01191497f6951561d0078e40e054037115a5ae2deeaf81180d9f06"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/prismarine_boots.json"
+hash = "e9b7868b4d71dd79f70c03cd6e5c5a916eb06eae7f0cadb53fe18747f261e622"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/prismarine_chestplate.json"
+hash = "8cc76067d8876cc0bf50279d778d76bbf4f819c69a024e9dba7ad2e77296b400"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/prismarine_helmet.json"
+hash = "e382e77988fa98bfb2e58e8fd278c4ac3dfc303cced0f7fc062459874dc47756"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/prismarine_leggings.json"
+hash = "f0b75700561cedbb0035c765d1cd53f24f8829f2cdef8be17dba91c60deeecea"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/robe_boots.json"
+hash = "afbc6115530f6ba2230c1e5e86d4f7867474d6e943cbdc739da9ba8476cde178"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/robe_chestplate.json"
+hash = "9fe734e4f14a1dbf52530d6801107751d61980fe18ea07baf61d99866dccecb7"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/robe_helmet.json"
+hash = "8a16fa45fcff8fd78ea6c4c37de6f58a8fa7f791eb7e9775dbb2d492ef1402ae"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/robe_leggings.json"
+hash = "7f282479da0191293f546e1288b7a2e414c772a07ddd16dbc1801372c9aefde8"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/steampunk_boots.json"
+hash = "a95c42774e65352327480f76165fe917fb2d2fc9da76cfc9e863996aac6286fc"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/steampunk_chestplate.json"
+hash = "abd1c9d222be3bddb63f05f08b117f6f66daf15b26a4aff7f9fd670e12354e10"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/steampunk_helmet.json"
+hash = "5c7b52974d65f4d3d52bcae3f2d005b1b1a544a7319a22d2c19098b3dbde4201"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/steampunk_leggings.json"
+hash = "00b32f939d447f85bd2ed4d0bcc8780bcf8c87a31b034585a3da776d6d2bfda3"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/warrior_boots.json"
+hash = "98637df23339daafe4df03a3a06e26f1ac9314b2fe00567a36aa0fcf57bf8270"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/warrior_chestplate.json"
+hash = "81fc993d2022919ef17c9b2864d5cbabb9e75e5f2f00dd055dde5f5ba1845fb0"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/warrior_helmet.json"
+hash = "9a3323ed20a1854f4881701be3496a15cfdb53e3522366c72b954f8561d681c6"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/warrior_leggings.json"
+hash = "7a1b810292a2ef42b9be99e3938689721e9570cafaee38b4dfec78f57967d039"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wither_boots.json"
+hash = "e1a4949d457dd128d7a51867dd079ee1aa8014917d5050169c0ab6cbd0667fee"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wither_chestplate.json"
+hash = "785f8a55ac02501f90969b0afb4c98c61329537af68b457c791753832f977806"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wither_helmet.json"
+hash = "b5daf7128ebf7983481b47774e16fc8eb9e162877885f6f284148852bbd01fab"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wither_leggings.json"
+hash = "b3e3dad69cc2157d4147fec32fc880e8b934184fcc17752375a6348f0f3f370d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wooden_boots.json"
+hash = "fd519ac9c304bd4989fafd5128edd019e5d3a7a081fc9e52dffc23123b4346f3"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wooden_chestplate.json"
+hash = "2e9b24622e92d073161e621b0695191b42775dba863390dc954dbc11d0ff0196"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wooden_helmet.json"
+hash = "618a59aa168f189f880e5a6226c5ae4e2b91320fc85121fede7b9fa18ea639f6"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/immersive_armors/wooden_leggings.json"
+hash = "2c663c16861c90e312145e7c18e434c082ad2541290c35c8375fbb7731778a74"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/armet.json"
+hash = "161afc8e644d9fb4703199424778c67a121f4a6139399ee2729ea712d0468a70"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/chainmail_boots.json"
+hash = "33944fed34d51f65abc5314ef075a31d3fb942379ba0d8c119dd0887c9590368"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/chainmail_chestplate.json"
+hash = "dd12024859052dd3b38c5595c51f7b3fbcc2d4a2a25a7976783985f8a92a13ce"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/chainmail_helmet.json"
+hash = "37146d981042d6e2d2b3c7e18dad7898e78b58d03334174009508ac6c21bc0fe"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/chainmail_leggings.json"
+hash = "f3cc2c7327f6229719173fcadf99d5d0f8b7b1fb72c8f60e71daed690d80185d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/crusader_boots.json"
+hash = "ed6caa5b04eddd4d8150fff84452ccedeba4d55ce0194b3b5fdaae74e7c19076"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/crusader_chestplate.json"
+hash = "207d7b559c334a86a11425b72f10aa41e8a03a66431405778dcced93c9a14b46"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/crusader_leggings.json"
+hash = "646dd6edbd242a5db24c4becaafdf2654fb1824e75138a98e74cafdbce85010c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/diamond_bastardsword.json"
+hash = "538f04945f0bc3b2dac20071ac798775e6f54906eb571a9491c79b8ce11d1e68"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/diamond_estoc.json"
+hash = "8c2611c43803998e92a4049610085f1b6e38031e75b462f3cb8c85f246ed76c3"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/diamond_heavymace.json"
+hash = "16657019c990ff62ee4949d45aa771bd12c5066b36f30f92b4e1e436cb049cc0"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/diamond_heavywarhammer.json"
+hash = "eb55e7d4ec9d10339506ce16e492903d0d3983281a2548182c3614425436af96"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/diamond_lucernhammer.json"
+hash = "7321a963edf6c674a851b9db21b81abadd68d64e6675028d9fd2a06a6fe52042"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/diamond_shortsword.json"
+hash = "c7ea592fd820c140e115e9a0e627a880c892f2dd9ecd3ecaac81eaa99df73951"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/diamond_zweihander.json"
+hash = "75def48b21d58e518d7631f22bae1728fdcedfb836213817dc7326642558b90c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/gambeson_boots.json"
+hash = "b854ff9c9b4fe3ed614be2a11db0b2b509b13a48a812311f4ccd6414f82291e0"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/gambeson_chestplate.json"
+hash = "34b067697c755edffde618544385765f0a7f891662a6f55137e487da386d0eca"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/gothic_boots.json"
+hash = "02a7c4071b15eee0d5a566c840ed7456d36a823a912d3f28697850d5fbd676cc"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/gothic_chestplate.json"
+hash = "1201d6cf61d62cf6925236897406e33b03f2e3fdaaf6671068298962b5a9d004"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/gothic_leggings.json"
+hash = "6f52d861ccbb6b3554ff5d0f82372274ee47a72695ce1a0ff9ff64a0d4e11e9b"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/greathelm.json"
+hash = "55375ff8b0395495e03f8650887f5a10148fc446c581c10e336f17a6af0847f4"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_bastardsword.json"
+hash = "de5bdb4b27d4c5c6e4447c77818ca9bd36704c34f056e896c77b97310a04fd9f"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_estoc.json"
+hash = "4da12e838da028731a23b267ff4c01095e0c23d0bf80dc46ff24cccc8656dd1a"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_heavymace.json"
+hash = "e3a93fa74d7d1387b9665a738a5c7d41572957529c290e56e2fb0a74662fd74a"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_heavywarhammer.json"
+hash = "619a0d971c2c07657c918a9e68f92b40c754a895c10be45fa4369596786dd215"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_kiteshield.json"
+hash = "14f5febc1562befd0958c4486f7fa4f9ef42d89452f4203ec6a060efba445392"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_lucernhammer.json"
+hash = "8f673bdc07198dd51daf102f4925d296a978991b61a30aa4bccb6e84b08955d7"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_shortsword.json"
+hash = "4e49fc462fda834624db419344e6c86379b8c06c08abd1f3a9a7aa95b5c4fde7"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/iron_zweihander.json"
+hash = "0ae2c87cdb105f407cc83cf653337faea271162d1114d89b27e47d49461400cd"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/kettlehat.json"
+hash = "234dcfc547d1ac43738d2c700f539feb7c00a9f17c8a25ef1f71d2d94f00bcbb"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/knight_boots.json"
+hash = "501a763b57534e40dd1603a830c9eff6065498c505d0ee422129b695592533dc"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/knight_chestplate.json"
+hash = "988e913dfdc747af457e8f43b6ed627f3330581386784fd81efa09160c287a62"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/knight_leggings.json"
+hash = "dc6055abaea8020765e819621bcde31b1dd94f13fb29ae468634964d3475b0a7"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/maximilian_boots.json"
+hash = "1981f5ab8fd7945591925e060ed9bb83e281e8b7151fc424d40fd573d18b9926"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/maximilian_chestplate.json"
+hash = "c951fc5ea2f364b416617406f82916b8e1647cb10590c1c8955391c9adf2419c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/maximilian_helmet.json"
+hash = "e4b39f418fa7f659b7a846177292d6359988b6c5867456f97ccd41941742240d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/maximilian_leggings.json"
+hash = "bb8322d5da184a295372306fa3efa7d8feb5c077ebcbfde312473a2bbff558a5"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/netherite_bastardsword.json"
+hash = "1855defb010e5bb8e26844c511e98818d83a5f92083db2270583bb4bcf5cf01c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/netherite_estoc.json"
+hash = "9495dd4cad7b805fc1e762538bc7b97a78e4aa6fe1339e977e45748e3a1bc794"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/netherite_heavymace.json"
+hash = "d0b60c3605baa2ec3aafdbfb9ed3a650e8a20bbb817864fd69be98ec87a3ef55"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/netherite_heavywarhammer.json"
+hash = "d59c04dfad1f312f05cc5ca4efb63dff1175dc5c5528b91e64b4cd87e5d519a3"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/netherite_lucernhammer.json"
+hash = "f58e809dde7f39775a8ef025da1fc0e413787cad20a0e8589d137c59d92556c9"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/netherite_shortsword.json"
+hash = "189451b270d6aac1d0a9275303c0ced347cb2160baa8a243cb0ac0681693c4c6"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/netherite_zweihander.json"
+hash = "18dd7d9d5d4f8bf16c7e6ddfa2428fadb8945f453b72e6d956bf50f83cb05cfa"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/norman_helmet.json"
+hash = "ab7c1ab35eab10d4d616df96e5bd03499c1ef0daf174ffd89d6bccba68336e4d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/platemail_boots.json"
+hash = "201deb9c0ba240a56cb92cd5dbfbf7c4145b657d69117cd109ea5a9cc83ac6ed"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/platemail_chestplate.json"
+hash = "50d88bdc25802066f2843affdcb5bc555a4bc69705d11205112a5393ae6d403b"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/platemail_leggings.json"
+hash = "c330a3f95a3e54f7ee5371f77a11d9311edfb8922ca31ad84e2e09d3a4ca2ded"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/sallet.json"
+hash = "7bec95e55b44921e6a17f112948bb3334fbb3f12165bc35b792b669d9d8b63bc"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_bastardsword.json"
+hash = "df4ce3311ecdd563319bf45a4af22dc2475b9429184f321547cdaf914238e277"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_estoc.json"
+hash = "b96e059ff296e19b347bb58fc477ed5e5fde0cdeda1b9231a371cf85069da002"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_heavymace.json"
+hash = "031dc0ec85309826f5d85c31497aa5df2794f718b8717a252635cf5e5f4f2d9a"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_heavywarhammer.json"
+hash = "bbea3f791971dccc6510c9cbd3c5a7a4f437b3ffb294f9d2968c776c2cf5b397"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_kiteshield.json"
+hash = "d9dd91b7dc744690509118c3732c7940b6c806fba37e9a6895660ce53b189290"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_lucernhammer.json"
+hash = "1a5c34af6d5389de1898ae8846a24d64c6fe53d51db3f89c8598168a200196ad"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_shortsword.json"
+hash = "349b4de1b5ddfba3e9bd4bd8d7a2ee0fa4aaea5cf1319c004d3bb2c02444638d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/magistuarmory/steel_zweihander.json"
+hash = "8bd539775d0c0e245bcd62dcf9d8f774381cf492c17b78095c797595f202b627"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_claymore.json"
+hash = "f36f66f98d9c61743efbc74e4c49ef3ec0f2647edd99d9d0c160fae3e6fc266b"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_cutlass.json"
+hash = "f9583780e22d9cdd08b3ba36fd6c50e3df1a9703357e095a55fcaabf9ace48de"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_glaive.json"
+hash = "e7ce82ce1eabbe4cda23f87a33f4e8975ba9c0e9f6db70cc60a1031c30bf71b6"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_greataxe.json"
+hash = "dc2f57f5d915b2634c4380ca4dbbd580973197e35e02d933637154e0fcdf52ca"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_greathammer.json"
+hash = "07eae56922fc88cb961fc85f89d57af9dcd34174f6e35daab09a95e4d331b996"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_halberd.json"
+hash = "84341787cf4fb1f7c5ef259f98d8c6370032ddecd66f72d787151032ad5b0a48"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_katana.json"
+hash = "d1858efe5454eb0c1f986cc1dd379a75a98c4ccd22780e4e7b6ea0e3f937c875"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_longsword.json"
+hash = "5b4a78cae60cb4e58b602dddc55249fbea771c6f0d5ae8f842d932d93c835946"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_rapier.json"
+hash = "162e991289c91bdec6c2a6dbd80b3aab7693d4edeb923068949711a570485b1e"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_scythe.json"
+hash = "3c64b13402161fd7a24b84d00e38fe5b070354b110a3b0e9e69511ef4f074053"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_spear.json"
+hash = "68318cde54b6db2397cee5ae5af9650c7eb163c62365b5d23656abd5cf6e55b9"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/diamond_twinblade.json"
+hash = "6915ba1b6025215bb4942b4e1cd69f4997db0de9ae950aea35dc39a23f8ff87d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_claymore.json"
+hash = "dc5d86b39539ec8ca97757090dedd66d8216dd30ea25e6aef5738732b44702fe"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_cutlass.json"
+hash = "ed4734682832ee68938f24baf42385081888f7b7f2b9fd1adb7f1e51b2e084dd"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_glaive.json"
+hash = "6fe5223c5d3fae08692490dbc4df75b25deb6bd8f4e6047bd652b27b6b5ebb1d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_greataxe.json"
+hash = "37b18a403e1cfe8eda5ac1b5b80019e23fee065cffa0c46e7a60047baeff4c9c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_greathammer.json"
+hash = "67b80bded7dd8595b1f05fa964dfe0dad675493c49a4e495398072f8fb6d86b4"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_halberd.json"
+hash = "9ca6c2ecfe8110f7ee71166c522da80f487e57141d2a1a2fa4f89b3c4ce27418"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_katana.json"
+hash = "86ed094c43d6d769d938ce75be97c9308d4fad620669d7bbc3fd4f5ed0fc6e7d"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_longsword.json"
+hash = "dd9e6a1a22f56b8c373b2ac6573909e6a20ceb54fed828c18b9990dcb0ef6fb6"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_rapier.json"
+hash = "ee7bf6212e3bbaefb86e0dc0012666edb0ce7dea0e87fff31776336ace8543d3"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_scythe.json"
+hash = "08b317798147ea07850398bf43557c527c45c9701f31943d8e07fc8eac80d0a7"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_spear.json"
+hash = "34cffaaa9c34f703861e74ec1db2410c4da80518890e0a5937e7d1c653aa0082"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/iron_twinblade.json"
+hash = "751e1855900ad1ac3aa9039ab57f91ffa768d0925757c7dd241b0708674e04bd"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_claymore.json"
+hash = "58bc022eedc09ff91d45736db0bfd1e45836e3e96bc19c3e94569e7915adb8e3"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_cutlass.json"
+hash = "deab9d409efb735757e503edf690cc88b5106de87940e0c2c18bd2bbb204224b"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_glaive.json"
+hash = "846eec14592c4873777745a20fbd89a6d059481f70dc891deea58bd5958d82a4"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_greataxe.json"
+hash = "2e921acaf226cc36dc0ff37e57f21c525b8fc6ad3414e1d82aef9dcd8a3d1287"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_greathammer.json"
+hash = "bc27710499cb364596e1c069761ecd9ad708801025630727c022a409ca8b0426"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_halberd.json"
+hash = "96467ff9cf4a6c79ceb86a6ada7a32001496cca01bce9e3fc05043bcf7d668f6"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_katana.json"
+hash = "694bf861bf67aacaa5a7fe66f9ce3f7b1aedc6d731ab9c91e7c516cf0ab21e52"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_longsword.json"
+hash = "33b8e2042190c25a8896132b08754e06c49fe7bce775cdc1acc3461287101e1b"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_rapier.json"
+hash = "3fd1a4b9b3972a776161146402ce03a49db59093849a4511743dd0a6a3d9d2d9"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_scythe.json"
+hash = "88d71f4592a2b49f741a425ce325d3bbecffe1aa78d025324c105e84dbe1f8c7"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_spear.json"
+hash = "cfdf2019d284a2e8107cc18f336bd01a7de6ff83850170efd15e1a0188b7656c"
+
+[[files]]
+file = "kubejs/data/modpack/affix_loot_entries/simplyswords/netherite_twinblade.json"
+hash = "983952ef9561a3e287f8cc4f9bf8ecb13a41b49c59b97a78df09fd5ca2fa2566"
+
+[[files]]
+file = "kubejs/data/modpack/dimension/ginnungagap.json"
+hash = "3f2b2f17a0de033ce4c44cf7eea1d366de9b62e0ffd2f926c35ba65cd2cdc41c"
+
+[[files]]
+file = "kubejs/data/modpack/dimension_type/ginnungagap.json"
+hash = "96ef62f4040793bdc61734ed32ff9b008727f862ee45905b7a07549ac6cc4781"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/ctov_jungle_tree.json"
+hash = "e3ae08da685c51a54c4dc4b5a0a92f83c0efc755274f3507d29d7d8a1b9ddff9"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/ctov_underground.json"
+hash = "32c442f7637e2def7484dbe0fd2b4f1dc2258d935c03a27a519937f7998ec4bd"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/terralith_desert.json"
+hash = "81010a96cc7099bcec48441de9741971d49df8e7c185678f3bd333fb059efb9f"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/terralith_fortified.json"
+hash = "ddcaaee87133dc216fcabfbb6755d1813cb63b3bd4fa47786093d9ad34298abb"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/vanilla_desert.json"
+hash = "f9563bf1949a65201730eb380c9628bfdb18a6bf087557a4a74de940dec4ae92"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/vanilla_plains.json"
+hash = "3c1550a77fb0d11d6c3107ac04ad4e088a39a33eb4c83a451c1d100d565d26cb"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/vanilla_savanna.json"
+hash = "7f2fe9d7af3db9fefced5c9197f0c299d0b24c279a0717e8ef3d8f37602ec926"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/vanilla_snowy.json"
+hash = "e43d790dcbb39f1c893f0092f8928d97c2e57810cb7883f5b36495d7ad1b6ca8"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board/vanilla_taiga.json"
+hash = "21c83d29f12dcc2e16c30b418a5d6aec7812927c29f675b3972cf30a93e7a8fc"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/arcanist/category.json"
+hash = "173681efd543525efb6d73a75d69beb963f97f40ffbc0efd1084771a770e94f4"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/arcanist/connections.json"
+hash = "34b393136b11436c7d1374dec927e52fe3b0bbc9d8a0931c173d517aa8bf6067"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/arcanist/definitions.json"
+hash = "6d234d208437ef20e227e3573a431b30025ffea20c5e2187411ddc6dd24e4fcb"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/arcanist/experience.json"
+hash = "5f4d5942c3b9e0aa007582e671a77af4d7acad5f02d3cffd09f95c1cee3a2e7c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/arcanist/skills.json"
+hash = "2ff18040dcd8cf4d2d990ee0aac468166e4f39c86b2d98b3cc0d7eb4b263cc1c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/beekeeper/category.json"
+hash = "11399f286a2c7b98c993f62206d00fe7daf02abc214a0f9c5a858cbdd4a4a363"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/beekeeper/connections.json"
+hash = "34b393136b11436c7d1374dec927e52fe3b0bbc9d8a0931c173d517aa8bf6067"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/beekeeper/definitions.json"
+hash = "a310d57bca7ac52d3fc28d288129db3d92e2926f1ca664fb13aafc2c07a72fc2"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/beekeeper/experience.json"
+hash = "18734975d9d4947dfa7973b67b58aed17c920aea9cd8e0e15f8fbdf3281be35d"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/beekeeper/skills.json"
+hash = "2ff18040dcd8cf4d2d990ee0aac468166e4f39c86b2d98b3cc0d7eb4b263cc1c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/chef/category.json"
+hash = "34a034251251e01fdecb168478cf4cb379f105d2dbae395bd9b0835d4140841c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/chef/connections.json"
+hash = "34b393136b11436c7d1374dec927e52fe3b0bbc9d8a0931c173d517aa8bf6067"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/chef/definitions.json"
+hash = "fa0e6e518a4bc748be7bfa837d662b018ddbe6d81859cf4c9f904d7cdf5b7b01"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/chef/experience.json"
+hash = "a5052b60bb0d87ac45b804067e5c4e04754b179063340cb0ce478c9fd0f5f491"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/chef/skills.json"
+hash = "2ff18040dcd8cf4d2d990ee0aac468166e4f39c86b2d98b3cc0d7eb4b263cc1c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/classes/category.json"
+hash = "83cf731512e4eac02de182846e14c6c850ef0d3ad986206ba43b3d55b8fd022d"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/classes/connections.json"
+hash = "ec100f511971cef7ed96f50c5d673147cfefb44b2e1bf3f3195484d4a202136b"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/classes/definitions.json"
+hash = "96ff5ce9bdd5af1fd3c100b0a77110dca0b9d27580c9fb62d71aad7d7fd2a318"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/classes/experience.json"
+hash = "b6e07057bc42cf1ba8cbe3d38201fb16ffc7b8897e6f2bd5f653acaa7adb976c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/classes/skills.json"
+hash = "6136cf5430edb1611e54e018250196795ab25adec47ec9dffe348f5c332035d9"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/cultivator/category.json"
+hash = "98b2c399e457026ff9c4358221ef81b024860a5dc008ac1e9ac3f2eb8e652a0d"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/cultivator/connections.json"
+hash = "34b393136b11436c7d1374dec927e52fe3b0bbc9d8a0931c173d517aa8bf6067"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/cultivator/definitions.json"
+hash = "d73843577805fa61285da387bf9b35f988e3470bf1cbf7a554ab190f54283a25"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/cultivator/experience.json"
+hash = "2e774e99b643f447c5b8ff80d766cc1873d04c8eab59b124393208aadfea4ed8"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/cultivator/skills.json"
+hash = "2ff18040dcd8cf4d2d990ee0aac468166e4f39c86b2d98b3cc0d7eb4b263cc1c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/druid/category.json"
+hash = "3bbc124f417a01a25e2671b7f0cc31595aa41fc0a1f32fba5aede565f0bd332a"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/druid/connections.json"
+hash = "34b393136b11436c7d1374dec927e52fe3b0bbc9d8a0931c173d517aa8bf6067"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/druid/definitions.json"
+hash = "eca26665e329105242599d8b15e5114cbf7a78cd7d565f78f989ff2bb8339086"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/druid/experience.json"
+hash = "d0dc8a6796ae77ec081b7ddc9ad1fc82da0d7a58fed04fa586ab7accffe10435"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/druid/skills.json"
+hash = "2ff18040dcd8cf4d2d990ee0aac468166e4f39c86b2d98b3cc0d7eb4b263cc1c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/tinkerer/category.json"
+hash = "d81fa1316301bbba4afdd98e7f32bf970ff3b2f98e0d5b459224caf10075348a"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/tinkerer/connections.json"
+hash = "34b393136b11436c7d1374dec927e52fe3b0bbc9d8a0931c173d517aa8bf6067"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/tinkerer/definitions.json"
+hash = "b7644d405b1dddff6c0287b7db73594739188a477e522b3a9ddbc50ca700afd4"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/tinkerer/experience.json"
+hash = "878291e827cc82ea2385f9f9ede7c078bc5127b8827434c68beb7a519e90b024"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/tinkerer/skills.json"
+hash = "2ff18040dcd8cf4d2d990ee0aac468166e4f39c86b2d98b3cc0d7eb4b263cc1c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/voxel/category.json"
+hash = "cec4a1bbd27f69190236897404319ea777fe5ac6d731bffda473ae5de6f9ccbf"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/voxel/connections.json"
+hash = "34b393136b11436c7d1374dec927e52fe3b0bbc9d8a0931c173d517aa8bf6067"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/voxel/definitions.json"
+hash = "2c7fbab9bc76e22984d68e72e3ccedc013f7f7455c22abd9870bacd681e7c06d"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/voxel/experience.json"
+hash = "cf74a5bd454717822fac3c3739552ad932109e26410af2a30aed313a39d44aef"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/categories/voxel/skills.json"
+hash = "2ff18040dcd8cf4d2d990ee0aac468166e4f39c86b2d98b3cc0d7eb4b263cc1c"
+
+[[files]]
+file = "kubejs/data/modpack/puffish_skills/config.json"
+hash = "81f2993859600026fe72bfc923445831963a07998b112c8f5c1eafa7dbfffc48"
+
+[[files]]
+file = "kubejs/data/modpack/recipe/chef_decree.json"
+hash = "538afb6fd6c488fda7d7bee9b8cc90cb008e85b778fd2af2aaa0de0b0066bea1"
+
+[[files]]
+file = "kubejs/data/modpack/recipe/grave_decree.json"
+hash = "311aeff623f7952620160d38aea6ecfd88bae2a5d26f05436c28f3ad88600268"
+
+[[files]]
+file = "kubejs/data/modpack/recipe/guild_decree.json"
+hash = "dcaaf1c04a436bcad26e8510c294028542f70cf12f165346e6719c50b4c8fd48"
+
+[[files]]
+file = "kubejs/data/modpack/recipe/raid_decree.json"
+hash = "44d6e692b14813e7b18ddc4e3a1bec6ef1c4a7c597953b7f8feae7741a5fa5e0"
+
+[[files]]
+file = "kubejs/data/modpack/structure/village/board_desert.nbt"
+hash = "14712c42df0e758d76c90746ee455eca3a2f3df325efa3dbead4705440653d4f"
+
+[[files]]
+file = "kubejs/data/modpack/structure/village/board_fortified.nbt"
+hash = "d3d76fd4d838b717965a634d7b42661fdd9d7b2c1b56e6a9e6a2e42d2c77755a"
+
+[[files]]
+file = "kubejs/data/modpack/tags/entity_type/origin_creatures.json"
+hash = "03ab8063f4095da28e089e2c6fee1c311369525982ccfd6bfc4aacaa20b0513f"
+
+[[files]]
+file = "kubejs/data/modpack/tags/entity_type/quest_draugr.json"
+hash = "7da58e0997a0c3e3779a4d91fcf5f5ec22069312a78bfae5d151c125eecdf3f5"
+
+[[files]]
+file = "kubejs/data/modpack/tags/entity_type/quest_raiders.json"
+hash = "1a9cbfc17d01d57b6618f6966af69c32732359b721e195e9c7bde93aa0bb5244"
+
+[[files]]
+file = "kubejs/data/modpack/tags/item/chef_food.json"
+hash = "b02250900ed2ae2557eb7d630edbb91b626b6f51d08c1be2691483e234a07abc"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/hog_homes.json"
+hash = "f21646780248701b05370769d673291aba622d6a905af11e9f8fa0282c01e276"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/bigvikingeatinghouse.json"
+hash = "6714be204f8cc15b7e417e7e30c642a57db2d5d98e72623858d4377c8c97a657"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/largevikingvillage.json"
+hash = "70f57f6aff4808ac6ede4781e87153d2983aadc5a8c085468672b266b79b0fb8"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/specialvikinglongboat_2.json"
+hash = "29c79c174bff5dbfd382c2a9bc05bc306d427b563e2e0a7cecbe26e5c2071cf7"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/vikingfarm.json"
+hash = "e9f48a7db1f7d082dadde8b98dcb725a9945bcb15cb3b395003f1c5bf6caeacd"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/vikingfort.json"
+hash = "7dd1618bf90171593e539033b094978eceb38ba0c3b96306beb9ed70c0752a7c"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/vikingstatue.json"
+hash = "011e1c908b514e9142cd6c15dd9b10c3d210574cf1d47e5a7e4daaae1363e85e"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/vikingtent.json"
+hash = "85f6c11f18eaeecdf47764a77734628a386f4cf70eb89619589b3d67f7cce545"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure/vikingtower.json"
+hash = "879d83cf41146854c1717cad84ac76e9bee8b087bce78e66f5d9e2597a9d3ea4"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure_set/bigvikingeatinghouse.json"
+hash = "5442648c6db7bdef861764bdb06763613531fbff44a8129348962665797c0959"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure_set/largevikingvillage.json"
+hash = "accb7cd344ee2736a305644aaeabf02432ede0b109ec206a16f4d511e9504c74"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure_set/vikingfarm.json"
+hash = "1690fffefaa955a35d954de7ffb9b3d0152b939cd1145b5fd91503d59e398096"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure_set/vikingfort.json"
+hash = "68bc90d56e6bfad28702185eb96cbd1bcf27265d8fe0f5874ca4e838f9f49599"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure_set/vikingtent.json"
+hash = "edf502435d5eff4dd46804a30555028f4f21696e778b14305e305c801ab3bad4"
+
+[[files]]
+file = "kubejs/data/nordic_structures/worldgen/structure_set/vikingtower.json"
+hash = "68ec6b56b611166d8743cf2ec0fb06f2f09a6f2f4e29679ac44b6a49c1b9ef37"
+
+[[files]]
+file = "kubejs/data/simplytents/tags/block/do_not_pack.json"
+hash = "8b064e5e5b4f513ebd813f8ab7c840706cb66398b29390626e06049f109f33a2"
+
+[[files]]
+file = "kubejs/data/snowyspirit/worldgen/structure_set/gingerbread_house.json"
+hash = "71ca92867f027f6f46ee16ce9a6ceb744a4f2fa79f62d428ae6ac4fb490a1442"
+
+[[files]]
+file = "kubejs/data/vikings/advancement/bloodmagic.json"
+hash = "02389002436b64c32bf39a2364111b7a7354cffa003a6cce08e7ed13c2a3f84d"
+
+[[files]]
+file = "kubejs/data/vikings/neoforge/biome_modifier/hog_biome_modifier.json"
+hash = "54b2c94e86c23c648bc91339992ca56c059bc118b44e1390fee938b228007024"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/baldr_wagon.json"
+hash = "f8c96406d74aba4cdaf78c2115877d122cb1e8db8c689a5889802d9854bc3e9a"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/freyahome.json"
+hash = "86753fcf67b030ca89471a4620a6efa5f9dcdd7755bde2d0319f27e9d0de0f1e"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/lokihome.json"
+hash = "2ce85f566be0e90f9c529e519867b94d6e5da8500481017851a07f311fd272d6"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/midgardsormrhome.json"
+hash = "28bcae387925887facc7df886b75e489805666f88f88776d60202a1498a53b36"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/thorhome.json"
+hash = "86a6864b4c0c7e753971bb0dac6fab9d35d2f917f59a6c4eca28b339d65bc8db"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/tryhome.json"
+hash = "8cf996c33d8e66135c8d6c96de0c3742af021e3771fe0415b335b07a63df72f1"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/viking_tent_camp.json"
+hash = "c6ccc2b143220977fc8d5b4dc3ea0f031f2148d983599ef812a73b5073b64677"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/viking_wagon.json"
+hash = "4021ae0d0db0cd0345bd879a46802a7585f4eedf72bb08a6708bc478600051d9"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/vikinggraveyard.json"
+hash = "21182753867e7514ce97b06290421009476454250a7365a0b95094801fa98146"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure/vikinghouse_2.json"
+hash = "5b6013a1d5a3eaabc375133f79549723aa7af24d8f9250ebd38d3e183ec4eb84"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/baldr_wagon.json"
+hash = "6bd2d56560dbf02fe4afec179c6b8d0f3c94ceea77f7842eeb0c66c54af29d32"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/freyahome.json"
+hash = "d2506626a87a52a562ff4753fb30e758c631e1d6676b75688579cfb1000cfd0e"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/lokihome.json"
+hash = "fde8dedbd916225f3fb84bb77dd068339847b378df44541f5011cbec459bea71"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/thorhome.json"
+hash = "739bd3758ae94db428408198d3b6a11dbebcef2d480c05b2761acd6fe9e05448"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/tryhome.json"
+hash = "e78dfc00f9d382f209aa2707dc569920ba9e18ea178f8a9e66e80afe5288dfe4"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/viking_tent_camp.json"
+hash = "167c61933045f50e3fd08c49a29f1267a08c7e20c4c3980b5ac55a19e4d19189"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/viking_wagon.json"
+hash = "7adcefb49c05e952abb0d1de2cd93c9aeedbe60b08376c6ac3ff8b567dc977fe"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/vikinggraveyard.json"
+hash = "a34b588be8afc47f84e98f02ac9136d4842f055c3b9147ca44c803b55e69096a"
+
+[[files]]
+file = "kubejs/data/vikings/worldgen/structure_set/vikinghouse_2.json"
+hash = "f7dd4065093bb20030dbf7787164394394237db0b6f49d0384685337f3ff3bc4"
+
+[[files]]
+file = "kubejs/server_scripts/admin_role.js"
+hash = "2cb3c43790e6c58911964823b133f4f629b9ab6c15fc9cca81aa77e93b439d88"
+
+[[files]]
+file = "kubejs/server_scripts/bee_bag.js"
+hash = "63b1d2e2973c9274ce0b7acaa14d7519e90d10de09a5824cf4b872d99ce669c3"
+
+[[files]]
+file = "kubejs/server_scripts/class_berserker.js"
+hash = "75ff82573b38d25f0e7a5721c187d35445c69bfb15b7a5aa3f880e58fb7e5958"
+
+[[files]]
+file = "kubejs/server_scripts/class_cleric.js"
+hash = "b135ddf97401f239038837165f8bbe84a8b95cd4e480a9c5a174bcab81ddff1f"
+
+[[files]]
+file = "kubejs/server_scripts/class_duelist.js"
+hash = "5b72580798d3d6a62718422cbc627ac78fa9174e3c2fa3e5639bf103c89013a6"
+
+[[files]]
+file = "kubejs/server_scripts/class_engineer.js"
+hash = "4601bd5c2ba14a9203d618fb6819050c191639cfa1bc17376ee706735cc70c82"
+
+[[files]]
+file = "kubejs/server_scripts/class_essencebound.js"
+hash = "a46f601171a7be8e536749f7db88a7e57cc94091e014d3df1e18e401d460f201"
+
+[[files]]
+file = "kubejs/server_scripts/class_feastmaster.js"
+hash = "c5c30086bfb63aff7797914cea6befc22eec3017db8a17087740a2504a81f180"
+
+[[files]]
+file = "kubejs/server_scripts/class_guardian.js"
+hash = "14c34d6717e68db955b3061f85be47bea150eb3c489412d1bae6043ee444278a"
+
+[[files]]
+file = "kubejs/server_scripts/class_hive.js"
+hash = "e776470fa1df550493d0499ef790eec2716b1c289c5eb5d5a50e6854d344e7bd"
+
+[[files]]
+file = "kubejs/server_scripts/class_illusionist.js"
+hash = "7b8fb82c43165ca319cd825504bce7f8160495486c03d429bed339607147fd30"
+
+[[files]]
+file = "kubejs/server_scripts/class_ranger.js"
+hash = "1ba5f651b23694c1da95fdf4d3f1c9d45c44114044490d0c1665036f3c8887ec"
+
+[[files]]
+file = "kubejs/server_scripts/class_rogue.js"
+hash = "d844bcd17f394c801c2ccf94890ffae10cc9d1ac04b0434ac71344faf32470d3"
+
+[[files]]
+file = "kubejs/server_scripts/class_runecaster.js"
+hash = "31b5b7f977df10c223a3081b7f30ed0ff2074b1742725068f9d8bbf4f855a4bc"
+
+[[files]]
+file = "kubejs/server_scripts/class_second.js"
+hash = "8d36678c06a5a2fac4c434e45cd4048fe127c7ef9a5b7b1d43d16ba43483c2cd"
+
+[[files]]
+file = "kubejs/server_scripts/class_shapeshifter.js"
+hash = "6ffe19974768625bbeb64abf55f1751d87e3295eb870812accc9a014ff9ae05b"
+
+[[files]]
+file = "kubejs/server_scripts/class_tree.js"
+hash = "b32afe7518fcf7f7aaacc1874769938d06db48f4f19415d2a68de432250c659b"
+
+[[files]]
+file = "kubejs/server_scripts/class_ultimate.js"
+hash = "634e12a30afb53800289e6d114e1a765b2bd0896dacc44cb857195f18252d4d8"
+
+[[files]]
+file = "kubejs/server_scripts/origin_mastery.js"
+hash = "269335e0606eae34816c4c58b7cd0a2bbb78b53cf7abb25574af4ccba5a8374f"
+
+[[files]]
+file = "kubejs/server_scripts/origin_mastery_tasks.js"
+hash = "13b78ecc3817e2700f12c9898d1e6401d374b8a8673295391b6de5ddb7d5c72d"
+
+[[files]]
+file = "kubejs/server_scripts/origin_stages.js"
+hash = "f463ae7e903824d846f8ade51605f6b05024479de95a9b209294f5f9d01e47aa"
+
+[[files]]
+file = "kubejs/server_scripts/origin_traits.js"
+hash = "751247a35df34d08a22495400ad62574d765a228e42e50372c022f0fe6493e59"
+
+[[files]]
+file = "kubejs/server_scripts/quest_events.js"
+hash = "96a0011fb9737b68b03fe53476b774f9a92e1eb2f4b724afc60a53603d06e80a"
+
+[[files]]
+file = "kubejs/server_scripts/skill_trees.js"
+hash = "93a05f44c4a9376897af8b28ede3cf00ba19a0366ac31e11a1f336924768d1b3"
+
+[[files]]
+file = "kubejs/server_scripts/staff_lock.js"
+hash = "d6b49fe20d33e7fe9a1e3fc01f09cd23e61d55e0af72231c3081eb717091f9bc"
+
+[[files]]
+file = "kubejs/server_scripts/voxel_skills.js"
+hash = "bba400c75ca613787c8e71e3e0b4299ee723709d3e6522170ef066d965927526"
+
+[[files]]
+file = "kubejs/server_scripts/voxelmancer.js"
+hash = "0f4671b2470923a498a4c67a38a7b18c1a7241ca352f1aa26bd494e88ba945a0"
+
+[[files]]
+file = "kubejs/server_scripts/world_walker.js"
+hash = "a922cf28ee027c2fe87a0dc4375d16cf634c47c2de9478711c20a8437507d13e"
+
+[[files]]
+file = "kubejs/server_scripts/worn_gear.js"
+hash = "6165663f11a606155ab7c91e13a01f23f92c47928890e03192440d99375e16ea"
+
+[[files]]
+file = "kubejs/startup_scripts/admin_role.js"
+hash = "def9e3ba06df9b2a075258e23c5d7bad3514697c33608f4413745a425b6ab697"
+
+[[files]]
+file = "kubejs/startup_scripts/class_powers.js"
+hash = "47e3bceeccfbe5b561440e03a6218c8abdfc1170bcb35604535990cac6f96f1f"
+
+[[files]]
+file = "kubejs/startup_scripts/mod_locks.js"
+hash = "ce5320776169fa84299c92a3ea9579f085df76b6475e74226dcee8363f872407"
+
+[[files]]
+file = "kubejs/startup_scripts/origin_events.js"
+hash = "e497a9ba9feca26b521e81fc0924f0c91274d1fabf3f64f4c72545a8c3a86dd3"
+
+[[files]]
+file = "kubejs/startup_scripts/origin_mastery_events.js"
+hash = "385186716af72f3805aa1ee2973dfbdb77001c112ac2d299f1d667e23825e073"
+
+[[files]]
+file = "kubejs/startup_scripts/skill_events.js"
+hash = "d19dae6b8297c5fb0948034d16ef7a4eea83a42ce5032a2b0e096cc9018eaf70"
+
+[[files]]
+file = "kubejs/startup_scripts/skin_deep_lock.js"
+hash = "73c8b34d737214635b611e9f123acaa8ce94656a3d04fe99a4cb1769a02e7fdb"
+
+[[files]]
+file = "kubejs/startup_scripts/staff_lock.js"
+hash = "99cd5357747fe24434aeb73c55de0a362bdf219e1307879399a19765794b34c3"
+
+[[files]]
+file = "kubejs/startup_scripts/voxelmancer_power.js"
+hash = "d63e9f6f7332fe898922d5ce03f8ccbb4ba8fec715b6c55a87d9313117a62563"
+
+[[files]]
+file = "kubejs/startup_scripts/world_walker_events.js"
+hash = "228ff043e1738f3ae7ddd79b773fa128f0c8914404afa6e3b3a4d3426892a904"
+
+[[files]]
+file = "mods/Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar"
+hash = "4a6bb18685bb8adbd2ee08a242b08088dbd5d9ddf0bf1c3d140269107ba4d7c5"
+
+[[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "ccf2244441ce92e08b0d7a3aff804853d99796f5fe53421391d348b37845ae96"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "52193a3b9e6adc1e3477bf7898199e8014dc938ad7354be27fdebae5db50e174"
+metafile = true
+
+[[files]]
+file = "mods/apothic-enchanting.pw.toml"
+hash = "007a20d5ee360022a7c742d0fb708919199afa877cfa647aedbdcbe4f91e66da"
+metafile = true
+
+[[files]]
+file = "mods/apothic-spawners.pw.toml"
+hash = "bff98bd7abd199e9c3eb175f3138da2885bca815ef92d05a46c0b6e3b2e5ca78"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "37cee55d6d97fccb0c4ba5bb331ba46e4c33757cdfcecdbc51d4d1e4d239c20c"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "6a5424dbb22152e2d8bfcc1f989ffe879a29be73a82842ab574ae968a132ddce"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "4ab5b53f897c70cc95da50a1cf2bca4bcad829ad3ee3ae779fe995452ad1fb8b"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "e029b91318f1ea358a975ec7d7e07a4d8d097bb428a23b021ab9a9529680e928"
+metafile = true
+
+[[files]]
+file = "mods/astikorcarts-redux.pw.toml"
+hash = "12e909fa6abde6a53c4f1f5dcbbcf60fda93786b431420f446f1dbf3a53037c6"
+metafile = true
+
+[[files]]
+file = "mods/atmosfera.pw.toml"
+hash = "1d32830bb7651b0ad201340286ad22f2065b2a6259f936215aca603e61a5503e"
+metafile = true
+
+[[files]]
+file = "mods/attributes.pw.toml"
+hash = "3f7838e00bd4ba33eefa5c1bcfd80e918d8cd80bb5e6f306473fd39c7c2e67d3"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "96068a0942c38283a1a2e007273fc8fa2c3cfe0a0582c86bcb7c699f11b45972"
+metafile = true
+
+[[files]]
+file = "mods/bclib-neoforge.pw.toml"
+hash = "ff371413102216b81adc86080a17b402f9ee5341367fa8c7cc1948588775a986"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "789500ee7679262b68a6bc4467c436179a34be35aa305fe959ea2d10746675e7"
+metafile = true
+
+[[files]]
+file = "mods/better-combat.pw.toml"
+hash = "403a4fdce61215de30a76669e6ae6b651e858ce20d5d3f7b1d7cffefdaea9fb6"
+metafile = true
+
+[[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "5fe61625d5af7554491b71b34dc74a5bfb830e27c1898f981d45bed9af7c06c0"
+metafile = true
+
+[[files]]
+file = "mods/betternether-neoforge.pw.toml"
+hash = "d9c186ba30d91644c3caa029766e81ea7cc339d9fa9f8dd7285a19cdc5bb2c1a"
+metafile = true
+
+[[files]]
+file = "mods/botania-revived.pw.toml"
+hash = "9f409dbb4435863b3f8514aeb708bce81ff81ffbb21fdc35baa51a976a0bd3bf"
+metafile = true
+
+[[files]]
+file = "mods/bountiful.pw.toml"
+hash = "acedda576704b65d8d6d1486e6d0af51589c0f0b495e8d73b6078e08333901f1"
+metafile = true
+
+[[files]]
+file = "mods/cinematic-chests.pw.toml"
+hash = "593de10dcd349da6c101e361eefc8b16c1b0c4fcad3b1dccfda6874b344212c8"
+metafile = true
+
+[[files]]
+file = "mods/cinematic-delight.pw.toml"
+hash = "f19dd3cb9c06148b85e0378ab8605320501967b9c8343f5ae4191260bd521ce6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "03a54db00b04a3c6bafed6a06aba614a7a24f3f3a9526caccae6dabc1e7572ae"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "cf024c61ee1010972ebea66af68934c66afcc545d886f765dc0dd6186b27ea4d"
+metafile = true
+
+[[files]]
+file = "mods/cool-rain-reforged.pw.toml"
+hash = "d475f179bc9c5e8a850eb510cbfa8b50a1d7fa45472fb145c4e7fbdf200fad72"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "7e845f191ceabc12f5c3748fd8899089322cb063a83de28aec2d03f25bbb9e07"
+metafile = true
+
+[[files]]
+file = "mods/create-cinematic.pw.toml"
+hash = "01141be4dbe43fa5242cfdd0a713dab8017a1adbe59e272a2c3d0103cd2dfcba"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "e9b1075145d2770c48aee6e63f8e2ffc210b78e4632f9b40a33baccb6ec823e0"
+metafile = true
+
+[[files]]
+file = "mods/ct-overhaul-village.pw.toml"
+hash = "689a6a869ec5b15fecd969141cc13510d675c257b424630585179b4bb1c96dab"
+metafile = true
+
+[[files]]
+file = "mods/cucumber.pw.toml"
+hash = "b0a6a801c8efc148d7664a55680cfa629c0508a0d9991883f9f6d804b9724148"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "d24a83c5fa29fbc98fbcff5ea3486dbd7cf0fc922f0158c6baeb88a9ac40acac"
+metafile = true
+
+[[files]]
+file = "mods/disrobe-sounds.pw.toml"
+hash = "1c5f193b4546dc05e9787df6b7dfbc4a4db7685dedb0394c0eab7b1865a554e1"
+metafile = true
+
+[[files]]
+file = "mods/dynamicsurroundingsfabric.pw.toml"
+hash = "dc8fa8e8d2767855c05779f9f56d68df2c2f4a927fab039d51cfa4e7958a53b6"
+metafile = true
+
+[[files]]
+file = "mods/epic-knights-shields-armor-and-weapons.pw.toml"
+hash = "8a4e34a2dce6dbbcbd5e6f6d7d19312fdff8aec13e7910ea9d049bf0eb1bee4f"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree.pw.toml"
+hash = "de7b942ea58dd804d6133751348c6991b7ace7144a3ca36fe21876f86035086c"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "937f19d783c64924cb0a980344749ad97801d6641a11b8d55545649e95cbff98"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "d44ff1bd30a5be6d90e1a196e19ad3df8ddf1c94341189eaeac7473506f0b8ef"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "938586afbfef9d05bcb8608ca1714ca1722d9057efdbd4138065cf8803c285e0"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "8af1b234d75ced97bf06c161f482f8beaef20a2f06d238c936f10c01f8b09080"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "bfdd31c361c1ec4e4a121bf8aeb96ca78a53463c99235a1aa9a3721b09df2548"
+metafile = true
+
+[[files]]
+file = "mods/fwa.pw.toml"
+hash = "cc28ac1c983cdb2f6a885a45c56fe011aac9e68feb85fdeb5f2c7f3389946b62"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "b765ff1d1482182ddfd38bcc8b027ff4680fb9d7d3512cff9ad6e641627769b7"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "9d5cc72cbea572b5bd6e0cbfd892a3f4227e800fd8af3f9e7cbdb5be4f27252f"
+metafile = true
+
+[[files]]
+file = "mods/horseman.pw.toml"
+hash = "94b04a3743c9c0ff1f7cded4d22681c2dc855cc1749b0353cabf26c72450cff5"
+metafile = true
+
+[[files]]
+file = "mods/illager-viking-longship.pw.toml"
+hash = "fb3a9f8671fbbe7b59862ddae73350262bf6b022ef91eaeda4a92ccf1ac367da"
+metafile = true
+
+[[files]]
+file = "mods/immersive-armors.pw.toml"
+hash = "ee6bddf24368622a00a3b7e877ff6efdbfd64705d0903b94d6568507f2b4225c"
+metafile = true
+
+[[files]]
+file = "mods/immersivethunder-neoforge-1.21.1-1.3.0-repack.jar"
+hash = "05a659bb2438487d4f59cd3e61fc71914086231f937ed638e95cca70a02f52ea"
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "9a78ddf7923f35469221092d6fa260f729e7f4b66576a18c28667820964f2c60"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "a27e28fab35165e24610e175437ce8750e46a0943a1fe36ce3da07922a30a204"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "de7e0b142cbf8a3704cec784f3e001572110dcbbcc498e330da3ceba45212748"
+metafile = true
+
+[[files]]
+file = "mods/kambrik.pw.toml"
+hash = "fd1fd96716d4fff93031899bdf7bb71ce713e64b58a924026fdea9c1a2eef8e3"
+metafile = true
+
+[[files]]
+file = "mods/kiwi.pw.toml"
+hash = "ee8ecd817121f15c670b8bfd3a4a0b61350adfa5584503f610fdd3e51a33a69b"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "e80a7b86d7561660874177f0647ce5ae19b657baa220ab884a67a239ffa9a0f1"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "51a3fc6e9deb09f173264a2c67a336a0a7222ac3a597f54167990fcf91b8e782"
+metafile = true
+
+[[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "20e6f7b06d4fac54b2b63709466929da10bd5dd28e33072eeb67e41be97f5b9d"
+metafile = true
+
+[[files]]
+file = "mods/lightmans-currency.pw.toml"
+hash = "f23648df43acca2e9cafd04c3072eb7b36a30e5e9073dcc780f39960a8c4ee2f"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "a5ff40579e5d91b28406064867ff7634b37b18e3b7b14172484550b7a512192c"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "2bf355b5e88859dc1ea75fed2ef6ac2f3274eb76b26567eb4ca8465447e49234"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "3ca79576528d5976ecd2d91838031988571ea918765d02100363c9ed358c5e5d"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "74895ad4c381af3efe3709e2f0f1811afdcc6976fabaa41cb98bb61d9b6d5fb8"
+metafile = true
+
+[[files]]
+file = "mods/make_bubbles_pop.pw.toml"
+hash = "006b3b284e80acc77ba48539c45a45b4954625e73745f3c7961f1b8b8738f57c"
+metafile = true
+
+[[files]]
+file = "mods/mebahels-api.pw.toml"
+hash = "510a9ec74217db84684a82cf797f8f558300b5972c2b6afe7fc46e8e39f33073"
+metafile = true
+
+[[files]]
+file = "mods/mebahels-creatures-draugr.pw.toml"
+hash = "136db35ca4de1fd8146c476187eb8182dc313423a722ee0359f8dc6e363d61f8"
+metafile = true
+
+[[files]]
+file = "mods/mebahels-elder-scrolls-core.pw.toml"
+hash = "3f17a4046aa42935e3e4e23635c878ab4ae0f610d407518b376e036299bcf075"
+metafile = true
+
+[[files]]
+file = "mods/mebahels-rpg-villager-quests-and-companions.pw.toml"
+hash = "7f0694a7404df39991d082f0d04537e509a4f770bb3bc999f920a351fef2d200"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "4ca428b5e9bbdffb006065ac06e72a01b1ef37059ead78ae402ccf5196fe44d6"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "72cf2b184655b6549c5ddddf96ada87713f76432bb2ca197cd94026476fa2e80"
+metafile = true
+
+[[files]]
+file = "mods/modpackfixes-1.11.0.jar"
+hash = "04b5885c4ccc6a64425e444676d528b8678dbb46372ee8c043337579aacb5d30"
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "48461e9204c728d5fbd801bc792acafda4cca39769cac45d3d60a928e72b0b03"
+metafile = true
+
+[[files]]
+file = "mods/more-sounds.pw.toml"
+hash = "89881cd82f39f66ae9a582dc010653dff22e8b6a648722ce52d48a06fce3361c"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "94ffc840b33ac82e0492499017e0696da7bcaa852313732e374450e70f57be77"
+metafile = true
+
+[[files]]
+file = "mods/mru.pw.toml"
+hash = "8954f3c4044300020400a7adf7414cbc5f4b411f1d9497d7e5732d0ac1e9b97a"
+metafile = true
+
+[[files]]
+file = "mods/ms-jei-patch.pw.toml"
+hash = "f2bebfeb0feb40acc033648ef0679de817d2589c2d0dc824cc54e3595b9b771d"
+metafile = true
+
+[[files]]
+file = "mods/mystical-agriculture.pw.toml"
+hash = "09b27ae79ff96d8424a9e3db542623ef217f055747aaff17d12eb690218222da"
+metafile = true
+
+[[files]]
+file = "mods/neo-origins.pw.toml"
+hash = "7b7940fbe5ff4ed87c64e4e7b8fb4f949d4d6d3b35f0fceea3dab256e775b95f"
+metafile = true
+
+[[files]]
+file = "mods/nordic-adventure.pw.toml"
+hash = "a258306582e3e721cb5c92850ca52f80a5c30a0aeca374f58adeef18322d6397"
+metafile = true
+
+[[files]]
+file = "mods/nullscape.pw.toml"
+hash = "655a0d96c86ff5a98e15aa1c2e073c2ffd399a8909c94d7c2af119e474f05f83"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "f9e477366bc649409877a3622faa2af85ba91df63a60ec2113b5664046fad41e"
+metafile = true
+
+[[files]]
+file = "mods/ore-cracker.pw.toml"
+hash = "78a4905be08950b4c4f18559ae8e3da9dbcf573617e99d4416951056986fc365"
+metafile = true
+
+[[files]]
+file = "mods/packsounds-1.0.0.jar"
+hash = "c15076fd0ac8465c8e1eac4b789fb0c233359745d1ed3a108cb7851a213c31c3"
+
+[[files]]
+file = "mods/particle-interactions.pw.toml"
+hash = "3993b35f958756b9395445860d464bc267fdd00dd602181bd00d995dcc7a6846"
+metafile = true
+
+[[files]]
+file = "mods/passable-foliage.pw.toml"
+hash = "5f3f9fde81aa0a80e370240c8f87505bfa00a04674b682a94d8bc0f26b5e4abe"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "8f46b177d9c502f7d683d61a9fa9242efec4a4bd061a659c8062589f72586639"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "100ff3af79c1f1faf13911c43748d523b3ae1ace183ac3539c1313d0b74f67e6"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "4ecb2dca34d5eb5de7b078650b73a21ed0ef3ed3cb785c4a8e2f4d65d142b2e5"
+metafile = true
+
+[[files]]
+file = "mods/productivebees.pw.toml"
+hash = "e493cf73827dacb96131012ed462b7ae5256224ed3f9ec5336aae17e7b4d51a6"
+metafile = true
+
+[[files]]
+file = "mods/progressivestages.pw.toml"
+hash = "c1cc3a5b519411690b79447d54d53179dc9844402e9e5bb503473259acc7f93f"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "dd8e1ba344f80719bde8fae54823550735dc5e082a8b6075d72a56459de6d970"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "bb7996e7bb58547e53be3585c9c802592ce68daebec4358dbe3c441390bcea4a"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "e0e4956eaba718a34e653e2f24729fc7336cefda8c26dc5e0d2fda26fdeab476"
+metafile = true
+
+[[files]]
+file = "mods/simply-tents.pw.toml"
+hash = "5e2a76c045acf3412b3827a40142c0c73c8445deaec98dbfa2936243c057f2b1"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "5aa35c97b5064c1818642906853a6dfaeecde86438efe6dcb4e195db522ddaf8"
+metafile = true
+
+[[files]]
+file = "mods/skills.pw.toml"
+hash = "0ecdc96793a06ee0f910499645b040379f62e0e65549e1cac38eb4b235ff378a"
+metafile = true
+
+[[files]]
+file = "mods/skin-deep.pw.toml"
+hash = "4f4ff8fd299565c9f0055aebadf06475e8e4126856116c0724054180d639d470"
+metafile = true
+
+[[files]]
+file = "mods/small-ships-viking-addon.pw.toml"
+hash = "1ce520dba5a4f4a451f6708717097f0c9cc5bab04dc1156aed3dadf3394af9fc"
+metafile = true
+
+[[files]]
+file = "mods/small-ships.pw.toml"
+hash = "ee52631e8d6b323300f4cc7022fec97c6eaa1b11aad8e9a3c85dc47354a5ff74"
+metafile = true
+
+[[files]]
+file = "mods/smooth-loading-screen.pw.toml"
+hash = "a4063195654a07f6748c900a9927dd8dd276456095c537296fbe55d06da872c8"
+metafile = true
+
+[[files]]
+file = "mods/snowy-spirit.pw.toml"
+hash = "69cc93d6f52c75c3fbe2bd186c7c3318eac7c7758c62124d03c61e2bd13c42fc"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "4dfebe9b616a5f1ec9ef4ee80e3b65d8237481dcceb0c6d3241392cbe4d14fa2"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "6d8dc3087f0d4c2d6329ae2f94010375c68e97b45121914b0f2fbd47758d0f16"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "9b761bc147794055b2a977d23e77bc856a9493e714b3c17f49fffe4f6a8309df"
+metafile = true
+
+[[files]]
+file = "mods/sound.pw.toml"
+hash = "e569443ac904eb13ae42cc1e837b04cd0dc2371bde81bc62c5be7b8d422a14bd"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "a0ecb7ca980a9a21e1c4a743acd59b1fe3302acea3b3cfa826a5528431cac7d0"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "1764ecf8d5679b0df8f093dfc2453271ce877912127ecce84252fa80d79d903d"
+metafile = true
+
+[[files]]
+file = "mods/subtle-effects.pw.toml"
+hash = "783b9754261678c638a8121502e59ed20d75edc3ea563555e8c52d112538ffae"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "e9a65e7d5bbcbfd5ba5af3ed3d444aa6a434e742c1ef06e775bb08a1a288e94d"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "9946cd5d7074950f95165d687ec71d5839f07ad4dbe87940492f4e4fe43fafd9"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "7d828472eb9935bd87d0b8d318fa9b5081a98df43ec8615de95549c7a41e4d01"
+metafile = true
+
+[[files]]
+file = "mods/travelers-titles.pw.toml"
+hash = "340af3ff0e244d85f0fe031c9931f32236786ffba156a6bfd1aab8a6322dd7c3"
+metafile = true
+
+[[files]]
+file = "mods/vikings.pw.toml"
+hash = "03dc78deee2462483f68d23af5d21c558d398403cf2fc508bce76b7d95721bad"
+metafile = true
+
+[[files]]
+file = "mods/villager-recruits.pw.toml"
+hash = "4996215ef08fb7f7228b34e1b1762b6060bf1647b3b73dff4a54946434553995"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "4fd55548db2bb226dd9f67e90e30aa9b32c738b993912fe8fee6b6ccafe68d95"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise.pw.toml"
+hash = "5b3641c058b8ce7f69979ad927c3de98eee618eeaee0d220cc6aeb75c9f7ddb2"
+metafile = true
+
+[[files]]
+file = "mods/worldweaver-neoforge.pw.toml"
+hash = "13a3abbe6a96b913bc772588ebd805db6d1f0331b6dbac98a04443906135fd17"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib-neoforge.pw.toml"
+hash = "45119c3fb76e8faaef3bbd2f89a6245af2f3028521a425db52a21f6653d110aa"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "7c8423010fa57ee1a106b53e68c1a0693826be7aeb1941f00e436c0bda3f14b2"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "85b6345c96c432e35f1620e5728dcc48494d6b1de1148cda1da0ca565e707876"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "aaa49825effab43f1760baf7fc92ccba3d7f20a42ee11ddbf1062e467856451b"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "e8a4387f1a91a1f483c930c1e15b8edf65b8766868861630b2cc47051255b4c4"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "6a463e5e8ecea2079011e3fb5ba817940bdea06d6e8866a68a22b04da5a1d5f1"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "fa971c81f9cb6d54be6e6f8d45dbd984aa7d515ca03fa1e1c12e6cf1bb5d4235"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "0d1b0bd64415edaa9fd21ef526c0aa91c70a327bf2771a35bfca1148cf3087af"
+preserve = true
+
+[[files]]
+file = "resourcepacks/dynamic-surroundings-sounds-pack.pw.toml"
+hash = "4fc86ea593fd781ab2ff63635ce461f421735f81b5690668ef05eef3f8d2d120"
+metafile = true
+
+[[files]]
+file = "resourcepacks/norse-mythology-mash-up.pw.toml"
+hash = "3181f0d80c9b4d0542cde88ec49884619a02262f992e00d2aebcad2e7d0c59e5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/viking.pw.toml"
+hash = "622610474ac48e2f42d1a01618e425df85f560891c20f7307f54cbb6c21dcc81"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vvi.pw.toml"
+hash = "6225676da206bcd7b69faa0452173e485ade883c3fc9dfd5a2e84198811af0cb"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "0c2acf68f299f07954a66583f3bf2d84ee9f7008342cc6618a99cbb14849edb0"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "9f01fc2ec11af3ae548280f6323f58a90969f1f204cf54fed23546bfee470e61"
+metafile = true

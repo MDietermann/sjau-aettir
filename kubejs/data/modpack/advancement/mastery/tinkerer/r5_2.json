@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r4",
+ "display": {
+  "icon": {
+   "id": "create:steam_whistle"
+  },
+  "title": {
+   "translate": "Full Steam"
+  },
+  "description": {
+   "translate": "Run a boiler at its highest level"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

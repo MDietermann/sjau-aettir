@@ -1,0 +1,8 @@
+name = "cinematicchests-neoforge-1.21.1-0.3.2.jar"
+filename = "cinematicchests-neoforge-1.21.1-0.3.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10465/76/cinematicchests-neoforge-1.21.1-0.3.2.jar"
+hash-format = "sha512"
+hash = "0d8851bdb6b16d6d1d282f5269a0661aad1adf19a5baaf6837c8f124a366590052954df44453a407f85ea3254e609d31b79f14c56dd8d0dddecb27ac247c0a20"

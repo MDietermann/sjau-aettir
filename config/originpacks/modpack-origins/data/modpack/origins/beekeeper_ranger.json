@@ -1,0 +1,10 @@
+{
+  "name": "Veiðimaðr (Ullr's Hunter)",
+  "description": "You learned to hunt from those who can find one open flower in a whole valley. Mark it, circle once, and let fly. Your arrows leave together like a swarm leaving the hive, and they are in just as foul a mood.\n\nYou can fire a fan of arrows with nothing but your hands.",
+  "icon": "minecraft:bow",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:ranger_volley"
+  ]
+}

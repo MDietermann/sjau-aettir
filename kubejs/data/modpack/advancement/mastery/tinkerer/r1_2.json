@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/root",
+ "display": {
+  "icon": {
+   "id": "create:water_wheel"
+  },
+  "title": {
+   "translate": "The River Works for You"
+  },
+  "description": {
+   "translate": "Drive something with a water wheel"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

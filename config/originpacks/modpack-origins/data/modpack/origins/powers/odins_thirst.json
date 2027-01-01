@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "apothic_attributes:experience_gained",
+  "amount": 0.2,
+  "operation": "add_multiplied_base",
+  "name": {
+    "translate": "Odin's Thirst"
+  },
+  "description": {
+    "translate": "You get 20% more experience."
+  }
+}

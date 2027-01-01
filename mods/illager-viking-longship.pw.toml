@@ -1,0 +1,12 @@
+name = "illager_viking_longship-1.0.0-neoforge-1.21.1.jar"
+filename = "illager_viking_longship-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7vhAYjRw/versions/g68SpE91/illager_viking_longship-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "ae08778fc0d132a6bf32ee09234800cc3334d1ffb33e045092ed21a2af7f273533069b8c6a4ef33d16479909df3cc2bcb2e8da9b087454c57d15a3d1782e8cfa"
+
+[update.modrinth]
+mod-id = "7vhAYjRw"
+version = "g68SpE91"

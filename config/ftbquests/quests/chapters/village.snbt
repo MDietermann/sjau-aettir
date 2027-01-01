@@ -1,0 +1,691 @@
+{
+	id: "0AF56FE72BD2C17D"
+	filename: "village"
+	group: "7D4F5CD86AB4CE0E"
+	order_index: 1
+	icon: {
+		id: "bountiful:bountyboard"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "76BC47CD44B6A85B"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:bell"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "028F7DAEF1FE1482"
+					type: "advancement"
+					advancement: "modpack:quest/village"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0F2525BBEDA63032"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "741CE94B09C3B01C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "41BCAD2955E1D8D6"
+			x: 1.5d
+			y: 0.0d
+			icon: {
+				id: "bountiful:bounty"
+				count: 1
+			}
+			dependencies: [
+				"76BC47CD44B6A85B"
+			]
+			tasks: [
+				{
+					id: "53BB9B3E4056148E"
+					type: "advancement"
+					advancement: "bountiful:bountiful/bounty_taken"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "525F1E08A5FF6BD6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "253D084F387A0A70"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "5FFB2756D3E5A4D1"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:emerald"
+				count: 1
+			}
+			dependencies: [
+				"41BCAD2955E1D8D6"
+			]
+			tasks: [
+				{
+					id: "7F94AB054CFB9827"
+					type: "advancement"
+					advancement: "bountiful:bountiful/bounty_complete"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "595221F87E33DB69"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "36EABFEAF4174887"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "09E753B41F5697EE"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "bountiful:bountyboard"
+				count: 1
+			}
+			dependencies: [
+				"5FFB2756D3E5A4D1"
+			]
+			tasks: [
+				{
+					id: "390AAFEE5848569E"
+					type: "item"
+					item: {
+						id: "bountiful:bountyboard"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6B287B1C9A846265"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "777C0C0D86C0C32F"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "45F207C5AA827BF9"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "bountiful:decree"
+				count: 1
+			}
+			dependencies: [
+				"09E753B41F5697EE"
+			]
+			tasks: [
+				{
+					id: "32D57BEE4B3BDA5C"
+					type: "advancement"
+					advancement: "bountiful:bountiful/town_crier"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7586F15990CBE8F0"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1DDFE156716365C3"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "50F1D696CBA993D4"
+			x: 7.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:clock"
+				count: 1
+			}
+			dependencies: [
+				"45F207C5AA827BF9"
+			]
+			tasks: [
+				{
+					id: "1AFB455787EFAFBA"
+					type: "advancement"
+					advancement: "bountiful:bountiful/rush_order"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2D10FBCDDEAD9119"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7DFA4A030DE097C6"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "106E185A365C2104"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "76A9C13CC3B3AE8F"
+			x: 1.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:emerald"
+				count: 1
+			}
+			dependencies: [
+				"76BC47CD44B6A85B"
+			]
+			tasks: [
+				{
+					id: "3ECBA80C6D22D497"
+					type: "advancement"
+					advancement: "minecraft:adventure/trade"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2BB13AFF59F9CB2C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "74C61B90650AE64A"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "644E75ECFF5E8D7A"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:writable_book"
+				count: 1
+			}
+			dependencies: [
+				"76A9C13CC3B3AE8F"
+			]
+			tasks: [
+				{
+					id: "42F858FEC61B1778"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1ED42183DE12F028"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "1E5AA9395AC19C99"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "2C82516C3069C750"
+			x: 4.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:totem_of_undying"
+				count: 1
+			}
+			dependencies: [
+				"644E75ECFF5E8D7A"
+			]
+			tasks: [
+				{
+					id: "748411E9008AD2CC"
+					type: "advancement"
+					advancement: "minecraft:adventure/hero_of_the_village"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5F04DCADF3BD826E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "264FAAE3C9DD14C2"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2B05ADE9737154EF"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "415E548B85AA4DAA"
+			x: 1.5d
+			y: -1.5d
+			icon: {
+				id: "lightmanscurrency:coin_copper"
+				count: 1
+			}
+			dependencies: [
+				"76BC47CD44B6A85B"
+			]
+			tasks: [
+				{
+					id: "66EDB80711EE3780"
+					type: "advancement"
+					advancement: "lightmanscurrency:currency/myfirstpenny"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0583BE2BADA88723"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "0584EF57211752FC"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "74D139E354DEB5C4"
+			x: 3.0d
+			y: -1.5d
+			icon: {
+				id: "lightmanscurrency:wallet_leather"
+				count: 1
+			}
+			dependencies: [
+				"415E548B85AA4DAA"
+			]
+			tasks: [
+				{
+					id: "7BBDAA6EFF6E3181"
+					type: "advancement"
+					advancement: "lightmanscurrency:currency/wallet_crafting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "40EF39EC693481AE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "41C7BE033AA3F206"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "6D16F3CCD6EEC311"
+			x: 4.5d
+			y: -1.5d
+			icon: {
+				id: "lightmanscurrency:atm"
+				count: 1
+			}
+			dependencies: [
+				"74D139E354DEB5C4"
+			]
+			tasks: [
+				{
+					id: "257F4465DD894897"
+					type: "advancement"
+					advancement: "lightmanscurrency:currency/atm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0755481058CA902F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7BD9DAF4F17DFFF7"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2B5E2004452E5FC6"
+			x: 6.0d
+			y: -1.5d
+			icon: {
+				id: "lightmanscurrency:display_case"
+				count: 1
+			}
+			dependencies: [
+				"6D16F3CCD6EEC311"
+			]
+			tasks: [
+				{
+					id: "19633C53C200762C"
+					type: "advancement"
+					advancement: "lightmanscurrency:currency/trader"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "678736A4AAC8B247"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5BD59579A9C1C521"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "24EC2154B869BEEA"
+			x: 7.5d
+			y: -1.5d
+			icon: {
+				id: "lightmanscurrency:terminal"
+				count: 1
+			}
+			dependencies: [
+				"2B5E2004452E5FC6"
+			]
+			tasks: [
+				{
+					id: "6AC46EBE26DB4078"
+					type: "advancement"
+					advancement: "lightmanscurrency:currency/terminal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5F1D22E73A358CC6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "03487D77C64EC077"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2574867953AD6C6E"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "6F1F2DBAD0EF96BE"
+			x: 1.5d
+			y: 3.0d
+			icon: {
+				id: "toms_storage:storage_terminal"
+				count: 1
+			}
+			dependencies: [
+				"76BC47CD44B6A85B"
+			]
+			tasks: [
+				{
+					id: "5552659C4CBB57AA"
+					type: "item"
+					item: {
+						id: "toms_storage:storage_terminal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "02E4A48ADDFEE535"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "252DEE2AD44CC0A7"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "53C377FD1BADED92"
+			x: 3.0d
+			y: 3.0d
+			icon: {
+				id: "toms_storage:inventory_connector"
+				count: 1
+			}
+			dependencies: [
+				"6F1F2DBAD0EF96BE"
+			]
+			tasks: [
+				{
+					id: "44AF3E49C905FAF0"
+					type: "item"
+					item: {
+						id: "toms_storage:inventory_connector"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3FAC39D62477C559"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0D62CCD8D51FFAF3"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "5E0ECE73BE8A7B8E"
+			x: 4.5d
+			y: 3.0d
+			icon: {
+				id: "toms_storage:crafting_terminal"
+				count: 1
+			}
+			dependencies: [
+				"53C377FD1BADED92"
+			]
+			tasks: [
+				{
+					id: "2446248277C40F69"
+					type: "item"
+					item: {
+						id: "toms_storage:crafting_terminal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "71C2542F6AAFFD78"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "74FBB5D47217D153"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "36206AEE530BA5AA"
+			x: 6.0d
+			y: 3.0d
+			icon: {
+				id: "toms_storage:wireless_terminal"
+				count: 1
+			}
+			dependencies: [
+				"5E0ECE73BE8A7B8E"
+			]
+			tasks: [
+				{
+					id: "3182C534DB235938"
+					type: "item"
+					item: {
+						id: "toms_storage:wireless_terminal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "462765AED78082E0"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "1691F135626CA733"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "512DB84B3EB2491C"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+	]
+}

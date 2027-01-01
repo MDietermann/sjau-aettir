@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:rune_draw",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Written in the Ground"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to draw a rune where you look, up to 16 blocks away. It bursts when a monster steps on it and hurts everything around it with magic. You can keep two runes for 20 seconds each. Ready again after 8 seconds."
+  }
+}

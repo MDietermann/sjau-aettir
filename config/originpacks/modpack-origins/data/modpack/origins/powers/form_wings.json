@@ -1,0 +1,16 @@
+{
+  "type": "neoorigins:natural_glide",
+  "condition": {
+    "type": "neoorigins:scoreboard",
+    "objective": "modpack.form",
+    "comparison": "==",
+    "compare_to": 3
+  },
+  "hidden": true,
+  "name": {
+    "translate": "Hawk Wings"
+  },
+  "description": {
+    "text": ""
+  }
+}

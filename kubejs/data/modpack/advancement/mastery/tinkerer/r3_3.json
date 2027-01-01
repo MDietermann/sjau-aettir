@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r2",
+ "display": {
+  "icon": {
+   "id": "create:mechanical_drill"
+  },
+  "title": {
+   "translate": "It Moves!"
+  },
+  "description": {
+   "translate": "Build a moving contraption with drills, saws or harvesters"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

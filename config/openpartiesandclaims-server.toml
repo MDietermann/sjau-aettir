@@ -1,0 +1,5 @@
+# Kingdoms from Villager Recruits are the only way to claim land, so this mod's
+# own claims are off. Parties stay on. The game fills in the other settings.
+[serverConfig]
+	[serverConfig.claims]
+		enabled = false

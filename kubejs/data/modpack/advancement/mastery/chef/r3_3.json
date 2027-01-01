@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r2",
+ "display": {
+  "icon": {
+   "id": "minecraft:bowl"
+  },
+  "title": {
+   "translate": "Hundred Bowls"
+  },
+  "description": {
+   "translate": "Cook 100 meals"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

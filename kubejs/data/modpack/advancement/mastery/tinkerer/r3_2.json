@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r2",
+ "display": {
+  "icon": {
+   "id": "create:crushing_wheel"
+  },
+  "title": {
+   "translate": "Ymir's Teeth"
+  },
+  "description": {
+   "translate": "Power a pair of crushing wheels"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# The mob catcher upgrade can't pick up the Beekeeper's bees or the Arcanist's
+# creatures, which would get around those origin locks. The game fills in the rest.
+[server]
+	[server.mobCatcherUpgrade]
+		entityBlockList = ["#modpack:origin_creatures"]

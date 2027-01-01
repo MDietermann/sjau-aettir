@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r1",
+ "display": {
+  "icon": {
+   "id": "botania:spark"
+  },
+  "title": {
+   "translate": "Sparks in the Grove"
+  },
+  "description": {
+   "translate": "Make a spark"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

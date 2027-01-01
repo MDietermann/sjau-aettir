@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/root",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:inferium_seeds"
+  },
+  "title": {
+   "translate": "Strange Seeds"
+  },
+  "description": {
+   "translate": "Harvest 32 ripe mystical crops"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

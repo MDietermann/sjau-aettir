@@ -1,0 +1,30 @@
+# Productive Bees belongs to the Beekeeper. kubejs/server_scripts/origin_stages.js grants
+# and removes this stage, so it needs no triggers.
+[stage]
+id = "modpack:productivebees"
+display_name = "Productive Bees"
+description = "Only the Mjaðarvörðr (Meadkeeper) can use Productive Bees."
+icon = "productivebees:honey_treat"
+# Personal, so an FTB Teams party with a Beekeeper in it does not share Productive Bees.
+team_stage = false
+hidden = true
+
+[items]
+locked = ["mod:productivebees"]
+
+[blocks]
+locked = ["mod:productivebees"]
+
+# Covers recipes that turn Productive Bees items into vanilla ones.
+[recipes]
+locked_ids = ["mod:productivebees"]
+
+# Everyone may carry and trade Productive Bees items. Using, placing and crafting stay locked.
+[enforcement]
+block_item_pickup = false
+block_item_inventory = false
+allowed_hotbar = ["productivebees"]
+allowed_mouse_pickup = ["productivebees"]
+
+[display]
+display_as_unknown_item = false

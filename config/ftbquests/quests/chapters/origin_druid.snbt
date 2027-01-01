@@ -1,0 +1,898 @@
+{
+	id: "49F088C179AAA2A1"
+	filename: "origin_druid"
+	group: "061C8E1C05710811"
+	order_index: 6
+	icon: {
+		id: "botania:lexicon"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "686DB9C2FC2494FB"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "botania:lexicon"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "4112B5EFA260CD9F"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/root"
+					criterion: ""
+				}
+			]
+			rewards: []
+			size: 1.5d
+			shape: "hexagon"
+			invisible: true
+			invisible_until_tasks: 1
+		}
+		{
+			id: "30DEEA59C5EEC3B5"
+			x: 2.0d
+			y: -1.75d
+			icon: {
+				id: "botania:endoflame"
+				count: 1
+			}
+			dependencies: [
+				"686DB9C2FC2494FB"
+			]
+			tasks: [
+				{
+					id: "1E0400D9CCB1246A"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r1_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08D58969888D3034"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "540A1326B674B5D2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "2FCF01AD2E9BBD83"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "botania:mana_pool"
+				count: 1
+			}
+			dependencies: [
+				"686DB9C2FC2494FB"
+			]
+			tasks: [
+				{
+					id: "050A86F155198683"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r1_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B8806BFFB447E12"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "3BEA5655DDFBABDE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1E6B03F589444CBE"
+			x: 2.0d
+			y: 1.75d
+			icon: {
+				id: "botania:pure_daisy"
+				count: 1
+			}
+			dependencies: [
+				"686DB9C2FC2494FB"
+			]
+			tasks: [
+				{
+					id: "377555BDC8AFBCE2"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r1_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "38BFD19603739CA3"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "629A48D826654C5C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1ED3EED0BA641D91"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_helmet"
+				count: 1
+			}
+			dependencies: [
+				"30DEEA59C5EEC3B5"
+				"2FCF01AD2E9BBD83"
+				"1E6B03F589444CBE"
+			]
+			tasks: [
+				{
+					id: "46309651B19F8989"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4B4AF1275629271F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "687950CCA5E1145F"
+					type: "item"
+					item: {
+						id: "minecraft:bone_meal"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "36A11F8708462560"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "14707E499CE64447"
+			x: 6.0d
+			y: -1.75d
+			icon: {
+				id: "botania:runic_altar"
+				count: 1
+			}
+			dependencies: [
+				"1ED3EED0BA641D91"
+			]
+			tasks: [
+				{
+					id: "6FE5D98E2433E9FF"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r2_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0F1DFAF61905E037"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3D3B0CF2B56AE538"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "53B7A06CF1136879"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "botania:spark"
+				count: 1
+			}
+			dependencies: [
+				"1ED3EED0BA641D91"
+			]
+			tasks: [
+				{
+					id: "09727A485B96F0A9"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r2_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6750D3A088117F66"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0DE12A74475BC406"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "631EFA5A91B39893"
+			x: 6.0d
+			y: 1.75d
+			icon: {
+				id: "botania:mana_ring"
+				count: 1
+			}
+			dependencies: [
+				"1ED3EED0BA641D91"
+			]
+			tasks: [
+				{
+					id: "5DA572CD7880B60A"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r2_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "502154F4A026F75B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "166241B6FE9593BA"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1FB68342DB1FA757"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			dependencies: [
+				"14707E499CE64447"
+				"53B7A06CF1136879"
+				"631EFA5A91B39893"
+			]
+			tasks: [
+				{
+					id: "60B5D6EFBA834A3F"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "44B1BD81CBA90D48"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "210C250A6C126CD9"
+					type: "item"
+					item: {
+						id: "minecraft:redstone"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "1AFCE0671E78E29B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4DCC509F8854F898"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0DDDD193E4CF62A6"
+			x: 10.0d
+			y: -1.75d
+			icon: {
+				id: "botania:terrasteel_ingot"
+				count: 1
+			}
+			dependencies: [
+				"1FB68342DB1FA757"
+			]
+			tasks: [
+				{
+					id: "32D203CEBF90178A"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r3_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "19110010B1AEBEEA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1EFC3A5EE46DBCBA"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "76AD1ABDB817A63F"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "botania:brewery"
+				count: 1
+			}
+			dependencies: [
+				"1FB68342DB1FA757"
+			]
+			tasks: [
+				{
+					id: "7C02450A16CB115C"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r3_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0E602859E86A1AC4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6245E81CED18830A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6509EB099C762968"
+			x: 10.0d
+			y: 1.75d
+			icon: {
+				id: "botania:mana_gun"
+				count: 1
+			}
+			dependencies: [
+				"1FB68342DB1FA757"
+			]
+			tasks: [
+				{
+					id: "12C42B8EC1CFC199"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r3_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "15457D590F95DA0E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6567ADF30C1F2E38"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "703DC067828C7C2A"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"0DDDD193E4CF62A6"
+				"76AD1ABDB817A63F"
+				"6509EB099C762968"
+			]
+			tasks: [
+				{
+					id: "7D172B2474E7052C"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "680A334F03BFCA59"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "4609EB90988B1F38"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "5BBC1753D71F8711"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "48E60C36ACEA3011"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7E1DBF225B86459C"
+			x: 14.0d
+			y: -1.75d
+			icon: {
+				id: "botania:alfheim_portal"
+				count: 1
+			}
+			dependencies: [
+				"703DC067828C7C2A"
+			]
+			tasks: [
+				{
+					id: "23AAF797A16EEEE2"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r4_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7D931EB207FE5683"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6DFABEF0037C7EE9"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1C9FFEB1A45A4B8D"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7348C39B0BA7A6DE"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "botania:terra_sword"
+				count: 1
+			}
+			dependencies: [
+				"703DC067828C7C2A"
+			]
+			tasks: [
+				{
+					id: "415B3855FEEDF6AC"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r4_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "175CEC95AFDE0304"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "0A8F63A5EE40D677"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "317366DC48CAFEB8"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "00EF26006E2D7F72"
+			x: 14.0d
+			y: 1.75d
+			icon: {
+				id: "botania:enchanter"
+				count: 1
+			}
+			dependencies: [
+				"703DC067828C7C2A"
+			]
+			tasks: [
+				{
+					id: "36424D9CD7CF0657"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r4_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4897CA6D96371055"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7FEB12180577ED5B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "45209B85380A59AD"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "70E9D8C479B7A8DA"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_helmet"
+				count: 1
+			}
+			dependencies: [
+				"7E1DBF225B86459C"
+				"7348C39B0BA7A6DE"
+				"00EF26006E2D7F72"
+			]
+			tasks: [
+				{
+					id: "5E42CEC1F09D500D"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r4"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4D314C286B967AE8"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "34A4FACE011A2DE1"
+					type: "item"
+					item: {
+						id: "minecraft:ender_pearl"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "363B0DD4A29DBB38"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "08E9EFCB4EDAAA8D"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "59760FEC609133EE"
+			x: 18.0d
+			y: -1.75d
+			icon: {
+				id: "botania:life_essence"
+				count: 1
+			}
+			dependencies: [
+				"70E9D8C479B7A8DA"
+			]
+			tasks: [
+				{
+					id: "76EC03BD0312C785"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r5_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "73C230A972CF8068"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "76BA5AED978F599E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1C6DF50C94617BD1"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "3C551F964CEC7481"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				id: "botania:flight_tiara"
+				count: 1
+			}
+			dependencies: [
+				"70E9D8C479B7A8DA"
+			]
+			tasks: [
+				{
+					id: "149CDE20164C401E"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r5_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7BBE71C4B2697959"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0E6F63230712F3CB"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4DECC7918CB10965"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "2E6D9B798114E50B"
+			x: 18.0d
+			y: 1.75d
+			icon: {
+				id: "botania:dice"
+				count: 1
+			}
+			dependencies: [
+				"70E9D8C479B7A8DA"
+			]
+			tasks: [
+				{
+					id: "0A8E76E3D41EECD2"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r5_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "366BF4CCD31C9AE1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0FDF85034D085AA9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4D62645D522992EE"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "38BDA3733DF51997"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_helmet"
+				count: 1
+			}
+			dependencies: [
+				"59760FEC609133EE"
+				"3C551F964CEC7481"
+				"2E6D9B798114E50B"
+			]
+			tasks: [
+				{
+					id: "4982A114147641D4"
+					type: "advancement"
+					advancement: "modpack:mastery/druid/r5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5D7C64B7CBFAE17E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "0E761D3BA9F2F2C8"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "0C80A6F9BC598F21"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1E417949C4731571"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+	]
+}

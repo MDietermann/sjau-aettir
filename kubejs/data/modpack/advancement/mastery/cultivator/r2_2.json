@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r1",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:tertium_essence"
+  },
+  "title": {
+   "translate": "Third Essence"
+  },
+  "description": {
+   "translate": "Make tertium essence"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

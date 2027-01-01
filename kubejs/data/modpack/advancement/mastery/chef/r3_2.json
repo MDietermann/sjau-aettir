@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r2",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:vegetable_noodles"
+  },
+  "title": {
+   "translate": "Food for the Road"
+  },
+  "description": {
+   "translate": "Eat a meal that keeps you nourished"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

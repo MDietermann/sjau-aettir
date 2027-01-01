@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "title": {
+    "translate": "Dvergasmiðr (Dwarven Smith)"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "create:wrench"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png",
+  "starting_points": 1
+}

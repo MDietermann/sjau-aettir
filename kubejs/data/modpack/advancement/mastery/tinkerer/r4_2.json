@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r3",
+ "display": {
+  "icon": {
+   "id": "create:mechanical_arm"
+  },
+  "title": {
+   "translate": "A Third Hand"
+  },
+  "description": {
+   "translate": "Let a mechanical arm move an item"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

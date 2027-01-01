@@ -1,0 +1,8 @@
+name = "skindeep-0.7.0-1.21.1-neoforge.jar"
+filename = "skindeep-0.7.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10117/428/skindeep-0.7.0-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "d736a95979779608b7d00d50875d7a91fabd1d71a2d48a2fda4d7a44375a4508da5d538fe5ab5459c9b032a994d0e2659210f3ec4c51585daf4558bf1a0ceaf3"

@@ -1,0 +1,8 @@
+name = "cinematic-delight-0.3.0-neoforge1.21.1.jar"
+filename = "cinematic-delight-0.3.0-neoforge1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9971/115/cinematic-delight-0.3.0-neoforge1.21.1.jar"
+hash-format = "sha512"
+hash = "ad87553cc1626d846c638d9ac1a39926222b7c7f74eda9d70f3858f12b17db3bcb4f50b72dd5d37fd13fd4e9d517929069105ea653621f9036038537580008f4"

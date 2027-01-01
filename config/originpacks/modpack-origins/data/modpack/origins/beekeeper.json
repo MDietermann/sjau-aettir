@@ -1,0 +1,16 @@
+{
+  "name": "Mjaðarvörðr (Meadkeeper)",
+  "description": "Dew falls from Yggdrasil every morning, and the first bees drank it. Yours still remember the taste. They bring you honey, then copper, then stranger things from places no road leads to. You never ask where. No bees, no mead. No mead, no sagas. You have never lost that argument.\n\nOnly the Mjaðarvörðr (Meadkeeper) can raise and breed the bees of Productive Bees. Bees you catch give you strengths, and their genes decide how much.",
+  "icon": "minecraft:honeycomb",
+  "impact": "medium",
+  "order": 6,
+  "powers": [
+    "modpack:hive_friend",
+    "modpack:honey_blood",
+    "modpack:wax_skin",
+    "modpack:second_ability",
+    "modpack:ultimate",
+    "modpack:bee_bag",
+    "modpack:beekeeper_toolkit"
+  ]
+}

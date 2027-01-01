@@ -1,0 +1,20 @@
+{
+  "type": "neoorigins:starting_equipment",
+  "grant_id": "modpack_cultivator_toolkit",
+  "stacks": [
+    {
+      "item": "mysticalagriculture:inferium_essence",
+      "count": 16
+    },
+    {
+      "item": "mysticalagriculture:inferium_seeds",
+      "count": 2
+    }
+  ],
+  "name": {
+    "translate": "The First Seeds"
+  },
+  "description": {
+    "translate": "Handed down, never sold. You start with 16 inferium essence and 2 inferium seeds."
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r3",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:scribes_table"
+  },
+  "title": {
+   "translate": "Twenty-Four Runes"
+  },
+  "description": {
+   "translate": "Learn 24 glyphs, one for every old rune"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

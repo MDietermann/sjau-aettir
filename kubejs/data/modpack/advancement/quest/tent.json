@@ -1,0 +1,30 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "simplytents:duo_roof_tent",
+       "simplytents:duo_tent",
+       "simplytents:duo_wall_tent",
+       "simplytents:duo_zip_tent",
+       "simplytents:large_roof_tent",
+       "simplytents:large_tent",
+       "simplytents:large_wall_tent",
+       "simplytents:large_zip_tent",
+       "simplytents:roof_tent",
+       "simplytents:small_tipi_tent",
+       "simplytents:tent",
+       "simplytents:tipi_tent",
+       "simplytents:wall_tent",
+       "simplytents:yurt_tent",
+       "simplytents:zip_tent"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

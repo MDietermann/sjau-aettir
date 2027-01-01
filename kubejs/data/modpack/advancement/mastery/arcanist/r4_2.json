@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r3",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:warp_scroll"
+  },
+  "title": {
+   "translate": "Door in the Air"
+  },
+  "description": {
+   "translate": "Open a warp portal"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

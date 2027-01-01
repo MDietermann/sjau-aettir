@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r4",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:netherite_knife"
+  },
+  "title": {
+   "translate": "The Black Blade"
+  },
+  "description": {
+   "translate": "Make a netherite knife"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

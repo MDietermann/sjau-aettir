@@ -1,0 +1,9 @@
+{
+ "values": [
+  "#minecraft:is_overworld",
+  "vikings:vikings",
+  "vikings:valhallabiome",
+  "vikings:vanheim",
+  "vikings:helheim"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:ranger_volley",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Hail of Arrows"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to fire five arrows in a fan. You need no bow and use up no arrows. Ready again after 10 seconds."
+  }
+}

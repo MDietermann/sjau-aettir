@@ -1,0 +1,6 @@
+Cinematic scenes in this pack, all shipped unmodified under the MIT license:
+- Cinematic Interactions 0.18.30 by Southware: https://www.curseforge.com/minecraft/mc-mods/cinematic-interactions
+  It contains a model adapted from "Just a Hammer" by RDiamonds (https://skfb.ly/oCPCH), CC BY 4.0.
+- Cinematic Chests 0.3.2 by GussiFruits: https://www.curseforge.com/minecraft/mc-mods/cinematic-chests
+- Cinematic Interactions: Create (hamza's Ver) 2.1.0 by HamzaTom: https://www.curseforge.com/minecraft/mc-mods/cinematic-interactions-create-hamzas-ver
+- Cinematic Delight 0.3.0 by VoidTheNoway_ and arbuzobr1: https://www.curseforge.com/minecraft/mc-mods/cinematic-delight

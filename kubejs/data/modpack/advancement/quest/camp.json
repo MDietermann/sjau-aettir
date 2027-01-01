@@ -1,0 +1,28 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structures": [
+         "nordic_structures:bigvikingeatinghouse",
+         "nordic_structures:largevikingvillage",
+         "nordic_structures:vikingfarm",
+         "nordic_structures:vikingfort",
+         "nordic_structures:vikinglongboatboss",
+         "nordic_structures:vikingtent",
+         "nordic_structures:vikingtower"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

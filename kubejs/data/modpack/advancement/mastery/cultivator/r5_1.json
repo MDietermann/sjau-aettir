@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r4",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:awakened_supremium_essence"
+  },
+  "title": {
+   "translate": "Wake the Essence"
+  },
+  "description": {
+   "translate": "Make awakened supremium essence"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

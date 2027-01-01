@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/root",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:imbuement_chamber"
+  },
+  "title": {
+   "translate": "Steeped in Magic"
+  },
+  "description": {
+   "translate": "Make an imbuement chamber"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

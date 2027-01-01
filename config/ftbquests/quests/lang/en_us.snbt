@@ -1,0 +1,1527 @@
+{
+	"chapter_group.7D4F5CD86AB4CE0E.title": "First Steps"
+	"chapter_group.061C8E1C05710811.title": "Your Origin"
+	"chapter_group.4886C7855E6788F4.title": "The Nine Worlds"
+	"file.0000000000000001.title": "The Saga Book"
+	"reward_table.05166A464EE137EF.title": "Good Loot"
+	"reward_table.6729AEAF793EED55.title": "Great Loot"
+	"reward_table.1CB1481758DEBEBE.title": "Epic Loot"
+	"quest.01A8F7DF0C04E13A.title": "Welcome to Midgard"
+	"quest.01A8F7DF0C04E13A.quest_desc": [
+		"This book guides you through the pack, F6 opens it. Nothing in it is required, so pick whatever you like. Click a quest to read it, and collect your reward once it is done."
+	]
+	"quest.459F4E5CB270CB7C.title": "Choose Your Blood"
+	"quest.459F4E5CB270CB7C.quest_desc": [
+		"Choose an origin. Each of the seven is the only one that can use its own mod. Everything they make can be traded, so you will need each other."
+	]
+	"task.50AAD21ED2D4E25E.title": "Choose Your Blood"
+	"quest.324CA74986B88BC0.title": "Choose Your Path"
+	"quest.324CA74986B88BC0.quest_desc": [
+		"Every origin can choose from three classes. Your class decides how you fight. Its first ability is on R."
+	]
+	"task.326E401991A2CB8D.title": "Choose Your Path"
+	"quest.22C942779C818844.title": "What Runs in Your Veins"
+	"quest.22C942779C818844.quest_desc": [
+		"Open the skill trees with K. Spend a point in the tree of your origin. You earn its experience by working with your own mod."
+	]
+	"task.388104804631BFD6.title": "What Runs in Your Veins"
+	"quest.5B715EDD4D51D216.title": "Under Yggdrasil"
+	"quest.5B715EDD4D51D216.quest_desc": [
+		"Yggdrasill is one big tree for all classes, and each class starts in a different place. Spend a point in it. Every monster you kill gives experience for it."
+	]
+	"task.4B05EA515F095A44.title": "Under Yggdrasil"
+	"quest.2E32AF47674F538A.title": "Apprentice"
+	"quest.2E32AF47674F538A.quest_desc": [
+		"Mastery ranks limit how many points you can use. Reach rank 1 to unlock your second ability on X. The chapter of your origin shows you how, and L shows your tasks."
+	]
+	"task.4FDCD702462A2E95.title": "Apprentice"
+	"quest.79664E410A99AF68.title": "Master"
+	"quest.79664E410A99AF68.quest_desc": [
+		"Rank 3 unlocks your ultimate on C. It takes a long time to be ready again, so save it for a fight that matters."
+	]
+	"task.6E3BA106D06F8FC3.title": "Master"
+	"quest.48ECF7CD1CD7B8D7.title": "A Name in the Sagas"
+	"quest.48ECF7CD1CD7B8D7.quest_desc": [
+		"Reach rank 5 and use all your points. The skalds are already looking for rhymes."
+	]
+	"task.63B8AE210DB38D7D.title": "A Name in the Sagas"
+	"quest.48D2296CB3484F79.title": "The First Night"
+	"quest.48D2296CB3484F79.quest_desc": [
+		"Sleep in a bed. Nights belong to the draugr."
+	]
+	"task.255C4C11650D9E75.title": "The First Night"
+	"quest.4EA28CB2252AD69B.title": "Bog Iron"
+	"quest.4EA28CB2252AD69B.quest_desc": [
+		"Smelt iron. Ore veins crack before they give way, so keep mining the same block until it breaks."
+	]
+	"task.0B08F8E1C3CAC85C.title": "Bog Iron"
+	"quest.25FAF82F76FE508A.title": "Tears of Freyja"
+	"quest.25FAF82F76FE508A.quest_desc": [
+		"Find a diamond. You will need several of them for storage and bounty boards."
+	]
+	"task.0C361FB42BF3CCBD.title": "Tears of Freyja"
+	"quest.386CAA8C47951DEF.title": "Shield Wall"
+	"quest.386CAA8C47951DEF.quest_desc": [
+		"Block an arrow with a shield."
+	]
+	"task.47CF5CC824B6A3FA.title": "Shield Wall"
+	"quest.3D737CF92076E438.title": "Travelling Light"
+	"quest.3D737CF92076E438.quest_desc": [
+		"Make a backpack from leather, string and a chest. Press I to open it."
+	]
+	"quest.6D9048A7B3CEA61A.title": "A Roof of Canvas"
+	"quest.6D9048A7B3CEA61A.quest_desc": [
+		"Make a tent. Furnish it, then sneak and click to pack it up with everything inside. A tent holds up to 12 containers."
+	]
+	"task.575B7A6473D9A35F.title": "A Roof of Canvas"
+	"quest.1C3446CCC519D1BB.title": "More Room for Plunder"
+	"quest.1C3446CCC519D1BB.quest_desc": [
+		"Upgrade your backpack with iron. It gets more slots and room for upgrades."
+	]
+	"quest.191170146BBB9674.title": "Steps of Sleipnir"
+	"quest.191170146BBB9674.quest_desc": [
+		"Make a warp stone. It takes you to any waystone you have activated."
+	]
+	"quest.796D49128F99F4BF.title": "A Stone That Knows the Way"
+	"quest.796D49128F99F4BF.quest_desc": [
+		"Make a waystone and put it up at home. Right-click it to activate it, then you can always come back."
+	]
+	"quest.34F636F3EB5E562E.title": "Huginn's Eyes"
+	"quest.34F636F3EB5E562E.quest_desc": [
+		"Good to know: N enlarges the minimap and Insert sets a waypoint. If you die, your body keeps your things, so set out and get them back."
+	]
+	"quest.1CDB5740FE028B3A.title": "Mimir's Well"
+	"quest.1CDB5740FE028B3A.quest_desc": [
+		"In your inventory, point at an item and press R to see how it is made, or U to see what it is used for."
+	]
+	"quest.635313CBEE182557.title": "Sworn Brothers"
+	"quest.635313CBEE182557.quest_desc": [
+		"You can play this book as a group: found a party with the button in your inventory. Its members share their quest progress, and everyone still gets their own rewards. The voice menu is on the comma key."
+	]
+	"chapter.43FF521B5E40CA11.title": "Arrival in Midgard"
+	"quest.76BC47CD44B6A85B.title": "Smoke on the Horizon"
+	"quest.76BC47CD44B6A85B.quest_desc": [
+		"Find a village. Every new one has a bounty board near its center."
+	]
+	"task.028F7DAEF1FE1482.title": "Smoke on the Horizon"
+	"quest.41BCAD2955E1D8D6.title": "The Jarl's Word"
+	"quest.41BCAD2955E1D8D6.quest_desc": [
+		"Take a bounty from a board. It shows what is wanted, the reward and how much time you have."
+	]
+	"task.53BB9B3E4056148E.title": "The Jarl's Word"
+	"quest.5FFB2756D3E5A4D1.title": "Honest Pay"
+	"quest.5FFB2756D3E5A4D1.quest_desc": [
+		"Fulfil a bounty and hand it in at a board. Some orders ask for goods that only one origin can make, so ask around."
+	]
+	"task.7F94AB054CFB9827.title": "Honest Pay"
+	"quest.09E753B41F5697EE.title": "A Board of Your Own"
+	"quest.09E753B41F5697EE.quest_desc": [
+		"Make a bounty board for your home."
+	]
+	"quest.45F207C5AA827BF9.title": "By Decree"
+	"quest.45F207C5AA827BF9.quest_desc": [
+		"Put a decree on a board. Decrees decide which kinds of bounties appear there. A decree with an emerald becomes Jarlsboð, with bread Mjöðhallarboð, with a bone Haugaboð and with an arrow Víkingarboð."
+	]
+	"task.32D57BEE4B3BDA5C.title": "By Decree"
+	"quest.50F1D696CBA993D4.title": "Faster than Sleipnir"
+	"quest.50F1D696CBA993D4.quest_desc": [
+		"Complete a bounty in under a minute. It helps to have the goods in your chest already."
+	]
+	"task.1AFB455787EFAFBA.title": "Faster than Sleipnir"
+	"quest.76A9C13CC3B3AE8F.title": "A Handshake"
+	"quest.76A9C13CC3B3AE8F.quest_desc": [
+		"Trade with a villager."
+	]
+	"task.3ECBA80C6D22D497.title": "A Handshake"
+	"quest.644E75ECFF5E8D7A.title": "Village Worries"
+	"quest.644E75ECFF5E8D7A.quest_desc": [
+		"Some villagers have a quest for you. Alt+J opens the journal and Alt+K its map. Tick this off once you have finished one."
+	]
+	"quest.2C82516C3069C750.title": "Hero of the Village"
+	"quest.2C82516C3069C750.quest_desc": [
+		"Defend a village against a raid."
+	]
+	"task.748411E9008AD2CC.title": "Hero of the Village"
+	"quest.415E548B85AA4DAA.title": "Hacksilver"
+	"quest.415E548B85AA4DAA.quest_desc": [
+		"Get your first coin. Quests pay in coins, and bankers and cashiers in villages take them."
+	]
+	"task.66EDB80711EE3780.title": "Hacksilver"
+	"quest.74D139E354DEB5C4.title": "A Purse on the Belt"
+	"quest.74D139E354DEB5C4.quest_desc": [
+		"Make a wallet. Coins go in there by themselves. Alt+L opens it."
+	]
+	"task.7BBDAA6EFF6E3181.title": "A Purse on the Belt"
+	"quest.6D16F3CCD6EEC311.title": "The Dwarven Bank"
+	"quest.6D16F3CCD6EEC311.quest_desc": [
+		"Make an ATM. It changes coins and gives you a bank account."
+	]
+	"task.257F4465DD894897.title": "The Dwarven Bank"
+	"quest.2B5E2004452E5FC6.title": "Market Stall"
+	"quest.2B5E2004452E5FC6.quest_desc": [
+		"Make a trader and offer goods in it. It sells even while you sleep. This is the best way to sell what only your origin can make."
+	]
+	"task.19633C53C200762C.title": "Market Stall"
+	"quest.24EC2154B869BEEA.title": "Trade across the Nine Worlds"
+	"quest.24EC2154B869BEEA.quest_desc": [
+		"Make a trading terminal. With it you reach network traders from anywhere."
+	]
+	"task.6AC46EBE26DB4078.title": "Trade across the Nine Worlds"
+	"quest.6F1F2DBAD0EF96BE.title": "Where Did I Put It?"
+	"quest.6F1F2DBAD0EF96BE.quest_desc": [
+		"Make a storage terminal and place it on a chest. It shows everything inside in one list."
+	]
+	"quest.53C377FD1BADED92.title": "One Hoard"
+	"quest.53C377FD1BADED92.quest_desc": [
+		"Make an inventory connector. It joins all chests that touch it, and inventory trims bridge the gaps."
+	]
+	"quest.5E0ECE73BE8A7B8E.title": "The Long Workbench"
+	"quest.5E0ECE73BE8A7B8E.quest_desc": [
+		"Make a crafting terminal. It takes the ingredients straight from your storage."
+	]
+	"quest.36206AEE530BA5AA.title": "Odin's Reach"
+	"quest.36206AEE530BA5AA.quest_desc": [
+		"Make a wireless terminal and use your storage from a distance. Alt+T opens it."
+	]
+	"chapter.0AF56FE72BD2C17D.title": "Village and Trade"
+	"quest.363C04E83F916DF6.title": "Steel with a Name"
+	"quest.363C04E83F916DF6.quest_desc": [
+		"Find a piece of gear with special properties. Its color shows how rare it is."
+	]
+	"task.5A6F2C44DF9B63AE.title": "Steel with a Name"
+	"quest.5DCB4A89BAAB56A4.title": "World Tier: Frontier"
+	"quest.5DCB4A89BAAB56A4.quest_desc": [
+		"Wear a full set of such gear. Then you can raise the world tier with Ctrl+T: monsters get stronger, and the loot gets better."
+	]
+	"task.2FA5F26C3EE30B42.title": "World Tier: Frontier"
+	"quest.3ECFE6DFB6D48F0C.title": "World Tier: Ascent"
+	"quest.3ECFE6DFB6D48F0C.quest_desc": [
+		"Wear a full set of uncommon gear and slay an invader. Invaders are bosses that appear from the Frontier on."
+	]
+	"task.35E588EB45F2CBBB.title": "World Tier: Ascent"
+	"quest.4913565438E6C285.title": "World Tier: Summit"
+	"quest.4913565438E6C285.quest_desc": [
+		"Wear a full set of rare gear and slay the Wither."
+	]
+	"task.741DF26FF2D8E80F.title": "World Tier: Summit"
+	"quest.75EC59D78D922E36.title": "World Tier: Pinnacle"
+	"quest.75EC59D78D922E36.quest_desc": [
+		"Free the End and wear a full set of epic gear. There is nothing above this but Asgard."
+	]
+	"task.7EB4B444326C7D4B.title": "World Tier: Pinnacle"
+	"quest.23716BD2200E34EC.title": "Nothing Goes to Waste"
+	"quest.23716BD2200E34EC.quest_desc": [
+		"Make a salvaging table and take apart gear you do not need. You get the materials for the next steps."
+	]
+	"quest.18CEC5D72D42BB91.title": "Back into the Fire"
+	"quest.18CEC5D72D42BB91.quest_desc": [
+		"Make a simple reforging table. It gives ordinary gear random properties."
+	]
+	"quest.6E54A516C9C5E55B.title": "Eyes of the Mountain"
+	"quest.6E54A516C9C5E55B.quest_desc": [
+		"Find a gem. It goes into a socket, and what it does depends on the kind of gear."
+	]
+	"quest.3B91B7988376C4F8.title": "Cut to Shine"
+	"quest.3B91B7988376C4F8.quest_desc": [
+		"Make a gem cutting table and improve your gems with it."
+	]
+	"quest.30781013833ACE5C.title": "A Rune in the Blade"
+	"quest.30781013833ACE5C.quest_desc": [
+		"Find a runefused gem. It gives a weapon from Simply Swords a rune power."
+	]
+	"quest.621031E4FD36901B.title": "Sung About for Centuries"
+	"quest.621031E4FD36901B.quest_desc": [
+		"Find one of the unique weapons. Each exists for one special ability, used with the right mouse button."
+	]
+	"task.68DB8CF926A6D8ED.title": "Sung About for Centuries"
+	"quest.170ADBFA83356E67.title": "The Cursed Sword"
+	"quest.170ADBFA83356E67.quest_desc": [
+		"Find Tyrfing. In the saga, it must kill someone every time it is drawn. Look for its shrine."
+	]
+	"task.1F8CE2027DC939FE.title": "The Cursed Sword"
+	"quest.54ED24950EAEB813.title": "Clad in Iron"
+	"quest.54ED24950EAEB813.quest_desc": [
+		"Make or find a piece of armor from Epic Knights. It is heavier than vanilla armor, and there is much to choose from."
+	]
+	"task.182E0312A2E2F027.title": "Clad in Iron"
+	"quest.4018064FDA60BEC8.title": "Metal from the Well of Urd"
+	"quest.4018064FDA60BEC8.quest_desc": [
+		"Smelt an urdarite ingot. Tools made of it last longer than iron."
+	]
+	"task.08DCF961F17650F0.title": "Metal from the Well of Urd"
+	"quest.6E32FA1B8B481AA9.title": "Older than the Gods"
+	"quest.6E32FA1B8B481AA9.quest_desc": [
+		"Find an artifact. You wear most of them in the extra slots next to your inventory."
+	]
+	"task.7F291FFDA6C7FD5A.title": "Older than the Gods"
+	"quest.6557903D0FB55D71.title": "The Chest Bites Back"
+	"quest.6557903D0FB55D71.quest_desc": [
+		"Kill a mimic. If a chest underground looks too good to be true, hit it first."
+	]
+	"task.0CB7D62B7B517A6A.title": "The Chest Bites Back"
+	"quest.2454CF594C9EC0CC.title": "Ten Chests"
+	"quest.2454CF594C9EC0CC.quest_desc": [
+		"Open 10 loot chests. Everyone finds their own loot in them, so nobody has to be first."
+	]
+	"task.178938486D331B2C.title": "Ten Chests"
+	"quest.4774198F606F308A.title": "Fifty Chests"
+	"quest.4774198F606F308A.quest_desc": [
+		"Open 50 loot chests."
+	]
+	"task.3BFDC1831BB970C4.title": "Fifty Chests"
+	"quest.59258898600EBD30.title": "Runes on Steel"
+	"quest.59258898600EBD30.quest_desc": [
+		"Enchant something at an enchanting table."
+	]
+	"task.79D6137D84105A08.title": "Runes on Steel"
+	"quest.2CF3045D77D98671.title": "Fire and Tide"
+	"quest.2CF3045D77D98671.quest_desc": [
+		"Get a hellshelf or a seashelf. Special shelves around the table let you go beyond level 30."
+	]
+	"task.7852C513BC7DBC0C.title": "Fire and Tide"
+	"quest.506940E8946EC6FA.title": "Nine Nights on the Tree"
+	"quest.506940E8946EC6FA.quest_desc": [
+		"Enchant an item at level 60."
+	]
+	"task.32AD2F6A20B2EACB.title": "Nine Nights on the Tree"
+	"quest.2D04870A90819611.title": "The Runes Answer"
+	"quest.2D04870A90819611.quest_desc": [
+		"Enchant an item at level 100."
+	]
+	"task.2C9DD77B85666263.title": "The Runes Answer"
+	"chapter.44A51C83909B0203.title": "Weapons and Loot"
+	"quest.3294F83BB0ADD8D4.title": "The Far Shore"
+	"quest.3294F83BB0ADD8D4.quest_desc": [
+		"Home is where your boat is. Pack food and leave the land you know. New buildings only appear where nobody has been yet."
+	]
+	"quest.774FD0DCE78474C7.title": "Wool for the Wind"
+	"quest.774FD0DCE78474C7.quest_desc": [
+		"Make sails."
+	]
+	"quest.0CD7396C5243C026.title": "Off the Beach"
+	"quest.0CD7396C5243C026.quest_desc": [
+		"Build a ship and go to sea. The up arrow sets the sails."
+	]
+	"task.36DF6F04281BFD44.title": "Off the Beach"
+	"quest.3BFC9B9A05A24DF7.title": "Dragon at the Bow"
+	"quest.3BFC9B9A05A24DF7.quest_desc": [
+		"Build a longship, a knarr or a drakkar."
+	]
+	"task.29CD84760DCEADFB.title": "Dragon at the Bow"
+	"quest.35E5D21626930691.title": "Sails without a Friend"
+	"quest.35E5D21626930691.quest_desc": [
+		"Find a longship with an illager crew. They will not wave back."
+	]
+	"task.0F15D115F53B9929.title": "Sails without a Friend"
+	"quest.18A49310C620A6FD.title": "A Good Horse"
+	"quest.18A49310C620A6FD.quest_desc": [
+		"Tame a horse."
+	]
+	"task.297BE0359C370E9F.title": "A Good Horse"
+	"quest.6CD02A93E704BA63.title": "It Comes when Called"
+	"quest.6CD02A93E704BA63.quest_desc": [
+		"Call your horse with a copper horn."
+	]
+	"task.5C27E90A4595DC54.title": "It Comes when Called"
+	"quest.77E88385EC7AC7AC.title": "Heavy Load"
+	"quest.77E88385EC7AC7AC.quest_desc": [
+		"Build a cart. Ride your horse up to it and hitch it with Z. There are also carts for plowing, sowing and harvesting."
+	]
+	"task.794BAB4EF54F2D10.title": "Heavy Load"
+	"quest.06905A6B803D046F.title": "Downhill"
+	"quest.06905A6B803D046F.quest_desc": [
+		"Ride a sled down a slope."
+	]
+	"task.4383D0DB8F6F867F.title": "Downhill"
+	"quest.0FC5DD242945D5E4.title": "Geri and Freki"
+	"quest.0FC5DD242945D5E4.quest_desc": [
+		"Let a tame wolf pull a sled with a chest on it."
+	]
+	"task.5856FEA2509A3756.title": "Geri and Freki"
+	"quest.26A0ACA3879C2122.title": "Smoke That Bodes Ill"
+	"quest.26A0ACA3879C2122.quest_desc": [
+		"Find a raider camp. Those are not your cousins."
+	]
+	"task.4A959F13572EA842.title": "Smoke That Bodes Ill"
+	"quest.0BE7CDC9D6A40FAB.title": "Raid the Raiders"
+	"quest.0BE7CDC9D6A40FAB.quest_desc": [
+		"Defeat 20 pillagers or vindicators."
+	]
+	"task.682B8CD4DD80D0F8.title": "Raid the Raiders"
+	"quest.4E5209C8764637FF.title": "The Dark Hall"
+	"quest.4E5209C8764637FF.quest_desc": [
+		"Get a totem of undying."
+	]
+	"quest.3FFB774BA42EFDF3.title": "They Walk Again"
+	"quest.3FFB774BA42EFDF3.quest_desc": [
+		"Defeat 15 draugr."
+	]
+	"task.380B81132C71C900.title": "They Walk Again"
+	"quest.4D8D8A82CF306504.title": "The Barrow"
+	"quest.4D8D8A82CF306504.quest_desc": [
+		"Find a draugr crypt, fort or bastion. Watch out for traps on the floor."
+	]
+	"task.0B2A55BC2233D5DA.title": "The Barrow"
+	"quest.6419E37BCD89DD3C.title": "Lord of the Barrow"
+	"quest.6419E37BCD89DD3C.quest_desc": [
+		"Defeat a draugr overlord."
+	]
+	"quest.1A68C4C19459305E.title": "The Mask Speaks"
+	"quest.1A68C4C19459305E.quest_desc": [
+		"Defeat a dragon priest. His staff only obeys the magic classes."
+	]
+	"quest.4E3FD3DCA8FF2DCE.title": "Nidhogg's Child"
+	"quest.4E3FD3DCA8FF2DCE.quest_desc": [
+		"Defeat a skeletal dragon. It rests in a dragon mound."
+	]
+	"quest.624B150645F7980A.title": "Something Is Scratching"
+	"quest.624B150645F7980A.quest_desc": [
+		"Find one of the big dungeons underground: catacombs, a skeleton fortress or a spider nest."
+	]
+	"task.1DAF91127278E94F.title": "Something Is Scratching"
+	"quest.32CDB7EC3F01DA60.title": "Towers and Taverns"
+	"quest.32CDB7EC3F01DA60.quest_desc": [
+		"Find a bandit village, a windmill of the illagers and a mining complex."
+	]
+	"task.4A352DB4BFC1DF79.title": "Towers and Taverns"
+	"task.7FA1CFCA54631D25.title": "Towers and Taverns"
+	"task.2BA5BE2340082CD9.title": "Towers and Taverns"
+	"quest.12F7546D312ADEF2.title": "The Arena"
+	"quest.12F7546D312ADEF2.quest_desc": [
+		"Find the coliseum."
+	]
+	"task.0049C88CCC7D4608.title": "The Arena"
+	"quest.687A1CD478EBE5C0.title": "Trial by Combat"
+	"quest.687A1CD478EBE5C0.quest_desc": [
+		"Open a vault in a trial chamber."
+	]
+	"task.0B84CA5FE2F8A964.title": "Trial by Combat"
+	"quest.089CE4B963421D0B.title": "Ships in the Sky"
+	"quest.089CE4B963421D0B.quest_desc": [
+		"Find the Heavenly Rider, a ship that sails above the clouds."
+	]
+	"task.428D13FFB830FBDB.title": "Ships in the Sky"
+	"chapter.19A7BE496CB1B349.title": "Voyages"
+	"quest.2327A34735DBE4E7.title": "A Banner in the Wind"
+	"quest.2327A34735DBE4E7.quest_desc": [
+		"Found a kingdom or join one. Press U. Founding one costs 10 emeralds and needs a banner with a pattern."
+	]
+	"task.740467A64426AF93.title": "A Banner in the Wind"
+	"quest.69F12D08CD628075.title": "This Land Is Ours"
+	"quest.69F12D08CD628075.quest_desc": [
+		"Claim land for your kingdom. M opens the map for it. Strangers can neither build nor break anything there."
+	]
+	"task.2A89E0DC8648D59F.title": "This Land Is Ours"
+	"quest.7285ED58DF510B81.title": "More than One Crown"
+	"quest.7285ED58DF510B81.quest_desc": [
+		"Have at least two players in your kingdom."
+	]
+	"task.3919921186AA6B21.title": "More than One Crown"
+	"quest.484A052DEC92CF9D.title": "The First Spear"
+	"quest.484A052DEC92CF9D.quest_desc": [
+		"Hire a soldier. You find them in villages, and a simple recruit costs 4 emeralds. Stay close to him so that the quest counts him."
+	]
+	"task.425B32507EF4CC1A.title": "The First Spear"
+	"quest.2B2B99C428B3FF82.title": "A Warband"
+	"quest.2B2B99C428B3FF82.quest_desc": [
+		"Have 5 soldiers of your own around you. Y opens the commands."
+	]
+	"task.0757D0970A5264AA.title": "A Warband"
+	"quest.4B5698C4180306A7.title": "The Hird"
+	"quest.4B5698C4180306A7.quest_desc": [
+		"Have 15 soldiers of your own around you. They need food and pay, so fill a chest for them."
+	]
+	"task.2EC3E93AF2E919CD.title": "The Hird"
+	"quest.722D43E7D6EC9398.title": "The Iron Guard"
+	"quest.722D43E7D6EC9398.quest_desc": [
+		"Build an iron golem."
+	]
+	"task.53055CA015789350.title": "The Iron Guard"
+	"quest.50D29C071DA360EC.title": "Walls and Gate"
+	"quest.50D29C071DA360EC.quest_desc": [
+		"Build a wall with a gate around your home. Tick this off when you would dare to sleep behind it."
+	]
+	"quest.10FF51616C549F07.title": "The Great Hall"
+	"quest.10FF51616C549F07.quest_desc": [
+		"Build a hall with a long table and a fire in the middle. Every kingdom needs a place for bragging."
+	]
+	"quest.3750A9AA1733E921.title": "Thunder on the Wall"
+	"quest.3750A9AA1733E921.quest_desc": [
+		"Make a cannon for your walls."
+	]
+	"quest.2B892C867F46DA95.title": "Beacon Fires"
+	"quest.2B892C867F46DA95.quest_desc": [
+		"Light a beacon in your kingdom."
+	]
+	"task.63D869B7EB99B3DD.title": "Beacon Fires"
+	"chapter.70F5B56A9AD2589D.title": "Your Kingdom"
+	"quest.5E76029E864E59CE.title": "The Land of Fire"
+	"quest.5E76029E864E59CE.quest_desc": [
+		"Enter the Nether. The giant Surtr guards it in the old songs, but he seems to be out today."
+	]
+	"quest.58BC20835193A149.title": "Halls of the Fire Giants"
+	"quest.58BC20835193A149.quest_desc": [
+		"Find a Nether fortress."
+	]
+	"task.24CBA481A7D21F7C.title": "Halls of the Fire Giants"
+	"quest.128E0D3E20227447.title": "Burning Rods"
+	"quest.128E0D3E20227447.quest_desc": [
+		"Get a blaze rod."
+	]
+	"task.0DE75426D3A5FE7E.title": "Burning Rods"
+	"quest.06B6022EA4A4CE8E.title": "Something Bubbles"
+	"quest.06B6022EA4A4CE8E.quest_desc": [
+		"Brew a potion."
+	]
+	"task.6978314D558675EB.title": "Something Bubbles"
+	"quest.087608D8EC900853.title": "Three Black Skulls"
+	"quest.087608D8EC900853.quest_desc": [
+		"Collect three wither skeleton skulls and summon the Wither. Do it far away from your home."
+	]
+	"task.7101E68459DDA21F.title": "Three Black Skulls"
+	"quest.500BF64669EECAFA.title": "The Pigs' Hoard"
+	"quest.500BF64669EECAFA.quest_desc": [
+		"Loot a chest in a bastion. Wear gold when you go there."
+	]
+	"task.0D4564B38B14768B.title": "The Pigs' Hoard"
+	"quest.55118B78A940A81E.title": "Deep under the Lava"
+	"quest.55118B78A940A81E.quest_desc": [
+		"Find ancient debris."
+	]
+	"task.738607D60E33918F.title": "Deep under the Lava"
+	"quest.19100119A0A20C2E.title": "Surtr's Armor"
+	"quest.19100119A0A20C2E.quest_desc": [
+		"Wear a full set of netherite armor."
+	]
+	"task.3BDFB3D5E10DABA7.title": "Surtr's Armor"
+	"quest.057D6D2DEAE851FA.title": "Yellow Embers"
+	"quest.057D6D2DEAE851FA.quest_desc": [
+		"Get a cincinnasite ingot. The ore only exists in the Nether."
+	]
+	"task.082EABD0A58136A7.title": "Yellow Embers"
+	"quest.5C901BE1CA03CDBE.title": "A Forge That Likes the Heat"
+	"quest.5C901BE1CA03CDBE.quest_desc": [
+		"Smelt something in a cincinnasite forge."
+	]
+	"task.322ACBCD82D6C192.title": "A Forge That Likes the Heat"
+	"quest.1496593DF739D183.title": "Harder than Gold"
+	"quest.1496593DF739D183.quest_desc": [
+		"Make tools from cincinnasite."
+	]
+	"task.12D968D400A3567B.title": "Harder than Gold"
+	"quest.2F8344384393EC6E.title": "With Diamond Edges"
+	"quest.2F8344384393EC6E.quest_desc": [
+		"Find the smithing template for diamond on cincinnasite. It lies in chests in the Nether."
+	]
+	"task.136A11A5580F2414.title": "With Diamond Edges"
+	"quest.0EF586D994069693.title": "Blood of the Rock"
+	"quest.0EF586D994069693.quest_desc": [
+		"Find ruby ore in the Nether."
+	]
+	"task.01C010462D37B640.title": "Blood of the Rock"
+	"quest.566DFCC751FC7548.title": "Red and Hard"
+	"quest.566DFCC751FC7548.quest_desc": [
+		"Wear ruby gear."
+	]
+	"task.03F921163DDD929D.title": "Red and Hard"
+	"quest.350B9504E0CAE3D2.title": "Flames for a Cloak"
+	"quest.350B9504E0CAE3D2.quest_desc": [
+		"Wear flaming ruby gear. You find the template in chests in the Nether."
+	]
+	"task.3B6656B067A4DBED.title": "Flames for a Cloak"
+	"quest.4E7026D849F3C840.title": "A Forest in the Fire"
+	"quest.4E7026D849F3C840.quest_desc": [
+		"Find a jungle or a swamp in the Nether."
+	]
+	"task.63C74752E0372182.title": "A Forest in the Fire"
+	"quest.60CF5D48A1708296.title": "A Glorious Past"
+	"quest.60CF5D48A1708296.quest_desc": [
+		"Find an abandoned city in the Nether."
+	]
+	"task.750D6C8654605110.title": "A Glorious Past"
+	"quest.61B215630D298470.title": "Muspelheim, Measured"
+	"quest.61B215630D298470.quest_desc": [
+		"Visit every biome of BetterNether."
+	]
+	"task.6BC49418D2DA98D6.title": "Muspelheim, Measured"
+	"chapter.6E769A31C5CD515C.title": "Muspelheim"
+	"quest.6E40FD01251D4ECA.title": "The Eye Knows the Way"
+	"quest.6E40FD01251D4ECA.quest_desc": [
+		"Follow an ender eye to the stronghold."
+	]
+	"task.022A94B16B880CE7.title": "The Eye Knows the Way"
+	"quest.6BEA5BAE2A67E6DF.title": "Ginnungagap"
+	"quest.6BEA5BAE2A67E6DF.quest_desc": [
+		"Enter the End. Before the world there was only the void, and here some of it is left."
+	]
+	"quest.278741170698DE78.title": "Nidhogg Falls"
+	"quest.278741170698DE78.quest_desc": [
+		"Defeat the Ender Dragon. Destroy the crystals first."
+	]
+	"task.511087AFF3689037.title": "Nidhogg Falls"
+	"quest.4914EF42622F38DB.title": "Through the Needle"
+	"quest.4914EF42622F38DB.quest_desc": [
+		"Go through an end gateway to the outer islands."
+	]
+	"task.55A9745429D89D8B.title": "Through the Needle"
+	"quest.3D44317EC9894FE0.title": "Freyja's Cloak of Feathers"
+	"quest.3D44317EC9894FE0.quest_desc": [
+		"Find an elytra in an end city."
+	]
+	"task.6EC29CB05BF84C12.title": "Freyja's Cloak of Feathers"
+	"quest.4E18813F5F74B5AE.title": "It Never Dies for Good"
+	"quest.4E18813F5F74B5AE.quest_desc": [
+		"Bring the dragon back with four end crystals and fight it again."
+	]
+	"task.0DBE46C7B29C2AAF.title": "It Never Dies for Good"
+	"quest.26FE0F451731D3A1.title": "Metal of the Void"
+	"quest.26FE0F451731D3A1.quest_desc": [
+		"Get a thallasium ingot from the ore in the End."
+	]
+	"quest.11FA9578C72C572F.title": "A Real Hammer"
+	"quest.11FA9578C72C572F.quest_desc": [
+		"Get a hammer. On an anvil it turns ingots into plates."
+	]
+	"task.726D735EAC5E1261.title": "A Real Hammer"
+	"quest.4B8B96DA71893A78.title": "Two Metals, One Fire"
+	"quest.4B8B96DA71893A78.quest_desc": [
+		"Make an end stone smelter and use it to melt a terminite ingot."
+	]
+	"quest.7AB5A137BD0EDE51.title": "Shining like Bifrost"
+	"quest.7AB5A137BD0EDE51.quest_desc": [
+		"Wear a piece of terminite armor and make a terminite tool."
+	]
+	"task.1A161A758F418247.title": "Shining like Bifrost"
+	"task.7D034FEF815B153B.title": "Shining like Bifrost"
+	"quest.57E94236C3C030E6.title": "Eternal Steel"
+	"quest.57E94236C3C030E6.quest_desc": [
+		"Assemble a tool from aeternium, the hardest metal of the End."
+	]
+	"task.085FB444CEBEB394.title": "Eternal Steel"
+	"quest.5A44628805A4B28B.title": "The Old Ritual"
+	"quest.5A44628805A4B28B.quest_desc": [
+		"Get an infusion pedestal and set up the ritual circle."
+	]
+	"task.02D66BED98CBF12F.title": "The Old Ritual"
+	"quest.6F9CE4A69B8BBA0B.title": "The Circle Closes"
+	"quest.6F9CE4A69B8BBA0B.quest_desc": [
+		"Finish an infusion ritual."
+	]
+	"task.73654929C953C964.title": "The Circle Closes"
+	"quest.68A2C45B19528C70.title": "A Gate without an Owner"
+	"quest.68A2C45B19528C70.quest_desc": [
+		"Find an eternal portal."
+	]
+	"task.25EAEE306592EC60.title": "A Gate without an Owner"
+	"quest.45368001C8480658.title": "Light in the Ring"
+	"quest.45368001C8480658.quest_desc": [
+		"Light an eternal portal and travel through it."
+	]
+	"task.4A0FD47DFF6F9351.title": "Light in the Ring"
+	"task.577B16C495E60F98.title": "Light in the Ring"
+	"quest.3854A62204197A31.title": "Someone Lives Here"
+	"quest.3854A62204197A31.quest_desc": [
+		"Find a village in the End."
+	]
+	"task.2B25D1519093FED1.title": "Someone Lives Here"
+	"quest.5657522ABCD46C5A.title": "The Void Has Gardens"
+	"quest.5657522ABCD46C5A.quest_desc": [
+		"Visit every biome of BetterEnd."
+	]
+	"task.5CF4A2C7D9D9AF56.title": "The Void Has Gardens"
+	"chapter.532E81BA66CCBF67.title": "The End"
+	"quest.0EDDF9C0D432ECD2.title": "Gods in Midgard"
+	"quest.0EDDF9C0D432ECD2.quest_desc": [
+		"Five gods and monsters live in Midgard, each in a house of their own. Each of them guards a fragment of the way to Valhalla."
+	]
+	"quest.65FE13618F4AF45D.title": "The Way Home"
+	"quest.65FE13618F4AF45D.quest_desc": [
+		"Put the five fragments together to a portal token."
+	]
+	"quest.5BC2FF89C707BEE5.title": "Solid Ground in the Sky"
+	"quest.5BC2FF89C707BEE5.quest_desc": [
+		"Get hard cloud. You find it in the house of Freya. For the gate you need a frame 4 blocks wide and 5 high."
+	]
+	"quest.1F76F3CC81A0EA34.title": "Valhalla"
+	"quest.1F76F3CC81A0EA34.quest_desc": [
+		"Use the token inside the frame and step through."
+	]
+	"quest.498B19B416316B6C.title": "Allfather"
+	"quest.498B19B416316B6C.quest_desc": [
+		"Defeat Odin. His throne stands in Asgard."
+	]
+	"task.189D9CB9BDC2BE3A.title": "Allfather"
+	"quest.252D1B9DD103EA22.title": "Twilight of the Gods"
+	"quest.252D1B9DD103EA22.quest_desc": [
+		"Defeat Ragnarok at its altar."
+	]
+	"task.68B24DE4B7399A6C.title": "Twilight of the Gods"
+	"quest.2904BA2E0E21B805.title": "After Ragnarok"
+	"quest.2904BA2E0E21B805.quest_desc": [
+		"Odin and Ragnarok have fallen, the dragon is dead, and you have defeated every boss of Cataclysm. The world is green again, and it is yours."
+	]
+	"task.722B96DAA017FF1B.title": "After Ragnarok"
+	"task.7A4BEF504D2EBC39.title": "After Ragnarok"
+	"quest.53A2F1B44E692954.title": "The Thunderer"
+	"quest.53A2F1B44E692954.quest_desc": [
+		"Defeat Thor."
+	]
+	"task.6DBC71483FEFE2CB.title": "The Thunderer"
+	"quest.0A2EF2DF0E5E47E9.title": "Down to Hel"
+	"quest.0A2EF2DF0E5E47E9.quest_desc": [
+		"Visit Helheim. It lies in the world behind the gate."
+	]
+	"task.49D9C9ED3E1FE606.title": "Down to Hel"
+	"quest.43EBB4465A8D2FBB.title": "The Liar"
+	"quest.43EBB4465A8D2FBB.quest_desc": [
+		"Defeat Loki."
+	]
+	"task.22F47CDF6872D9E7.title": "The Liar"
+	"quest.06785AB311A0A4AF.title": "Fields of the Vanir"
+	"quest.06785AB311A0A4AF.quest_desc": [
+		"Visit Vanheim, the home of Freya and Njord."
+	]
+	"task.48577FC6630B7795.title": "Fields of the Vanir"
+	"quest.1E12EAE95917D889.title": "Mistress of the Falcons"
+	"quest.1E12EAE95917D889.quest_desc": [
+		"Defeat Freya. Her house is built of the cloud you will need later."
+	]
+	"task.3BE18B26D00EF761.title": "Mistress of the Falcons"
+	"quest.0074E614B2628555.title": "Metal of the Gods"
+	"quest.0074E614B2628555.quest_desc": [
+		"Get a god ingot."
+	]
+	"task.49331E60BC2FD90A.title": "Metal of the Gods"
+	"quest.67461B9836C8398E.title": "The One-Handed"
+	"quest.67461B9836C8398E.quest_desc": [
+		"Defeat Tyr."
+	]
+	"task.7DBAF9E5171DB4CC.title": "The One-Handed"
+	"quest.35DBB5009BA8A970.title": "The Midgard Serpent"
+	"quest.35DBB5009BA8A970.quest_desc": [
+		"Defeat Midgardsormr."
+	]
+	"quest.47FD6E535C41D707.title": "The Machine Sleeps"
+	"quest.47FD6E535C41D707.quest_desc": [
+		"Make a mech eye. Throw it and follow it to the ancient factory. The same trick works for all these bosses, each with its own eye."
+	]
+	"task.6AD78581A2BB2D16.title": "The Machine Sleeps"
+	"quest.3FA9E4FF5E8A2FA3.title": "The Harbinger"
+	"quest.3FA9E4FF5E8A2FA3.quest_desc": [
+		"Wake the Harbinger and defeat it."
+	]
+	"task.312F6E2065671706.title": "The Harbinger"
+	"quest.6BE084BB9774FA1C.title": "The Soul Forge"
+	"quest.6BE084BB9774FA1C.quest_desc": [
+		"Follow a monstrous eye in the Nether."
+	]
+	"task.2129E555AC65C39B.title": "The Soul Forge"
+	"quest.467AD94682D9B40F.title": "Netherite Monstrosity"
+	"quest.467AD94682D9B40F.quest_desc": [
+		"Defeat the Netherite Monstrosity in its forge."
+	]
+	"task.36845657C8F359AF.title": "Netherite Monstrosity"
+	"quest.2C15C20CE00A6440.title": "The Burning Arena"
+	"quest.2C15C20CE00A6440.quest_desc": [
+		"Follow a flame eye in the Nether."
+	]
+	"task.053FB06BD4304012.title": "The Burning Arena"
+	"quest.30F01DA2829E9A99.title": "Ignis"
+	"quest.30F01DA2829E9A99.quest_desc": [
+		"Make burning ashes, put them on the altar of fire and defeat Ignis."
+	]
+	"task.78CE2A15FC2ABDC5.title": "Ignis"
+	"quest.6396C0D07511EC1D.title": "The Ruined Citadel"
+	"quest.6396C0D07511EC1D.quest_desc": [
+		"Follow a void eye in the End."
+	]
+	"task.69F6DAB7F32B2827.title": "The Ruined Citadel"
+	"quest.2966207F897FE450.title": "Ender Guardian"
+	"quest.2966207F897FE450.quest_desc": [
+		"Defeat the Ender Guardian."
+	]
+	"task.0FCA8F6650504009.title": "Ender Guardian"
+	"quest.31A3E197EB1C5413.title": "The Cursed Pyramid"
+	"quest.31A3E197EB1C5413.quest_desc": [
+		"Follow a desert eye."
+	]
+	"task.2E239377C362E748.title": "The Cursed Pyramid"
+	"quest.75084F3CA2320097.title": "Ancient Remnant"
+	"quest.75084F3CA2320097.quest_desc": [
+		"Dig in the suspicious sand of the pyramid, wake the remnant and defeat it."
+	]
+	"task.6387D013D5E95E55.title": "Ancient Remnant"
+	"quest.229A8D7D40555BA0.title": "The Sunken City"
+	"quest.229A8D7D40555BA0.quest_desc": [
+		"Follow an abyss eye out to sea."
+	]
+	"task.6FFD2185656F294F.title": "The Sunken City"
+	"quest.52770CD62E52C0DE.title": "The Leviathan"
+	"quest.52770CD62E52C0DE.quest_desc": [
+		"Bring an abyssal sacrifice to the altar of the abyss and defeat the Leviathan. Take potions of water breathing with you."
+	]
+	"task.1BE965C61F69ABED.title": "The Leviathan"
+	"quest.35A8EE79A9F41BF0.title": "The Frosted Prison"
+	"quest.35A8EE79A9F41BF0.quest_desc": [
+		"Follow a cursed eye."
+	]
+	"task.7D5D21FFAA90F69B.title": "The Frosted Prison"
+	"quest.766B77D980E8B68E.title": "Maledictus"
+	"quest.766B77D980E8B68E.quest_desc": [
+		"Summon Maledictus in his prison and defeat him."
+	]
+	"task.48E1EA0E1905EBCF.title": "Maledictus"
+	"quest.11635C0DF2FDF693.title": "The Acropolis"
+	"quest.11635C0DF2FDF693.quest_desc": [
+		"Follow a storm eye."
+	]
+	"task.61F222581A5D1535.title": "The Acropolis"
+	"quest.619E8E3231DC4863.title": "Scylla"
+	"quest.619E8E3231DC4863.quest_desc": [
+		"Defeat Scylla, the empress of storms."
+	]
+	"task.0F7660D4CCE0FA0D.title": "Scylla"
+	"chapter.13555632B3801227.title": "Valhalla and the Great Bosses"
+	"chapter.5D09E4BF892B2E35.title": "Dvergasmiðr (Dwarven Smith)"
+	"quest.058A2F410114B275.title": "Dvergasmiðr (Dwarven Smith)"
+	"quest.058A2F410114B275.quest_desc": [
+		"Create is a mod about turning things. A source such as a water wheel gives rotation, shafts and cogwheels carry it, and machines use it up. Hold W over a Create item to watch a short demonstration."
+	]
+	"task.605C302504E5442B.title": "Dvergasmiðr (Dwarven Smith)"
+	"quest.3B8648153E42340A.title": "Cased in Alloy"
+	"quest.3B8648153E42340A.quest_desc": [
+		"Make an andesite casing. Make andesite alloy from andesite and iron nuggets, then use it on a stripped log."
+	]
+	"task.736D7561F0063078.title": "Cased in Alloy"
+	"quest.084B5F842EBE83D2.title": "The River Works for You"
+	"quest.084B5F842EBE83D2.quest_desc": [
+		"Drive something with a water wheel. Let water flow over the wheel and attach a shaft to it."
+	]
+	"task.7D357CA1370EA087.title": "The River Works for You"
+	"quest.215231D11C8C5640.title": "Big Wheel, Small Wheel"
+	"quest.215231D11C8C5640.quest_desc": [
+		"Connect a large cogwheel to a small one. A large cogwheel makes a small one next to it turn twice as fast, but it needs twice the power."
+	]
+	"task.707602066E8CE8E0.title": "Big Wheel, Small Wheel"
+	"quest.6683E02A0B7FF1D6.title": "Rank 1: Apprentice"
+	"quest.6683E02A0B7FF1D6.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your second ability on X. You can also use more skill points from now on."
+	]
+	"task.5BCBD43AB24A3548.title": "Rank 1: Apprentice"
+	"quest.4695EFD9BE04A59A.title": "Flat as Bread"
+	"quest.4695EFD9BE04A59A.quest_desc": [
+		"Press a sheet in a mechanical press. Put a depot two blocks below the press, or a basin for packing."
+	]
+	"task.5472037B7022D16B.title": "Flat as Bread"
+	"quest.37B1309F7E09677A.title": "Stirred by Iron"
+	"quest.37B1309F7E09677A.quest_desc": [
+		"Mix something in a mechanical mixer. Put a basin two blocks below the mixer. With a blaze burner underneath it also makes brass from copper and zinc."
+	]
+	"task.4740CB7D832F18F0.title": "Stirred by Iron"
+	"quest.7FC7646C698AD60E.title": "Bellows of the Forge"
+	"quest.7FC7646C698AD60E.quest_desc": [
+		"Process items in the wind of an encased fan. Place water, fire or lava in front of the fan. Water washes, fire smokes and lava smelts."
+	]
+	"task.7BEB4E881D1FC6D9.title": "Bellows of the Forge"
+	"quest.15C58D13EA0C26F8.title": "Rank 2: Journeyman"
+	"quest.15C58D13EA0C26F8.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.23498B9AFFCE2ACA.title": "Rank 2: Journeyman"
+	"quest.1219CC0FF2EEC467.title": "Golden Age"
+	"quest.1219CC0FF2EEC467.quest_desc": [
+		"Make a brass casing. Use a brass ingot on a stripped log. Brass opens up everything that thinks for itself."
+	]
+	"task.108968FEFA2AE8F8.title": "Golden Age"
+	"quest.5656F3A0D380FE6A.title": "Ymir's Teeth"
+	"quest.5656F3A0D380FE6A.quest_desc": [
+		"Power a pair of crushing wheels. Place two wheels with one block between them and let them turn towards each other. They double your ore."
+	]
+	"task.6CFCD5FF12088F05.title": "Ymir's Teeth"
+	"quest.06C1E85C12241DE8.title": "It Moves!"
+	"quest.06C1E85C12241DE8.quest_desc": [
+		"Build a moving contraption with drills, saws or harvesters. Attach drills to a mechanical piston, a bearing or a minecart assembler. Super glue holds the blocks together."
+	]
+	"task.531C7BA75EE01D8B.title": "It Moves!"
+	"quest.0BD0F9A298DB4E70.title": "Rank 3: Master"
+	"quest.0BD0F9A298DB4E70.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your ultimate on C. You can also use more skill points from now on."
+	]
+	"task.2850AEF01BBAFBEC.title": "Rank 3: Master"
+	"quest.33637D8622D9414C.title": "Small and Exact"
+	"quest.33637D8622D9414C.quest_desc": [
+		"Assemble a precision mechanism. Start with a golden sheet and let deployers add a cogwheel, a large cogwheel and an iron nugget, five times over."
+	]
+	"task.06B5D422B5B12DA6.title": "Small and Exact"
+	"quest.59080EE477ADAB0B.title": "A Third Hand"
+	"quest.59080EE477ADAB0B.quest_desc": [
+		"Let a mechanical arm move an item. Click where the arm should take from and where it should put things, and only then place it."
+	]
+	"task.1BF45C8B2BA44873.title": "A Third Hand"
+	"quest.76189B4FE46ADABE.title": "Muspelheim's Breath"
+	"quest.76189B4FE46ADABE.quest_desc": [
+		"Get power from a steam engine. Put the engine on a fluid tank full of water and heat the tank from below with blaze burners."
+	]
+	"task.1500A62AF879899F.title": "Muspelheim's Breath"
+	"quest.7A902DE9B93EBDEF.title": "Rank 4: Elder"
+	"quest.7A902DE9B93EBDEF.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.36B0957FF54A8F3A.title": "Rank 4: Elder"
+	"quest.5BBD9672F22E6947.title": "Iron Sleipnir"
+	"quest.5BBD9672F22E6947.quest_desc": [
+		"Assemble your first train. Lay tracks, put a station on them and build the train on its bogeys with train casing."
+	]
+	"task.20E03B66370A055E.title": "Iron Sleipnir"
+	"quest.3DD43F075645BE5C.title": "Full Steam"
+	"quest.3DD43F075645BE5C.quest_desc": [
+		"Run a boiler at its highest level. The highest level needs a large tank, a lot of water and many blaze burners that are burning hot."
+	]
+	"task.7C3D6A5663577CC6.title": "Full Steam"
+	"quest.0F7212C73307F3F9.title": "Grind the Mountains"
+	"quest.0F7212C73307F3F9.quest_desc": [
+		"Run crushing wheels at full speed. Full speed is 256 turns a minute. Speed controllers get you there."
+	]
+	"task.62C6373C5556BE03.title": "Grind the Mountains"
+	"quest.6196A3961C214B1D.title": "Rank 5: Legend"
+	"quest.6196A3961C214B1D.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.47D2E7AADF4497D3.title": "Rank 5: Legend"
+	"chapter.4942B876C159B36B.title": "Lokaburr (Lokiborn)"
+	"quest.713705265B0F94DE.title": "Lokaburr (Lokiborn)"
+	"quest.713705265B0F94DE.quest_desc": [
+		"Your body is a swarm of tiny cubes. You start with Swarm Form, the jump home on O and your own small island. You buy the other Skin Deep skills with experience levels."
+	]
+	"task.65CEB4A5AE7656A5.title": "Lokaburr (Lokiborn)"
+	"quest.3C5AB7F47CBF3816.title": "Come Apart"
+	"quest.3C5AB7F47CBF3816.quest_desc": [
+		"Spend 10 minutes in swarm form. The time adds up, so you need not do it in one go."
+	]
+	"task.1EED11A00DDDCA34.title": "Come Apart"
+	"quest.3973002DF4E3297E.title": "More than One Trick"
+	"quest.3973002DF4E3297E.quest_desc": [
+		"Own 4 Skin Deep skills, Swarm Form included. Open the skill screen of Skin Deep and spend your levels there. Do not wait too long, because you lose levels when you die."
+	]
+	"task.0E4392A3AE3DA638.title": "More than One Trick"
+	"quest.2D7863310422C178.title": "Bitten by a Cloud"
+	"quest.2D7863310422C178.quest_desc": [
+		"Kill 10 monsters while in swarm form. Fight as a swarm. Weak monsters such as zombies by day are a good start."
+	]
+	"task.19C35C0CEC49B097.title": "Bitten by a Cloud"
+	"quest.7EB11EF3F41AED30.title": "Rank 1: Apprentice"
+	"quest.7EB11EF3F41AED30.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your second ability on X. You can also use more skill points from now on."
+	]
+	"task.58AA4F76D1646279.title": "Rank 1: Apprentice"
+	"quest.7DAB49CA7389B431.title": "Borrowed Shape"
+	"quest.7DAB49CA7389B431.quest_desc": [
+		"Smother a mob, so that you know its shape. Cover a mob with your swarm until it is gone. After that you can take its shape."
+	]
+	"task.1882190AD772F3F3.title": "Borrowed Shape"
+	"quest.413C3D00E387D0C1.title": "A Handful of Selves"
+	"quest.413C3D00E387D0C1.quest_desc": [
+		"Own 8 Skin Deep skills. Quests give experience too, and it counts towards these skills."
+	]
+	"task.5A3DDAB2E1FA12FC.title": "A Handful of Selves"
+	"quest.43456FCA925E0622.title": "At Home in Pieces"
+	"quest.43456FCA925E0622.quest_desc": [
+		"Spend an hour in swarm form. With sneak and O you open the menu of your worlds. Every world you have entered on foot is listed there."
+	]
+	"task.510E293B7D7271D2.title": "At Home in Pieces"
+	"quest.5C48353207321236.title": "Rank 2: Journeyman"
+	"quest.5C48353207321236.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.0A7E980982D2736B.title": "Rank 2: Journeyman"
+	"quest.01E148B021217D24.title": "Five Faces"
+	"quest.01E148B021217D24.quest_desc": [
+		"Know the shapes of 5 kinds of mobs. Farm animals count as well. Start at a village."
+	]
+	"task.214870A09FC3E9FB.title": "Five Faces"
+	"quest.1D914DEF1021285D.title": "Well Practiced"
+	"quest.1D914DEF1021285D.quest_desc": [
+		"Own 13 Skin Deep skills. You need level after level for this. A place to fight in the dark helps."
+	]
+	"task.2356D926E497BA16.title": "Well Practiced"
+	"quest.5EC8522C911DA6C2.title": "The Swarm Hunts"
+	"quest.5EC8522C911DA6C2.quest_desc": [
+		"Kill 100 monsters while in swarm form. Dungeons are full of victims, and the narrow passages suit a swarm."
+	]
+	"task.4F7F5C1E8BA68D45.title": "The Swarm Hunts"
+	"quest.6B17C014B0DD9EDD.title": "Rank 3: Master"
+	"quest.6B17C014B0DD9EDD.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your ultimate on C. You can also use more skill points from now on."
+	]
+	"task.27042329DD9E1808.title": "Rank 3: Master"
+	"quest.64712686994652FF.title": "Loki's Wardrobe"
+	"quest.64712686994652FF.quest_desc": [
+		"Know the shapes of 12 kinds of mobs. The Nether and the sea have shapes that you will not find elsewhere."
+	]
+	"task.33F384B1A95DDF36.title": "Loki's Wardrobe"
+	"quest.7D568B3AC305D481.title": "Almost Everything"
+	"quest.7D568B3AC305D481.quest_desc": [
+		"Own 18 Skin Deep skills. By now, only the expensive skills are left."
+	]
+	"task.1479A3F6ADFFACDE.title": "Almost Everything"
+	"quest.1E82398088BD1A9B.title": "No Longer a Body"
+	"quest.1E82398088BD1A9B.quest_desc": [
+		"Spend 4 hours in swarm form. Nobody asks any more which of the cubes is you."
+	]
+	"task.4AB60A46D3E757DD.title": "No Longer a Body"
+	"quest.7F48DE594DD4B6FE.title": "Rank 4: Elder"
+	"quest.7F48DE594DD4B6FE.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.58E53D36DD1951BF.title": "Rank 4: Elder"
+	"quest.702E390EE8A2A27A.title": "Mother of Monsters"
+	"quest.702E390EE8A2A27A.quest_desc": [
+		"Know the shapes of 25 kinds of mobs. Search all worlds. P can banish creatures that get in your way."
+	]
+	"task.4977CFC7AAF7CB15.title": "Mother of Monsters"
+	"quest.22F496740FC5C8C8.title": "Nothing Left to Learn"
+	"quest.22F496740FC5C8C8.quest_desc": [
+		"Own 23 Skin Deep skills. Loki would ask you for lessons."
+	]
+	"task.09FFF44A94D256FB.title": "Nothing Left to Learn"
+	"quest.53617C7E13B7E1C7.title": "Swallow the Sun"
+	"quest.53617C7E13B7E1C7.quest_desc": [
+		"Kill 500 monsters while in swarm form. Fenrir's sons chase the sun across the sky. You are faster."
+	]
+	"task.5E6F45B69AFF2D0F.title": "Swallow the Sun"
+	"quest.18EC757C63EA8A7E.title": "Rank 5: Legend"
+	"quest.18EC757C63EA8A7E.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.5EF8EFE808119D28.title": "Rank 5: Legend"
+	"chapter.62A77F047D786310.title": "Rúnameistari (Runemaster)"
+	"quest.4AFF1421B27966AF.title": "Rúnameistari (Runemaster)"
+	"quest.4AFF1421B27966AF.quest_desc": [
+		"In Ars Nouveau you put your spells together from glyphs: first a form, then an effect. Press B with the spell book to write one. The Worn Notebook explains every machine."
+	]
+	"task.617FB6EA282AA457.title": "Rúnameistari (Runemaster)"
+	"quest.496680E08D642236.title": "First Words"
+	"quest.496680E08D642236.quest_desc": [
+		"Cast 50 spells. Projectile and Break is a good first spell. Mana comes back by itself."
+	]
+	"task.6F5996857510F6B5.title": "First Words"
+	"quest.175D35FB97131815.title": "Bottled Light"
+	"quest.175D35FB97131815.quest_desc": [
+		"Make a source jar. A jar stores source. A sourcelink next to it fills it, for example the volcanic one from things that burn, such as wood and coal."
+	]
+	"task.7538835F7571AA2A.title": "Bottled Light"
+	"quest.7F2921D14BC9930C.title": "Steeped in Magic"
+	"quest.7F2921D14BC9930C.quest_desc": [
+		"Make an imbuement chamber. Put amethyst or lapis into the chamber. After a while it becomes a source gem, and faster with source nearby."
+	]
+	"task.5FB98BA21184EF17.title": "Steeped in Magic"
+	"quest.6FB608C89C04891B.title": "Rank 1: Apprentice"
+	"quest.6FB608C89C04891B.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your second ability on X. You can also use more skill points from now on."
+	]
+	"task.6F0BB235A6D90BB0.title": "Rank 1: Apprentice"
+	"quest.7CDB45D24CE93437.title": "The Machine Hums"
+	"quest.7CDB45D24CE93437.quest_desc": [
+		"Make an enchanting apparatus. Place it on an arcane core and put pedestals around it. The ingredients go on the pedestals."
+	]
+	"task.24516192DEF2FF4E.title": "The Machine Hums"
+	"quest.0D0DDC9EC7D21279.title": "Blue Fields"
+	"quest.0D0DDC9EC7D21279.quest_desc": [
+		"Get magebloom seeds. You make the seeds with the enchanting apparatus. Magebloom becomes the fiber for robes."
+	]
+	"task.3ADF678DB4D97BE8.title": "Blue Fields"
+	"quest.66D2B3DDB57FDE92.title": "Ten Glyphs"
+	"quest.66D2B3DDB57FDE92.quest_desc": [
+		"Learn 10 glyphs. Write new glyphs at the scribe's table. They cost ingredients and experience."
+	]
+	"task.75614896714DDC79.title": "Ten Glyphs"
+	"quest.7D4779625C111A95.title": "Rank 2: Journeyman"
+	"quest.7D4779625C111A95.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.679AA6E4B7CA29D2.title": "Rank 2: Journeyman"
+	"quest.4BA9A522C54C69C9.title": "A Thicker Book"
+	"quest.4BA9A522C54C69C9.quest_desc": [
+		"Make the mage's spell book. The new book holds glyphs of the second tier."
+	]
+	"task.7DC88AFC5778E92F.title": "A Thicker Book"
+	"quest.3C3197D4064C5ADF.title": "Fire that Listens"
+	"quest.3C3197D4064C5ADF.quest_desc": [
+		"Make a ritual brazier. Put a ritual tablet into the brazier and light it. Rituals can change the weather or call animals."
+	]
+	"task.3DEAE6E429A029ED.title": "Fire that Listens"
+	"quest.784D9267C3FA3233.title": "A Small Helper"
+	"quest.784D9267C3FA3233.quest_desc": [
+		"Win over a starbuncle. Throw a gold nugget to a wild starbuncle. It then carries items for you."
+	]
+	"task.28B5EC6BBFD386AA.title": "A Small Helper"
+	"quest.7A4B63962729DC74.title": "Rank 3: Master"
+	"quest.7A4B63962729DC74.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your ultimate on C. You can also use more skill points from now on."
+	]
+	"task.3580F14CC693608C.title": "Rank 3: Master"
+	"quest.7DC9B6459E000736.title": "Huginn's Cousin"
+	"quest.7DC9B6459E000736.quest_desc": [
+		"Bind a familiar. The ritual of binding turns a helper near the brazier into a familiar."
+	]
+	"task.0FA88E6CF68C200C.title": "Huginn's Cousin"
+	"quest.23D8806F65F07249.title": "Door in the Air"
+	"quest.23D8806F65F07249.quest_desc": [
+		"Open a warp portal. Build a frame of sourcestone and throw in a warp scroll that knows a place. The portal needs source nearby."
+	]
+	"task.5F1022E1F791117C.title": "Door in the Air"
+	"quest.1D179300C7C00CA6.title": "Twenty-Four Runes"
+	"quest.1D179300C7C00CA6.quest_desc": [
+		"Learn 24 glyphs, one for every old rune. Odin hung on the tree for nine nights for his runes. You only need ink."
+	]
+	"task.3061872A53940F33.title": "Twenty-Four Runes"
+	"quest.7F5E05C2A647087B.title": "Rank 4: Elder"
+	"quest.7F5E05C2A647087B.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.1B88BF03D0A93A06.title": "Rank 4: Elder"
+	"quest.7E7FE6879701715F.title": "The Last Book"
+	"quest.7E7FE6879701715F.quest_desc": [
+		"Make the archmage spell book. It needs rare ingredients from the Nether and a wilden tribute."
+	]
+	"task.55D2257A666A71C3.title": "The Last Book"
+	"quest.5D843C34E545DBE1.title": "Three Heads Fall"
+	"quest.5D843C34E545DBE1.quest_desc": [
+		"Slay the wilden chimera. Summon it with the ritual that calls the wilden. Bring friends."
+	]
+	"task.35966BE1FE076369.title": "Three Heads Fall"
+	"quest.34B75DE31D1DFF2C.title": "Fifty Glyphs"
+	"quest.34B75DE31D1DFF2C.quest_desc": [
+		"Learn 50 glyphs. With so many glyphs, nobody knows any more what you will cast next."
+	]
+	"task.7EE435470653CADD.title": "Fifty Glyphs"
+	"quest.5D1003646C5060FB.title": "Rank 5: Legend"
+	"quest.5D1003646C5060FB.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.7E601AE215F5ED9F.title": "Rank 5: Legend"
+	"chapter.23EFB786AFFF54AE.title": "Arinvörðr (Hearthkeeper)"
+	"quest.2AFB80F82FF40232.title": "Arinvörðr (Hearthkeeper)"
+	"quest.2AFB80F82FF40232.quest_desc": [
+		"Farmer's Delight is about knife, board, pot and pan. Your food keeps everyone going for longer than bread does, and only you can make it."
+	]
+	"task.617C96F103DCF072.title": "Arinvörðr (Hearthkeeper)"
+	"quest.4A453FB168A67531.title": "Dinner's Ready"
+	"quest.4A453FB168A67531.quest_desc": [
+		"Put down a cooking pot. The pot needs heat from below: a campfire, a stove or lava."
+	]
+	"task.3A23439072BA3A84.title": "Dinner's Ready"
+	"quest.619A254284C359D7.title": "Mind Your Fingers"
+	"quest.619A254284C359D7.quest_desc": [
+		"Cut something on a cutting board. Put something on the board and use a knife on it. Cabbage, onions and tomatoes grow wild."
+	]
+	"task.65B13AEDA86C8A44.title": "Mind Your Fingers"
+	"quest.2882E02A82121E0F.title": "Four Plates"
+	"quest.2882E02A82121E0F.quest_desc": [
+		"Eat 4 different meals of your craft. Salad, sandwich, wrap, soup: start simple."
+	]
+	"task.15C5BB5061D6F8BC.title": "Four Plates"
+	"quest.291B357F731643C5.title": "Rank 1: Apprentice"
+	"quest.291B357F731643C5.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your second ability on X. You can also use more skill points from now on."
+	]
+	"task.5630EC27E06C31CC.title": "Rank 1: Apprentice"
+	"quest.68D31F4AB657C221.title": "Pan over the Fire"
+	"quest.68D31F4AB657C221.quest_desc": [
+		"Put down a skillet. Sneak to put the skillet down on a heat source. You can also cook with it in your hand."
+	]
+	"task.3866B370B8F970FA.title": "Pan over the Fire"
+	"quest.0A4DB99FBA7FB1AC.title": "Good Black Earth"
+	"quest.0A4DB99FBA7FB1AC.quest_desc": [
+		"Get rich soil from organic compost. Place organic compost and wait. Water, mushrooms and rich company make it faster."
+	]
+	"task.19A35CF6A5A3EBBF.title": "Good Black Earth"
+	"quest.07627E524BA864A0.title": "Ten Plates"
+	"quest.07627E524BA864A0.quest_desc": [
+		"Eat 10 different meals of your craft. The pot shows you recipes with its book button."
+	]
+	"task.0DA78B2F2DD47E48.title": "Ten Plates"
+	"quest.091821D1416B5C65.title": "Rank 2: Journeyman"
+	"quest.091821D1416B5C65.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.1C998D6246CA1FC3.title": "Rank 2: Journeyman"
+	"quest.4FD4EEB90A72A7F7.title": "A Table for the Hall"
+	"quest.4FD4EEB90A72A7F7.quest_desc": [
+		"Serve a feast. A feast feeds the whole hall. Use a bowl or your hand to take a portion."
+	]
+	"task.5F633D36B1DA37C5.title": "A Table for the Hall"
+	"quest.4816723E472BC51C.title": "Food for the Road"
+	"quest.4816723E472BC51C.quest_desc": [
+		"Eat a meal that keeps you nourished. Warm, filling meals keep the hunger away for minutes."
+	]
+	"task.1AB7E5A4F7DD5487.title": "Food for the Road"
+	"quest.70112AF3C1FDD2BC.title": "Hundred Bowls"
+	"quest.70112AF3C1FDD2BC.quest_desc": [
+		"Cook 100 meals. Cook more than you eat and sell the rest. Mjöðhallarboð bounties pay for good food."
+	]
+	"task.58F1CA8ED07F00B4.title": "Hundred Bowls"
+	"quest.73728C0D00F79107.title": "Rank 3: Master"
+	"quest.73728C0D00F79107.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your ultimate on C. You can also use more skill points from now on."
+	]
+	"task.111D19A469594C13.title": "Rank 3: Master"
+	"quest.1F1C55ED724886BE.title": "Under the Trees"
+	"quest.1F1C55ED724886BE.quest_desc": [
+		"Harvest a grown mushroom colony. Plant a mushroom on rich soil in the shade and harvest the full colony with shears."
+	]
+	"task.041B4C8DD74FC882.title": "Under the Trees"
+	"quest.0CBC10FD8173DEF0.title": "Tomatoes on a Rope"
+	"quest.0CBC10FD8173DEF0.quest_desc": [
+		"Harvest tomatoes that climbed a rope. Hang ropes above the tomato plant so that it can climb."
+	]
+	"task.36FA5BCD2821CFA7.title": "Tomatoes on a Rope"
+	"quest.210466FBFA90A750.title": "Twenty Plates"
+	"quest.210466FBFA90A750.quest_desc": [
+		"Eat 20 different meals of your craft. Rice grows in water, and fish and ham bring new dishes."
+	]
+	"task.5FC99B19F023F52A.title": "Twenty Plates"
+	"quest.037040F09CAA9DF8.title": "Rank 4: Elder"
+	"quest.037040F09CAA9DF8.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.0E93F4E6E4D1FF37.title": "Rank 4: Elder"
+	"quest.6C65AF1896E35542.title": "Andhrimnir's Equal"
+	"quest.6C65AF1896E35542.quest_desc": [
+		"Eat every meal on the Master Chef list. In the advancements on L you can see which meals are still missing."
+	]
+	"task.61AAC156D07E1E19.title": "Andhrimnir's Equal"
+	"quest.7F0555411F257398.title": "The Black Blade"
+	"quest.7F0555411F257398.quest_desc": [
+		"Make a netherite knife. Improve a diamond knife with netherite at a smithing table."
+	]
+	"task.429D705021C07E65.title": "The Black Blade"
+	"quest.223FD268E5EAD14A.title": "Feed an Army"
+	"quest.223FD268E5EAD14A.quest_desc": [
+		"Cook 500 meals. That is a lot of dirty bowls."
+	]
+	"task.41C77ABCB61BD26E.title": "Feed an Army"
+	"quest.2AD838629132019E.title": "Rank 5: Legend"
+	"quest.2AD838629132019E.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.268C1998E4097C93.title": "Rank 5: Legend"
+	"chapter.596A99F904E8E53A.title": "Gullsáðmaðr (Goldsower)"
+	"quest.66F668AFF42D6425.title": "Gullsáðmaðr (Goldsower)"
+	"quest.66F668AFF42D6425.quest_desc": [
+		"In Mystical Agriculture you grow metals and gems on fields. It begins with inferium: it comes from its own ore, from monsters and soon from your crops."
+	]
+	"task.029F04E7CFB6F472.title": "Gullsáðmaðr (Goldsower)"
+	"quest.161ED6E469D81C1A.title": "Strange Seeds"
+	"quest.161ED6E469D81C1A.quest_desc": [
+		"Harvest 32 ripe mystical crops. Plant inferium seeds. Every harvest gives you essence."
+	]
+	"task.1CB8067346F00FCD.title": "Strange Seeds"
+	"quest.6FE13B56ACF0B46F.title": "An Altar in the Field"
+	"quest.6FE13B56ACF0B46F.quest_desc": [
+		"Make an infusion altar. Place the altar and set up eight pedestals around it. You make your seeds here."
+	]
+	"task.40ED4B2899E0E4B0.title": "An Altar in the Field"
+	"quest.1798B4ACCA9F2F4F.title": "Second Essence"
+	"quest.1798B4ACCA9F2F4F.quest_desc": [
+		"Make prudentium essence. Four inferium essences and an infusion crystal make one prudentium essence."
+	]
+	"task.402A71774344CAC4.title": "Second Essence"
+	"quest.7338A1876EEB6885.title": "Rank 1: Apprentice"
+	"quest.7338A1876EEB6885.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your second ability on X. You can also use more skill points from now on."
+	]
+	"task.39DDAEA862ED4AA0.title": "Rank 1: Apprentice"
+	"quest.48C3BDB93CAAA2DD.title": "Three Furrows"
+	"quest.48C3BDB93CAAA2DD.quest_desc": [
+		"Harvest 3 kinds of mystical crops. Nature, water, earth and fire seeds are cheap to start with."
+	]
+	"task.65E867549730EBC0.title": "Three Furrows"
+	"quest.21AEF1A4D927BCB7.title": "Third Essence"
+	"quest.21AEF1A4D927BCB7.quest_desc": [
+		"Make tertium essence. Four of one essence make one of the next. The crystal wears out a little each time."
+	]
+	"task.6C9D0CE172DBFA7F.title": "Third Essence"
+	"quest.12C4B705618306E0.title": "Full Barns"
+	"quest.12C4B705618306E0.quest_desc": [
+		"Harvest 250 ripe mystical crops. Essence farmland and growth accelerators below the field speed things up."
+	]
+	"task.4213B6B46E844EA1.title": "Full Barns"
+	"quest.1418D297B6A12E3F.title": "Rank 2: Journeyman"
+	"quest.1418D297B6A12E3F.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.4A2000F94D75209D.title": "Rank 2: Journeyman"
+	"quest.6086341E5DCEAE6D.title": "Eight Furrows"
+	"quest.6086341E5DCEAE6D.quest_desc": [
+		"Harvest 8 kinds of mystical crops. Iron, copper and coal grow as well. Sell what you do not need."
+	]
+	"task.2AF018E674D65E44.title": "Eight Furrows"
+	"quest.0DA39D7E6A529646.title": "Fourth Essence"
+	"quest.0DA39D7E6A529646.quest_desc": [
+		"Make imperium essence. Imperium is needed for seeds of precious metals and gems."
+	]
+	"task.5084812CDEE66F2F.title": "Fourth Essence"
+	"quest.56F5A87CE16DAB0E.title": "Tools that Grow"
+	"quest.56F5A87CE16DAB0E.quest_desc": [
+		"Make a tinkering table. At this table you put augments into essence armor and tools."
+	]
+	"task.4E594B6840BF4D82.title": "Tools that Grow"
+	"quest.32784CDB4EAD5C61.title": "Rank 3: Master"
+	"quest.32784CDB4EAD5C61.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your ultimate on C. You can also use more skill points from now on."
+	]
+	"task.283FF50023BAD0BD.title": "Rank 3: Master"
+	"quest.6C56BCD754EE4C01.title": "Fifteen Furrows"
+	"quest.6C56BCD754EE4C01.quest_desc": [
+		"Harvest 15 kinds of mystical crops. You need the matching essence and some of the material itself for each new seed."
+	]
+	"task.4FD21780324DE4EB.title": "Fifteen Furrows"
+	"quest.2F9F3C33DBD721B8.title": "Fifth Essence"
+	"quest.2F9F3C33DBD721B8.quest_desc": [
+		"Make supremium essence. Supremium is the highest of the ordinary essences."
+	]
+	"task.6BFBAA43BFB178DE.title": "Fifth Essence"
+	"quest.0E6E314F633FE282.title": "Harvest without End"
+	"quest.0E6E314F633FE282.quest_desc": [
+		"Harvest 1500 ripe mystical crops. A scythe harvests a whole patch at once."
+	]
+	"task.25C99C087F1B6477.title": "Harvest without End"
+	"quest.61582F68101C9A05.title": "Rank 4: Elder"
+	"quest.61582F68101C9A05.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.702C9FD434F4AE78.title": "Rank 4: Elder"
+	"quest.15B3A92D126F24D5.title": "Wake the Essence"
+	"quest.15B3A92D126F24D5.quest_desc": [
+		"Make awakened supremium essence. You need the awakening altar and essences of the four elements."
+	]
+	"task.0C772C4E82A997D4.title": "Wake the Essence"
+	"quest.5554A6465F8097B3.title": "Freyr's Garden"
+	"quest.5554A6465F8097B3.quest_desc": [
+		"Harvest 25 kinds of mystical crops. Freyr himself would lean on your fence and stare."
+	]
+	"task.1156C4DFDC217211.title": "Freyr's Garden"
+	"quest.0AFB3EFA367BC352.title": "Crystal without Wear"
+	"quest.0AFB3EFA367BC352.quest_desc": [
+		"Make a master infusion crystal. It never wears out, so this was the last crystal you will ever make."
+	]
+	"task.77D38332DAC9F8E1.title": "Crystal without Wear"
+	"quest.79D4EF36B509AA25.title": "Rank 5: Legend"
+	"quest.79D4EF36B509AA25.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.5379598EE6CAB63E.title": "Rank 5: Legend"
+	"chapter.64F3C1ECEA7214D1.title": "Mjaðarvörðr (Meadkeeper)"
+	"quest.3A9956B0BCE13DB8.title": "Mjaðarvörðr (Meadkeeper)"
+	"quest.3A9956B0BCE13DB8.quest_desc": [
+		"You do not conjure bees, you catch them. O opens your bee bag. The bees in its first row lend you their strengths, and as Swarmjarl you can send them out."
+	]
+	"task.3BAD3F7C4AB5CAA1.title": "Mjaðarvörðr (Meadkeeper)"
+	"quest.52FA93DC80399FC7.title": "First Friend"
+	"quest.52FA93DC80399FC7.quest_desc": [
+		"Put a bee into your bee bag. Use a bee cage on a wild bee, then put the cage into the bag."
+	]
+	"task.3EE8E9915D39512C.title": "First Friend"
+	"quest.02FEDB6CC8659156.title": "A Small Swarm"
+	"quest.02FEDB6CC8659156.quest_desc": [
+		"Put 4 kinds of bees into your bee bag. Different nests stand in different landscapes. Look for wood, sand and stone with holes in it."
+	]
+	"task.41199088143BB5AB.title": "A Small Swarm"
+	"quest.297D68DDF9E26475.title": "First Harvest"
+	"quest.297D68DDF9E26475.quest_desc": [
+		"Let bees bring home 5 harvests while you are near. Settle bees in a hive and plant their flowers next to it. Stay close until they come home."
+	]
+	"task.3DCA409D017890B2.title": "First Harvest"
+	"quest.1B7D7626AEF6C8C4.title": "Rank 1: Apprentice"
+	"quest.1B7D7626AEF6C8C4.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your second ability on X. You can also use more skill points from now on."
+	]
+	"task.29C323B6F183B20D.title": "Rank 1: Apprentice"
+	"quest.672EC8EFB01C1914.title": "Ten Voices"
+	"quest.672EC8EFB01C1914.quest_desc": [
+		"Put 10 kinds of bees into your bee bag. With 10 kinds, a fourth place in the first row opens."
+	]
+	"task.432D92B9DA9CB7BA.title": "Ten Voices"
+	"quest.55D9E5B2EE2EDE9F.title": "Nursery"
+	"quest.55D9E5B2EE2EDE9F.quest_desc": [
+		"Breed 8 bees. Feed two bees with their flowers. Some pairs have offspring of a new kind."
+	]
+	"task.64850EA7FADEAA8B.title": "Nursery"
+	"quest.4EF15C0587D93733.title": "Busy Hive"
+	"quest.4EF15C0587D93733.quest_desc": [
+		"Let bees bring home 60 harvests while you are near. An advanced hive with expansion boxes holds more bees."
+	]
+	"task.64AC6587921DCD60.title": "Busy Hive"
+	"quest.0D74F23834921CDD.title": "Rank 2: Journeyman"
+	"quest.0D74F23834921CDD.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.5380CE0952C8B3BC.title": "Rank 2: Journeyman"
+	"quest.4492AFECBBC9F510.title": "Good Blood"
+	"quest.4492AFECBBC9F510.quest_desc": [
+		"Own a gene of the best grade. You read genes from bees in the cage. Offspring takes after its parents, so breed the best with each other."
+	]
+	"task.3C37C5CDB4FD6D61.title": "Good Blood"
+	"quest.639D57EFDCD1FF55.title": "Wide Meadow"
+	"quest.639D57EFDCD1FF55.quest_desc": [
+		"Put 18 kinds of bees into your bee bag. Bees that carry metals and gems come from breeding or from a honey treat with the right genes."
+	]
+	"task.1D25690005A8011A.title": "Wide Meadow"
+	"quest.7988089C58863AF1.title": "Stinging Help"
+	"quest.7988089C58863AF1.quest_desc": [
+		"Let your bees kill 25 monsters. Send your swarm against monsters. A bad temper makes the sting stronger."
+	]
+	"task.5D88084B107DDD68.title": "Stinging Help"
+	"quest.254CF1C182D18C52.title": "Rank 3: Master"
+	"quest.254CF1C182D18C52.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your ultimate on C. You can also use more skill points from now on."
+	]
+	"task.12917DF67444ACA9.title": "Rank 3: Master"
+	"quest.1BD87291559A242C.title": "Old Bloodline"
+	"quest.1BD87291559A242C.quest_desc": [
+		"Own 8 genes of the best grade. Productivity makes your strengths stronger, endurance makes the drawbacks smaller."
+	]
+	"task.09250AB91EB451AC.title": "Old Bloodline"
+	"quest.501C8589F4785E14.title": "Twenty-Five Voices"
+	"quest.501C8589F4785E14.quest_desc": [
+		"Put 25 kinds of bees into your bee bag. With 25 kinds, the fifth place opens."
+	]
+	"task.129E898F88838934.title": "Twenty-Five Voices"
+	"quest.2AC09666B2130A7D.title": "Flowing Honey"
+	"quest.2AC09666B2130A7D.quest_desc": [
+		"Let bees bring home 600 harvests while you are near. Now several hives next to each other pay off."
+	]
+	"task.05CEC3D2AAB0EC7D.title": "Flowing Honey"
+	"quest.48AD7CDECA5E81E8.title": "Rank 4: Elder"
+	"quest.48AD7CDECA5E81E8.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.08CBE8B31BFF3125.title": "Rank 4: Elder"
+	"quest.31A7EA24F1331CD0.title": "Perfect Brood"
+	"quest.31A7EA24F1331CD0.quest_desc": [
+		"Own 20 genes of the best grade. Two perfect parents nearly always have perfect children."
+	]
+	"task.558AD3DA97E52A31.title": "Perfect Brood"
+	"quest.344B7288F18E4BCC.title": "Forty Voices"
+	"quest.344B7288F18E4BCC.quest_desc": [
+		"Put 40 kinds of bees into your bee bag. Look in the Nether and in the End as well."
+	]
+	"task.1F72C5C4D6FA3632.title": "Forty Voices"
+	"quest.62CEF101DA065719.title": "Golden Hall"
+	"quest.62CEF101DA065719.quest_desc": [
+		"Let bees bring home 2500 harvests while you are near. A centrifuge gets the metal out of the combs."
+	]
+	"task.057475DC1375AE3A.title": "Golden Hall"
+	"quest.7ED822DA9C826D1F.title": "Rank 5: Legend"
+	"quest.7ED822DA9C826D1F.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.5D700492D348F0DC.title": "Rank 5: Legend"
+	"chapter.49F088C179AAA2A1.title": "Rótarvörðr (Rootwarden)"
+	"quest.686DB9C2FC2494FB.title": "Rótarvörðr (Rootwarden)"
+	"quest.686DB9C2FC2494FB.quest_desc": [
+		"Botania is magic made of flowers. Mystical flowers become petals, and petals become flowers that make or use mana. The Lexica Botania explains everything step by step."
+	]
+	"task.4112B5EFA260CD9F.title": "Rótarvörðr (Rootwarden)"
+	"quest.30DEEA59C5EEC3B5.title": "Flowers that Give"
+	"quest.30DEEA59C5EEC3B5.quest_desc": [
+		"Make a flower that generates mana. Throw petals and then a seed into a petal apothecary filled with water. The endoflame burns coal."
+	]
+	"task.1E0400D9CCB1246A.title": "Flowers that Give"
+	"quest.2FCF01AD2E9BBD83.title": "A Pool of Light"
+	"quest.2FCF01AD2E9BBD83.quest_desc": [
+		"Make a mana pool. Livingrock comes from stone next to a pure daisy. A mana spreader carries mana from the flower to the pool."
+	]
+	"task.050A86F155198683.title": "A Pool of Light"
+	"quest.1E6B03F589444CBE.title": "Flowers that Work"
+	"quest.1E6B03F589444CBE.quest_desc": [
+		"Make a flower that uses mana. The pure daisy counts. Place stone and logs around it."
+	]
+	"task.377555BDC8AFBCE2.title": "Flowers that Work"
+	"quest.1ED3EED0BA641D91.title": "Rank 1: Apprentice"
+	"quest.1ED3EED0BA641D91.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your second ability on X. You can also use more skill points from now on."
+	]
+	"task.46309651B19F8989.title": "Rank 1: Apprentice"
+	"quest.14707E499CE64447.title": "Rune on Living Rock"
+	"quest.14707E499CE64447.quest_desc": [
+		"Make a rune on the runic altar. Throw the ingredients on the altar, fill it with mana, add a livingrock and use the Wand of the Forest."
+	]
+	"task.6FE5D98E2433E9FF.title": "Rune on Living Rock"
+	"quest.53B7A06CF1136879.title": "Sparks in the Grove"
+	"quest.53B7A06CF1136879.quest_desc": [
+		"Make a spark. Sparks above pools move mana from one to the other, faster than any spreader."
+	]
+	"task.09727A485B96F0A9.title": "Sparks in the Grove"
+	"quest.631EFA5A91B39893.title": "Worn by the Wild"
+	"quest.631EFA5A91B39893.quest_desc": [
+		"Wear a trinket you made. Make a ring or a pendant and wear it in the extra slots of your inventory."
+	]
+	"task.5DA572CD7880B60A.title": "Worn by the Wild"
+	"quest.1FB68342DB1FA757.title": "Rank 2: Journeyman"
+	"quest.1FB68342DB1FA757.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.60B5D6EFBA834A3F.title": "Rank 2: Journeyman"
+	"quest.0DDDD193E4CF62A6.title": "Steel from the Soil"
+	"quest.0DDDD193E4CF62A6.quest_desc": [
+		"Make terrasteel. Build the terrestrial agglomeration plate and throw a mana diamond, a mana pearl and a manasteel ingot on it. It takes half a pool of mana."
+	]
+	"task.32D203CEBF90178A.title": "Steel from the Soil"
+	"quest.76AD1ABDB817A63F.title": "Brewed from Petals"
+	"quest.76AD1ABDB817A63F.quest_desc": [
+		"Make a brew in a botanical brewery. Put a vial into the brewery and add the ingredients. Brews can be drunk several times."
+	]
+	"task.7C02450A16CB115C.title": "Brewed from Petals"
+	"quest.6509EB099C762968.title": "Light as a Weapon"
+	"quest.6509EB099C762968.quest_desc": [
+		"Fire a mana blaster. It fires bursts of mana. Lenses change what they do."
+	]
+	"task.12C42B8EC1CFC199.title": "Light as a Weapon"
+	"quest.703DC067828C7C2A.title": "Rank 3: Master"
+	"quest.703DC067828C7C2A.quest_desc": [
+		"Finish two of the three tasks of this rank. It unlocks your ultimate on C. You can also use more skill points from now on."
+	]
+	"task.7D172B2474E7052C.title": "Rank 3: Master"
+	"quest.7E1DBF225B86459C.title": "Road to Alfheim"
+	"quest.7E1DBF225B86459C.quest_desc": [
+		"Open the portal to Alfheim. Build the frame of livingwood with an elven gateway core and two natura pylons above mana pools."
+	]
+	"task.23AAF797A16EEEE2.title": "Road to Alfheim"
+	"quest.7348C39B0BA7A6DE.title": "Armed by the Earth"
+	"quest.7348C39B0BA7A6DE.quest_desc": [
+		"Make a weapon of terrasteel. The terra blade throws a beam of light with every swing."
+	]
+	"task.415B3855FEEDF6AC.title": "Armed by the Earth"
+	"quest.00EF26006E2D7F72.title": "Words in Flowers"
+	"quest.00EF26006E2D7F72.quest_desc": [
+		"Build a mana enchanter. It copies enchantments from books onto your gear, for nothing but mana."
+	]
+	"task.36424D9CD7CF0657.title": "Words in Flowers"
+	"quest.70E9D8C479B7A8DA.title": "Rank 4: Elder"
+	"quest.70E9D8C479B7A8DA.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.5E42CEC1F09D500D.title": "Rank 4: Elder"
+	"quest.59760FEC609133EE.title": "Guardian of Gaia"
+	"quest.59760FEC609133EE.quest_desc": [
+		"Slay a gaia guardian. Sacrifice a terrasteel ingot on a beacon with four gaia pylons around it. Bring good armor."
+	]
+	"task.76EC03BD0312C785.title": "Guardian of Gaia"
+	"quest.3C551F964CEC7481.title": "Freyja's Feathers"
+	"quest.3C551F964CEC7481.quest_desc": [
+		"Wear a flügel tiara with wings. You make the tiara from what the guardian leaves behind. It lets you fly as long as you have mana."
+	]
+	"task.149CDE20164C401E.title": "Freyja's Feathers"
+	"quest.2E6D9B798114E50B.title": "Mercy of a Dream"
+	"quest.2E6D9B798114E50B.quest_desc": [
+		"Slay the empowered gaia guardian. Use a gaia spirit ingot instead of terrasteel. He is far stronger this time."
+	]
+	"task.0A8E76E3D41EECD2.title": "Mercy of a Dream"
+	"quest.38BDA3733DF51997.title": "Rank 5: Legend"
+	"quest.38BDA3733DF51997.quest_desc": [
+		"Finish two of the three tasks of this rank. You can also use more skill points from now on."
+	]
+	"task.4982A114147641D4.title": "Rank 5: Legend"
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/root",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:infusion_altar"
+  },
+  "title": {
+   "translate": "An Altar in the Field"
+  },
+  "description": {
+   "translate": "Make an infusion altar"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

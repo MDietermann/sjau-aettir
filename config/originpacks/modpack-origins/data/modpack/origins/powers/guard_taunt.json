@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:guard_taunt",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Stand and Face Me"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to taunt every monster within 10 blocks for 6 seconds. They attack you and nobody else, and you get 2 bonus hearts to bear it. Ready again 15 seconds after it ends."
+  }
+}

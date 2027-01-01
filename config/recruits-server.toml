@@ -1,0 +1,5 @@
+#Changed from the defaults: no player limit per faction, and sieges only while the land owner is online. The game adds the other settings.
+[Factions]
+	MaxPlayersInFaction = 0
+[Claiming]
+	SiegeRequiresOwnerOnline = true

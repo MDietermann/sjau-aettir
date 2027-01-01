@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "minecraft:generic.armor",
+  "amount": -0.25,
+  "operation": "add_multiplied_total",
+  "name": {
+    "translate": "Weakness: Loose Fit"
+  },
+  "description": {
+    "translate": "Armor protects you 25% less."
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r2",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:roast_chicken_block"
+  },
+  "title": {
+   "translate": "A Table for the Hall"
+  },
+  "description": {
+   "translate": "Serve a feast"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,706 @@
+{
+	id: "532E81BA66CCBF67"
+	filename: "end"
+	group: "4886C7855E6788F4"
+	order_index: 6
+	icon: {
+		id: "minecraft:end_stone"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "6E40FD01251D4ECA"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:ender_eye"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "022A94B16B880CE7"
+					type: "advancement"
+					advancement: "minecraft:story/follow_ender_eye"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "669F1370DC6564FF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3DFBF9B7DD3A5D2D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "6BEA5BAE2A67E6DF"
+			x: 1.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:end_portal_frame"
+				count: 1
+			}
+			dependencies: [
+				"6E40FD01251D4ECA"
+			]
+			tasks: [
+				{
+					id: "292C9CDF8C2DFCA2"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+			]
+			rewards: [
+				{
+					id: "5A544E23C51A0DFD"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "05DA43D98E66B9C1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "02A687B7719E4A7A"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "278741170698DE78"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:dragon_head"
+				count: 1
+			}
+			dependencies: [
+				"6BEA5BAE2A67E6DF"
+			]
+			tasks: [
+				{
+					id: "511087AFF3689037"
+					type: "advancement"
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "473686EE13A97414"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "64FCEFF3EDDC73C2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "533BBA813B5B6C5D"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "4914EF42622F38DB"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:ender_pearl"
+				count: 1
+			}
+			dependencies: [
+				"278741170698DE78"
+			]
+			tasks: [
+				{
+					id: "55A9745429D89D8B"
+					type: "advancement"
+					advancement: "minecraft:end/enter_end_gateway"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "19853F75601B677C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "30FB189C85CB2165"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3D44317EC9894FE0"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:elytra"
+				count: 1
+			}
+			dependencies: [
+				"4914EF42622F38DB"
+			]
+			tasks: [
+				{
+					id: "6EC29CB05BF84C12"
+					type: "advancement"
+					advancement: "minecraft:end/elytra"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "380FD42E0C0C4FBF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0CA0C4CC18FC569A"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "65FB2FCC1916EA88"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "4E18813F5F74B5AE"
+			x: 7.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:end_crystal"
+				count: 1
+			}
+			dependencies: [
+				"3D44317EC9894FE0"
+			]
+			tasks: [
+				{
+					id: "0DBE46C7B29C2AAF"
+					type: "advancement"
+					advancement: "minecraft:end/respawn_dragon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60AF5D0A1875541F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "4C17584F191C129B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1D084CC37792669F"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "26FE0F451731D3A1"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "betterend:thallasium_ingot"
+				count: 1
+			}
+			dependencies: [
+				"6BEA5BAE2A67E6DF"
+			]
+			tasks: [
+				{
+					id: "5C445D007D5738E8"
+					type: "item"
+					item: {
+						id: "betterend:thallasium_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "127B7C17693F2402"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "52C4994A92756073"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "11FA9578C72C572F"
+			x: 4.5d
+			y: 1.5d
+			icon: {
+				id: "betterend:iron_hammer"
+				count: 1
+			}
+			dependencies: [
+				"26FE0F451731D3A1"
+			]
+			tasks: [
+				{
+					id: "726D735EAC5E1261"
+					type: "advancement"
+					advancement: "betterend:hammer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "691BF7DF9ECA4371"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "4A37B3F50E5AA79C"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "4B8B96DA71893A78"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				id: "betterend:end_stone_smelter"
+				count: 1
+			}
+			dependencies: [
+				"11FA9578C72C572F"
+			]
+			tasks: [
+				{
+					id: "4FD84B0739242144"
+					type: "item"
+					item: {
+						id: "betterend:end_stone_smelter"
+						count: 1
+					}
+				}
+				{
+					id: "006BD886852EA6C3"
+					type: "item"
+					item: {
+						id: "betterend:terminite_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B843819949ADDB9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5514964C9DA34E97"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "254DFC2226B6F903"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "7AB5A137BD0EDE51"
+			x: 7.5d
+			y: 1.5d
+			icon: {
+				id: "betterend:terminite_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"4B8B96DA71893A78"
+			]
+			tasks: [
+				{
+					id: "1A161A758F418247"
+					type: "advancement"
+					advancement: "betterend:terminite_armor"
+					criterion: ""
+				}
+				{
+					id: "7D034FEF815B153B"
+					type: "advancement"
+					advancement: "betterend:terminite_tool"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "62EDA4490C535DEB"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "07EF5F8A6631716B"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "604C0E3CB937B3E8"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "57E94236C3C030E6"
+			x: 9.0d
+			y: 1.5d
+			icon: {
+				id: "betterend:aeternium_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"7AB5A137BD0EDE51"
+			]
+			tasks: [
+				{
+					id: "085FB444CEBEB394"
+					type: "advancement"
+					advancement: "betterend:aeternium_tool"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "044D624DC197E2BE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "60940AFE47F1189D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "04CD1B5A2EBF3778"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "5A44628805A4B28B"
+			x: 3.0d
+			y: -1.5d
+			icon: {
+				id: "betterend:infusion_pedestal"
+				count: 1
+			}
+			dependencies: [
+				"6BEA5BAE2A67E6DF"
+			]
+			tasks: [
+				{
+					id: "02D66BED98CBF12F"
+					type: "advancement"
+					advancement: "betterend:infusion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "332054FC7DEFB49A"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6832CAB1FDBDC5C6"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6F9CE4A69B8BBA0B"
+			x: 4.5d
+			y: -1.5d
+			icon: {
+				id: "minecraft:amethyst_shard"
+				count: 1
+			}
+			dependencies: [
+				"5A44628805A4B28B"
+			]
+			tasks: [
+				{
+					id: "73654929C953C964"
+					type: "advancement"
+					advancement: "betterend:infusion_finished"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1C8C8C2CEEC71C12"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "141A0E76E58BF9A1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "27118DFB15E36ED2"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "68A2C45B19528C70"
+			x: 6.0d
+			y: -1.5d
+			icon: {
+				id: "betterend:eternal_pedestal"
+				count: 1
+			}
+			dependencies: [
+				"6F9CE4A69B8BBA0B"
+			]
+			tasks: [
+				{
+					id: "25EAEE306592EC60"
+					type: "advancement"
+					advancement: "betterend:portal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C1D52CDFB6F06D1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0057106FBB5F86C6"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "45368001C8480658"
+			x: 7.5d
+			y: -1.5d
+			icon: {
+				id: "betterend:eternal_crystal"
+				count: 1
+			}
+			dependencies: [
+				"68A2C45B19528C70"
+			]
+			tasks: [
+				{
+					id: "4A0FD47DFF6F9351"
+					type: "advancement"
+					advancement: "betterend:portal_on"
+					criterion: ""
+				}
+				{
+					id: "577B16C495E60F98"
+					type: "advancement"
+					advancement: "betterend:portal_travel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "474462934F3C3852"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7E05617EF4474D23"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "011A729C488574C6"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "3854A62204197A31"
+			x: 3.0d
+			y: 3.0d
+			icon: {
+				id: "minecraft:purpur_block"
+				count: 1
+			}
+			dependencies: [
+				"6BEA5BAE2A67E6DF"
+			]
+			tasks: [
+				{
+					id: "2B25D1519093FED1"
+					type: "advancement"
+					advancement: "betterend:village"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "45F09984C607B1D3"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1FDCEC792574EC51"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "5657522ABCD46C5A"
+			x: 4.5d
+			y: 3.0d
+			icon: {
+				id: "minecraft:chorus_flower"
+				count: 1
+			}
+			dependencies: [
+				"3854A62204197A31"
+			]
+			tasks: [
+				{
+					id: "5CF4A2C7D9D9AF56"
+					type: "advancement"
+					advancement: "betterend:all_the_biomes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "79D3FCD701B09A42"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "196DD6A13201B2C3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "06E14D961C2EA2CC"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+	]
+}

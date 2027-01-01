@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r1",
+ "display": {
+  "icon": {
+   "id": "minecraft:hay_block"
+  },
+  "title": {
+   "translate": "Full Barns"
+  },
+  "description": {
+   "translate": "Harvest 250 ripe mystical crops"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

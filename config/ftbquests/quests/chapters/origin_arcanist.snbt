@@ -1,0 +1,898 @@
+{
+	id: "62A77F047D786310"
+	filename: "origin_arcanist"
+	group: "061C8E1C05710811"
+	order_index: 2
+	icon: {
+		id: "ars_nouveau:novice_spell_book"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "4AFF1421B27966AF"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "ars_nouveau:novice_spell_book"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "617FB6EA282AA457"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/root"
+					criterion: ""
+				}
+			]
+			rewards: []
+			size: 1.5d
+			shape: "hexagon"
+			invisible: true
+			invisible_until_tasks: 1
+		}
+		{
+			id: "496680E08D642236"
+			x: 2.0d
+			y: -1.75d
+			icon: {
+				id: "ars_nouveau:novice_spell_book"
+				count: 1
+			}
+			dependencies: [
+				"4AFF1421B27966AF"
+			]
+			tasks: [
+				{
+					id: "6F5996857510F6B5"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r1_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "732CF3811C960258"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "5BFFD4E92BD4BD0B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "175D35FB97131815"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "ars_nouveau:source_jar"
+				count: 1
+			}
+			dependencies: [
+				"4AFF1421B27966AF"
+			]
+			tasks: [
+				{
+					id: "7538835F7571AA2A"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r1_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7C48F0A0425A6BE3"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "6AF686731C549A26"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7F2921D14BC9930C"
+			x: 2.0d
+			y: 1.75d
+			icon: {
+				id: "ars_nouveau:imbuement_chamber"
+				count: 1
+			}
+			dependencies: [
+				"4AFF1421B27966AF"
+			]
+			tasks: [
+				{
+					id: "5FB98BA21184EF17"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r1_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0357D0889DB4191B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "3E90BC36ED6FDB06"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6FB608C89C04891B"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_helmet"
+				count: 1
+			}
+			dependencies: [
+				"496680E08D642236"
+				"175D35FB97131815"
+				"7F2921D14BC9930C"
+			]
+			tasks: [
+				{
+					id: "6F0BB235A6D90BB0"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "63CF6FC9159FC7BE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1470F4A105DE6EA6"
+					type: "item"
+					item: {
+						id: "minecraft:lapis_lazuli"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "0F32CE78B987DF2A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7CDB45D24CE93437"
+			x: 6.0d
+			y: -1.75d
+			icon: {
+				id: "ars_nouveau:enchanting_apparatus"
+				count: 1
+			}
+			dependencies: [
+				"6FB608C89C04891B"
+			]
+			tasks: [
+				{
+					id: "24516192DEF2FF4E"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r2_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "41E6FD086602C63E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "44540D4BA1D0291E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0D0DDC9EC7D21279"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "ars_nouveau:magebloom"
+				count: 1
+			}
+			dependencies: [
+				"6FB608C89C04891B"
+			]
+			tasks: [
+				{
+					id: "3ADF678DB4D97BE8"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r2_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7CDEADB1485BCD87"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2EBCAC21BDDD91AB"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "66D2B3DDB57FDE92"
+			x: 6.0d
+			y: 1.75d
+			icon: {
+				id: "ars_nouveau:blank_parchment"
+				count: 1
+			}
+			dependencies: [
+				"6FB608C89C04891B"
+			]
+			tasks: [
+				{
+					id: "75614896714DDC79"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r2_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3D1176D782756E19"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7DE524D4AB5A304A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7D4779625C111A95"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			dependencies: [
+				"7CDB45D24CE93437"
+				"0D0DDC9EC7D21279"
+				"66D2B3DDB57FDE92"
+			]
+			tasks: [
+				{
+					id: "679AA6E4B7CA29D2"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7CCA7B3153AFC87B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6A510BA138FA3408"
+					type: "item"
+					item: {
+						id: "minecraft:amethyst_shard"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "517ED317B9EDDB75"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "13960DD435E795E1"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4BA9A522C54C69C9"
+			x: 10.0d
+			y: -1.75d
+			icon: {
+				id: "ars_nouveau:apprentice_spell_book"
+				count: 1
+			}
+			dependencies: [
+				"7D4779625C111A95"
+			]
+			tasks: [
+				{
+					id: "7DC88AFC5778E92F"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r3_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4719C2C1C51D70F9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "08C7F0308F877855"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "3C3197D4064C5ADF"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "ars_nouveau:ritual_brazier"
+				count: 1
+			}
+			dependencies: [
+				"7D4779625C111A95"
+			]
+			tasks: [
+				{
+					id: "3DEAE6E429A029ED"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r3_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "28B9AD1664ABF3CF"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0C57810F02F7579B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "784D9267C3FA3233"
+			x: 10.0d
+			y: 1.75d
+			icon: {
+				id: "ars_nouveau:starbuncle_charm"
+				count: 1
+			}
+			dependencies: [
+				"7D4779625C111A95"
+			]
+			tasks: [
+				{
+					id: "28B5EC6BBFD386AA"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r3_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "18C6EB9138084227"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2F5B87EB99B93571"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7A4B63962729DC74"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"4BA9A522C54C69C9"
+				"3C3197D4064C5ADF"
+				"784D9267C3FA3233"
+			]
+			tasks: [
+				{
+					id: "3580F14CC693608C"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60F48F639C36B0B6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6C6C5B27AF7ACB69"
+					type: "item"
+					item: {
+						id: "minecraft:gold_ingot"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "47AEFFA086AECEEA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "40CF62463F1A4523"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7DC9B6459E000736"
+			x: 14.0d
+			y: -1.75d
+			icon: {
+				id: "ars_nouveau:familiar_starbuncle"
+				count: 1
+			}
+			dependencies: [
+				"7A4B63962729DC74"
+			]
+			tasks: [
+				{
+					id: "0FA88E6CF68C200C"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r4_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5F2A3CBF8001150F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "021ECD0D8861FFB3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1085C580F4BCD05E"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "23D8806F65F07249"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "ars_nouveau:warp_scroll"
+				count: 1
+			}
+			dependencies: [
+				"7A4B63962729DC74"
+			]
+			tasks: [
+				{
+					id: "5F1022E1F791117C"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r4_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4AD92F0FBF0EB490"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "381F88573CFECB26"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5AE8834C5D02DAAB"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1D179300C7C00CA6"
+			x: 14.0d
+			y: 1.75d
+			icon: {
+				id: "ars_nouveau:scribes_table"
+				count: 1
+			}
+			dependencies: [
+				"7A4B63962729DC74"
+			]
+			tasks: [
+				{
+					id: "3061872A53940F33"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r4_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08C7CEC76937E43D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "50137647F48AB661"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7DD90B096AFE6F6C"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7F5E05C2A647087B"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_helmet"
+				count: 1
+			}
+			dependencies: [
+				"7DC9B6459E000736"
+				"23D8806F65F07249"
+				"1D179300C7C00CA6"
+			]
+			tasks: [
+				{
+					id: "1B88BF03D0A93A06"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r4"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "56ECC87D32C161D4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1BDFC093990EFD89"
+					type: "item"
+					item: {
+						id: "minecraft:ender_pearl"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "115654740C7C1527"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "439A24AA51D5D05A"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7E7FE6879701715F"
+			x: 18.0d
+			y: -1.75d
+			icon: {
+				id: "ars_nouveau:archmage_spell_book"
+				count: 1
+			}
+			dependencies: [
+				"7F5E05C2A647087B"
+			]
+			tasks: [
+				{
+					id: "55D2257A666A71C3"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r5_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "29431483A09B667D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "06684507EBE6C01C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "57654E7449424942"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "5D843C34E545DBE1"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				id: "ars_nouveau:wilden_tribute"
+				count: 1
+			}
+			dependencies: [
+				"7F5E05C2A647087B"
+			]
+			tasks: [
+				{
+					id: "35966BE1FE076369"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r5_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "368B944CDF8FB0EA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5D78954760653F6C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "72FA9E0AA8041EF0"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "34B75DE31D1DFF2C"
+			x: 18.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:enchanting_table"
+				count: 1
+			}
+			dependencies: [
+				"7F5E05C2A647087B"
+			]
+			tasks: [
+				{
+					id: "7EE435470653CADD"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r5_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7C9DE03120ABBA35"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6DE046C5DA7602B8"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2BCCE3070DB730FD"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "5D1003646C5060FB"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_helmet"
+				count: 1
+			}
+			dependencies: [
+				"7E7FE6879701715F"
+				"5D843C34E545DBE1"
+				"34B75DE31D1DFF2C"
+			]
+			tasks: [
+				{
+					id: "7E601AE215F5ED9F"
+					type: "advancement"
+					advancement: "modpack:mastery/arcanist/r5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "368B1130497862C5"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5D003938E29F1A43"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "1DE3D29C05DBEA8C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "270E299B5DEBFC04"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+	]
+}

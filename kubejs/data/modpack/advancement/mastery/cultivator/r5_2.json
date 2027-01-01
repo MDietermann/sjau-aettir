@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r4",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:netherite_seeds"
+  },
+  "title": {
+   "translate": "Freyr's Garden"
+  },
+  "description": {
+   "translate": "Harvest 25 kinds of mystical crops"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

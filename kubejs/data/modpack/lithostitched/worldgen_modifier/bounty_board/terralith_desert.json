@@ -1,0 +1,20 @@
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "template_pools": "terralith:village/desert/houses",
+  "elements": [
+    {
+      "weight": 50,
+      "element": {
+        "element_type": "lithostitched:guaranteed",
+        "delegate": {
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "processors": "minecraft:empty",
+          "location": "modpack:village/board_desert"
+        },
+        "count": 1,
+        "min_depth": 1
+      }
+    }
+  ]
+}

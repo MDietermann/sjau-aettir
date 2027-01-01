@@ -1,0 +1,10 @@
+{
+  "name": "Vígvélasmiðr (Siegewright)",
+  "description": "A shield wall is only as good as the arms that hold it, and arms get tired. So you built one that doesn't. It has three legs, a bad temper and excellent aim, and it has never once asked for its share of the loot.\n\nYou can set up a turret that shoots monsters by itself.",
+  "icon": "minecraft:dispenser",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:engineer_turret"
+  ]
+}

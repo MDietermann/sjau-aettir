@@ -1,0 +1,3 @@
+# When a block can't be worked as a scene (something in the way, too high), open its normal window instead of only saying why.
+[scenes]
+	heightLogic = true

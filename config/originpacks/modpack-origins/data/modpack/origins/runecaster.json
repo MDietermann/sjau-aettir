@@ -1,0 +1,10 @@
+{
+  "name": "Galdramaðr (Galdrcaster)",
+  "description": "Odin hung nine nights on the tree to learn the runes. You learned them on a wet afternoon, from a stone that everyone else used as a bench. Sing one while you carve it and it wakes up. It always wakes up hungry.\n\nYou can draw runes on the ground that burst under your enemies.",
+  "icon": "minecraft:amethyst_shard",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:rune_draw"
+  ]
+}

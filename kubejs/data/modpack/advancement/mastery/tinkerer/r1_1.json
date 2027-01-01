@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/root",
+ "display": {
+  "icon": {
+   "id": "create:andesite_casing"
+  },
+  "title": {
+   "translate": "Cased in Alloy"
+  },
+  "description": {
+   "translate": "Make an andesite casing"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "text.puffish_skills.buy_point": "Punkt kaufen",
+ "tooltip.puffish_skills.current_level": "Aktuelles Level: %s",
+ "tooltip.puffish_skills.experience_progress": "Erfahrung: %s/%s (%s%%)",
+ "tooltip.puffish_skills.to_next_level": "Bis zum nächsten Level: %s",
+ "tooltip.puffish_skills.earned_points": "Verdiente Punkte: %s",
+ "tooltip.puffish_skills.spent_points": "Ausgegebene Punkte: %s",
+ "tooltip.puffish_skills.cost": "Kosten: %s"
+}

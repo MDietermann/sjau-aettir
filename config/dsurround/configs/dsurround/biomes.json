@@ -1,0 +1,194 @@
+[
+  {
+    "_comment": "Atmosfera plays the background ambience of the overworld, so Dynamic Surroundings' background loops are cleared here. Its single animal calls stay.",
+    "biomeSelector": "OVERWORLD",
+    "priority": 200,
+    "clearSounds": true,
+    "acoustics": []
+  },
+  {
+    "_comment": "Same for being underground",
+    "biomeSelector": "@underground",
+    "priority": 200,
+    "clearSounds": true,
+    "acoustics": []
+  },
+  {
+    "_comment": "Wolf",
+    "biomeSelector": "OVERWORLD && (FOREST && !SWAMP && !(COLD || SNOWY || DEAD))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "wolf",
+        "conditions": "weather.isNotRaining() && diurnal.isNight() && global.allowScary()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Seagulls",
+    "biomeSelector": "OVERWORLD && (BEACH && !SNOWY)",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "seagulls",
+        "conditions": "diurnal.isDay()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Coyote",
+    "biomeSelector": "OVERWORLD && (!(UNDERGROUND || OCEAN || SHALLOW_OCEAN || RIVER || NETHER || END || MUSHROOM) && !(SNOWY || SWAMP || JUNGLE || BEACH || WASTELAND || WET))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "coyote",
+        "conditions": "weather.isNotRaining() && diurnal.isNight()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Crow",
+    "biomeSelector": "OVERWORLD && (!(UNDERGROUND || OCEAN || SHALLOW_OCEAN || RIVER || NETHER || END || SNOWY || JUNGLE || HOT || BEACH))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "crow",
+        "conditions": "weather.isNotRaining() && diurnal.isDay()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Owl",
+    "biomeSelector": "OVERWORLD && (!(UNDERGROUND || OCEAN || SHALLOW_OCEAN || RIVER || NETHER || END || DRY || JUNGLE || HOT || BEACH || SWAMP || WASTELAND))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "owl",
+        "conditions": "weather.isNotRaining() && diurnal.isNight()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Birds",
+    "biomeSelector": "OVERWORLD && (FOREST && !(HOT || SWAMP || DEAD || COLD || OCEAN || SHALLOW_OCEAN || WASTELAND || JUNGLE))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "bird",
+        "conditions": "weather.isNotRaining() && diurnal.isDay()",
+        "type": "mood"
+      },
+      {
+        "factory": "nightingale",
+        "conditions": "weather.isNotRaining() && diurnal.isDay()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Woodpecker",
+    "biomeSelector": "OVERWORLD && (FOREST && !(END || NETHER || OCEAN || SHALLOW_OCEAN || RIVER))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "woodpecker",
+        "conditions": "weather.isNotRaining() && diurnal.isDay()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Raptors",
+    "biomeSelector": "OVERWORLD && (!(UNDERGROUND || MUSHROOM || DEAD || SWAMP || JUNGLE || WASTELAND || OCEAN || SHALLOW_OCEAN || SNOWY || NETHER || END))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "raptor",
+        "conditions": "weather.isNotRaining() && diurnal.isDay()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Loon",
+    "biomeSelector": "OVERWORLD && ((CONIFEROUS || TAIGA) && !MOUNTAIN)",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "loon",
+        "conditions": "weather.isNotRaining() && !diurnal.isNight()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Turtledove",
+    "biomeSelector": "OVERWORLD && ((FOREST || CONIFEROUS || DECIDUOUS) && !(SWAMP || WASTELAND || JUNGLE || DEAD || NETHER || END))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "turtledove",
+        "conditions": "weather.isNotRaining() && !diurnal.isNight()",
+        "type": "mood"
+      }
+    ]
+  },
+  {
+    "_comment": "Cave and being underground",
+    "biomeSelector": "OVERWORLD && (UNDERGROUND)",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "rockfall",
+        "type": "mood",
+        "weight": 30
+      },
+      {
+        "factory": "bigrockfall",
+        "type": "mood",
+        "weight": 15
+      }
+    ]
+  },
+  {
+    "_comment": "Underground and not in a cave",
+    "biomeSelector": "OVERWORLD && (UNDERGROUND && !(CAVE || NETHER || END))",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "monstergrowl",
+        "conditions": "diurnal.isNight() && global.allowScary()",
+        "type": "mood",
+        "weight": 10
+      }
+    ]
+  },
+  {
+    "_comment": "Underground explicit set",
+    "biomeSelector": "@underground",
+    "priority": 201,
+    "acoustics": [
+      {
+        "factory": "rockfall",
+        "type": "mood",
+        "weight": 30
+      },
+      {
+        "factory": "bigrockfall",
+        "type": "mood",
+        "weight": 15
+      },
+      {
+        "factory": "monstergrowl",
+        "conditions": "diurnal.isNight() && global.allowScary()",
+        "type": "mood",
+        "weight": 10
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r1",
+ "display": {
+  "icon": {
+   "id": "minecraft:lead"
+  },
+  "title": {
+   "translate": "Borrowed Shape"
+  },
+  "description": {
+   "translate": "Smother a mob, so that you know its shape"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

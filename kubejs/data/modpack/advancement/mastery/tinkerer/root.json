@@ -1,0 +1,22 @@
+{
+ "display": {
+  "icon": {
+   "id": "minecraft:golden_helmet"
+  },
+  "title": {
+   "translate": "Dvergasmiðr (Dwarven Smith)"
+  },
+  "description": {
+   "translate": "Your mastery of Create. Every rank needs two of its three tasks and lets you use more skill points."
+  },
+  "frame": "task",
+  "announce_to_chat": false,
+  "show_toast": false,
+  "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

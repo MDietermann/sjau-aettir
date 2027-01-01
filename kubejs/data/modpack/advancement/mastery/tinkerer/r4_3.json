@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r3",
+ "display": {
+  "icon": {
+   "id": "create:steam_engine"
+  },
+  "title": {
+   "translate": "Muspelheim's Breath"
+  },
+  "description": {
+   "translate": "Get power from a steam engine"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+name = "vikings-1.9.2-neoforge-1.21.1.jar"
+filename = "vikings-1.9.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7996/122/vikings-1.9.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "ccee02f810dfb885216d80686da296d2484477469f7a2a7df394bbe3eda148823c67977eae17978c1804a7aef5d3f16f6d52338a291f188f5a23f0687792d36e"

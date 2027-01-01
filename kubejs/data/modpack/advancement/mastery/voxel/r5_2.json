@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r4",
+ "display": {
+  "icon": {
+   "id": "minecraft:nether_star"
+  },
+  "title": {
+   "translate": "Nothing Left to Learn"
+  },
+  "description": {
+   "translate": "Own 23 Skin Deep skills"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

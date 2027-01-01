@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/root",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:source_jar"
+  },
+  "title": {
+   "translate": "Bottled Light"
+  },
+  "description": {
+   "translate": "Make a source jar"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

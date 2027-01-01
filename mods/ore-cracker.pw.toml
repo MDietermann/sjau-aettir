@@ -1,0 +1,8 @@
+name = "orecracker-neoforge-1.1.0-1.21.1.jar"
+filename = "orecracker-neoforge-1.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10302/985/orecracker-neoforge-1.1.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "da7f115bd16201a737e78718610982804ed1d9a29c52cd035f31940179c40d2ff2722fdeb225a5ee66a4bfba40a7696103eec7cc41aedf5d1a1356a133c7c248"

@@ -1,0 +1,23 @@
+{
+  "type": "neoorigins:entity_model",
+  "entity_type": "minecraft:parrot",
+  "nbt": {
+    "Variant": 3
+  },
+  "scale": 2.0,
+  "hitbox": false,
+  "render_held_item": false,
+  "condition": {
+    "type": "neoorigins:scoreboard",
+    "objective": "modpack.form",
+    "comparison": "==",
+    "compare_to": 3
+  },
+  "hidden": true,
+  "name": {
+    "translate": "Hawk Form"
+  },
+  "description": {
+    "text": ""
+  }
+}

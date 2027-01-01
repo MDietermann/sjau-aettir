@@ -1,0 +1,15 @@
+{
+  "name": "Arinvörðr (Hearthkeeper)",
+  "description": "In Valhalla, the cook Andhrimnir boils the same boar every evening, and every morning it walks again. You have to work with fewer ingredients. Still, armies march on their stomachs, and you have fed three of them. Heroes get the songs. You know who fed them the night before.\n\nOnly the Arinvörðr (Hearthkeeper) can cook with Farmer's Delight, but everyone may eat at your table.",
+  "icon": "minecraft:mushroom_stew",
+  "impact": "medium",
+  "order": 4,
+  "powers": [
+    "modpack:good_appetite",
+    "modpack:hearth_skin",
+    "modpack:always_hungry",
+    "modpack:second_ability",
+    "modpack:ultimate",
+    "modpack:chef_toolkit"
+  ]
+}

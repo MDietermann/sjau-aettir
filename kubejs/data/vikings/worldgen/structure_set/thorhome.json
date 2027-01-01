@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "vikings:thorhome",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 70,
+  "separation": 40,
+  "salt": 351542363,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  }
+ }
+}

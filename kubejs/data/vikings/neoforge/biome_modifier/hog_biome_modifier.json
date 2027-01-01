@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#modpack:hog_homes",
+ "spawners": {
+  "type": "vikings:hog",
+  "weight": 10,
+  "minCount": 1,
+  "maxCount": 3
+ }
+}

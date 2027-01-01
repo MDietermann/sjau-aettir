@@ -1,0 +1,4 @@
+[general]
+	#Spawn a book in the players inventory on login
+	#Off for this pack: only the Arcanist can read it, and it is in their starting kit.
+	spawnBook = false

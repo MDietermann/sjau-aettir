@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r3",
+ "display": {
+  "icon": {
+   "id": "minecraft:diamond_helmet"
+  },
+  "title": {
+   "translate": "Rank 4: Elder"
+  },
+  "description": {
+   "translate": "Do two of the three tasks. Then you can use 40 origin points and 75 class points."
+  },
+  "frame": "challenge",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

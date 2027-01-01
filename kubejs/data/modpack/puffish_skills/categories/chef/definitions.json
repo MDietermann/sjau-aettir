@@ -1,0 +1,1266 @@
+{
+ "a1": {
+  "title": {
+   "translate": "Tasting Spoon"
+  },
+  "description": {
+   "translate": "Eat and drink 10% faster"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:consuming_speed",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "a2": {
+  "title": {
+   "translate": "Second Helping"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a3": {
+  "title": {
+   "translate": "Quick Bite"
+  },
+  "description": {
+   "translate": "Eat and drink 15% faster"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:consuming_speed",
+     "value": 0.15,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "a4": {
+  "title": {
+   "translate": "Comfort Food"
+  },
+  "description": {
+   "translate": "+10% healing received"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "a5": {
+  "title": {
+   "translate": "Full Belly"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a6": {
+  "title": {
+   "translate": "Family Table"
+  },
+  "description": {
+   "translate": "When you eat, players within 8 blocks get food and Regeneration too"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cake"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.family_table"
+    }
+   }
+  ]
+ },
+ "a7": {
+  "title": {
+   "translate": "Warm Bread"
+  },
+  "description": {
+   "translate": "+5% healing received"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "a8": {
+  "title": {
+   "translate": "Second Breakfast"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b1": {
+  "title": {
+   "translate": "Knife Skills"
+  },
+  "description": {
+   "translate": "+4% melee damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.04,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": {
+   "translate": "Fine Chop"
+  },
+  "description": {
+   "translate": "+5% attack speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_sword"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b3": {
+  "title": {
+   "translate": "Boning Cut"
+  },
+  "description": {
+   "translate": "+5% critical hit chance"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_sword"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_chance",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b4": {
+  "title": {
+   "translate": "Cleaver"
+  },
+  "description": {
+   "translate": "+10% axe damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_damage",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b5": {
+  "title": {
+   "translate": "Butcher"
+  },
+  "description": {
+   "translate": "+6% melee damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b6": {
+  "title": {
+   "translate": "Head Chef"
+  },
+  "description": {
+   "translate": "+8% melee damage\n+10% attack speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.08,
+     "operation": "multiply_total"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b7": {
+  "title": {
+   "translate": "Sharp Steel"
+  },
+  "description": {
+   "translate": "+3% melee damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.03,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b8": {
+  "title": {
+   "translate": "Firm Grip"
+  },
+  "description": {
+   "translate": "+3% attack speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_sword"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c1": {
+  "title": {
+   "translate": "Market Run"
+  },
+  "description": {
+   "translate": "+5% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c2": {
+  "title": {
+   "translate": "Lucky Find"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c3": {
+  "title": {
+   "translate": "Kitchen Rush"
+  },
+  "description": {
+   "translate": "+5% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c4": {
+  "title": {
+   "translate": "Oven Mitts"
+  },
+  "description": {
+   "translate": "+1 armor"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c5": {
+  "title": {
+   "translate": "Hot Kitchen"
+  },
+  "description": {
+   "translate": "+5% damage resistance"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:resistance",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "c6": {
+  "title": {
+   "translate": "Iron Stomach"
+  },
+  "description": {
+   "translate": "+4 health\n+15% healing received"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c7": {
+  "title": {
+   "translate": "Long Errand"
+  },
+  "description": {
+   "translate": "+3% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c8": {
+  "title": {
+   "translate": "Burnt Fingers"
+  },
+  "description": {
+   "translate": "You burn 20% shorter"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:campfire"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.burning_time",
+     "value": -0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d1": {
+  "title": {
+   "translate": "Big Ladle"
+  },
+  "description": {
+   "translate": "+0.5 block reach"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:scaffolding"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "d2": {
+  "title": {
+   "translate": "Salt and Smoke"
+  },
+  "description": {
+   "translate": "+5% healing received"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d3": {
+  "title": {
+   "translate": "Pantry"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "d4": {
+  "title": {
+   "translate": "Recipe Book"
+  },
+  "description": {
+   "translate": "+10% vanilla experience"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "d5": {
+  "title": {
+   "translate": "Leftovers"
+  },
+  "description": {
+   "translate": "A 15% chance to keep the food you eat"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bowl"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.leftovers"
+    }
+   }
+  ]
+ },
+ "d6": {
+  "title": {
+   "translate": "Packed Lunch"
+  },
+  "description": {
+   "translate": "Your cooked meals fill everyone who eats them 2 points more"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bundle"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.packed_lunch"
+    }
+   }
+  ]
+ },
+ "d7": {
+  "title": {
+   "translate": "Strong Stomach"
+  },
+  "description": {
+   "translate": "+10% healing from a full stomach"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "d8": {
+  "title": {
+   "translate": "Warm Hearth"
+  },
+  "description": {
+   "translate": "You and friends within 8 blocks heal slowly while you are near a burning campfire or stove"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:campfire"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.warm_hearth"
+    }
+   }
+  ]
+ },
+ "e1": {
+  "title": {
+   "translate": "Basket"
+  },
+  "description": {
+   "translate": "+3% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e2": {
+  "title": {
+   "translate": "Fishing Trip"
+  },
+  "description": {
+   "translate": "+10% swim speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "dolphins_grace"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e3": {
+  "title": {
+   "translate": "Berry Picker"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e4": {
+  "title": {
+   "translate": "Cast Iron"
+  },
+  "description": {
+   "translate": "+1 armor"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e5": {
+  "title": {
+   "translate": "Quick Lunch"
+  },
+  "description": {
+   "translate": "Eat and drink 10% faster"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:consuming_speed",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "e6": {
+  "title": {
+   "translate": "Guest Right"
+  },
+  "description": {
+   "translate": "+2 health\n+10% healing received\n+4% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e7": {
+  "title": {
+   "translate": "Smokehouse"
+  },
+  "description": {
+   "translate": "You burn 20% shorter"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:campfire"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.burning_time",
+     "value": -0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e8": {
+  "title": {
+   "translate": "Mead and Honey"
+  },
+  "description": {
+   "translate": "+10% healing from a full stomach"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ }
+}

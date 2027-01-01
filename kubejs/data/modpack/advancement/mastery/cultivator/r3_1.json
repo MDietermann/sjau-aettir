@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r2",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:iron_seeds"
+  },
+  "title": {
+   "translate": "Eight Furrows"
+  },
+  "description": {
+   "translate": "Harvest 8 kinds of mystical crops"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

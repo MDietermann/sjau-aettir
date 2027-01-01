@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/root",
+ "display": {
+  "icon": {
+   "id": "productivebees:honey_treat"
+  },
+  "title": {
+   "translate": "A Small Swarm"
+  },
+  "description": {
+   "translate": "Put 4 kinds of bees into your bee bag"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

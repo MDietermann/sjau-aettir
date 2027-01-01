@@ -1,0 +1,12 @@
+name = "mebahel-rpg-quest-5.1.0-neoforge-1.21.1.jar"
+filename = "mebahel-rpg-quest-5.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jNqtpcJu/versions/hwNPjzQD/mebahel-rpg-quest-5.1.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "a21742c6c5b0e27ff862412d47c8aa03bfe5f409fdf82b42f86036569ad730277cf00cb7b63f3ee1e37b701bb60f9c244f1d8378458bfdf19c32767177bc65a6"
+
+[update.modrinth]
+mod-id = "jNqtpcJu"
+version = "hwNPjzQD"

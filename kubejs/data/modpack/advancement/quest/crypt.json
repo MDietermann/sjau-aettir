@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structures": [
+         "mebahelcreaturesdraugr:draugr_bastion",
+         "mebahelcreaturesdraugr:draugr_crypt",
+         "mebahelcreaturesdraugr:draugr_fort",
+         "mebahelcreaturesdraugr:draugr_tower"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

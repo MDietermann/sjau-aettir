@@ -1,0 +1,10 @@
+{
+  "name": "Náttfari (Nightfarer)",
+  "description": "The first Nattfari sailed to Iceland with another man's crew, slipped away in the dark and lived there before anyone else did. He got no thanks and only one line in the saga. You think he had the right idea. A body made of pieces has a thousand ways through a gap, and by the time they shout, they are shouting at an empty room.\n\nYou can vanish for a few seconds. Monsters lose track of you until you strike.",
+  "icon": "minecraft:phantom_membrane",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:rogue_hide"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/r4",
+ "display": {
+  "icon": {
+   "id": "create:crushed_raw_iron"
+  },
+  "title": {
+   "translate": "Grind the Mountains"
+  },
+  "description": {
+   "translate": "Run crushing wheels at full speed"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

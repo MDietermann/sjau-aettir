@@ -1,0 +1,58 @@
+{
+  "content": {
+    "minecraft_bone": {
+      "type": "item",
+      "content": "minecraft:bone",
+      "amount": {
+        "min": 16,
+        "max": 48
+      },
+      "unitWorth": 80,
+      "rarity": "COMMON"
+    },
+    "mebahelcreaturesdraugr_draugr": {
+      "type": "entity",
+      "content": "mebahelcreaturesdraugr:draugr",
+      "amount": {
+        "min": 5,
+        "max": 15
+      },
+      "unitWorth": 450,
+      "rarity": "COMMON",
+      "timeMult": 6.0
+    },
+    "mebahelcreaturesdraugr_draugr_archer": {
+      "type": "entity",
+      "content": "mebahelcreaturesdraugr:draugr_archer",
+      "amount": {
+        "min": 5,
+        "max": 12
+      },
+      "unitWorth": 450,
+      "rarity": "COMMON",
+      "timeMult": 6.0
+    },
+    "mebahelcreaturesdraugr_draugr_wight": {
+      "type": "entity",
+      "content": "mebahelcreaturesdraugr:draugr_wight",
+      "amount": {
+        "min": 5,
+        "max": 10
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    },
+    "mebahelcreaturesdraugr_draugr_scourge": {
+      "type": "entity",
+      "content": "mebahelcreaturesdraugr:draugr_scourge",
+      "amount": {
+        "min": 5,
+        "max": 8
+      },
+      "unitWorth": 900,
+      "rarity": "RARE",
+      "timeMult": 6.0
+    }
+  }
+}

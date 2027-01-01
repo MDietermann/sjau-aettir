@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/r1",
+ "display": {
+  "icon": {
+   "id": "minecraft:honey_bottle"
+  },
+  "title": {
+   "translate": "Nursery"
+  },
+  "description": {
+   "translate": "Breed 8 bees"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

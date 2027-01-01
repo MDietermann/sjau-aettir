@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "title": {
+    "translate": "Rúnameistari (Runemaster)"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "ars_nouveau:novice_spell_book"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/end.png",
+  "starting_points": 1
+}

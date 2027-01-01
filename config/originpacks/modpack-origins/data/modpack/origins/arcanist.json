@@ -1,0 +1,15 @@
+{
+  "name": "Rúnameistari (Runemaster)",
+  "description": "Odin hung nine nights from the World Tree to learn the runes, and he paid an eye for wisdom. You only paid your eyebrows. The first spell you ever cast was an accident. The second one was not. You know what the old god knew: magic was never meant to be learned by heart. It was meant to be carved anew.\n\nOnly the Rúnameistari (Runemaster) can write and cast the spells of Ars Nouveau.",
+  "icon": "minecraft:enchanted_book",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:rune_skin",
+    "modpack:odins_thirst",
+    "modpack:price_of_knowing",
+    "modpack:second_ability",
+    "modpack:ultimate",
+    "modpack:arcanist_toolkit"
+  ]
+}

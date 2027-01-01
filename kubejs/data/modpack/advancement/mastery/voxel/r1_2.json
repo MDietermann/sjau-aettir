@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:book"
+  },
+  "title": {
+   "translate": "More than One Trick"
+  },
+  "description": {
+   "translate": "Own 4 Skin Deep skills, Swarm Form included"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

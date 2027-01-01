@@ -1,0 +1,20 @@
+{
+  "type": "neoorigins:starting_equipment",
+  "grant_id": "modpack_chef_toolkit",
+  "stacks": [
+    {
+      "item": "farmersdelight:flint_knife",
+      "count": 1
+    },
+    {
+      "item": "farmersdelight:cutting_board",
+      "count": 1
+    }
+  ],
+  "name": {
+    "translate": "Knife and Board"
+  },
+  "description": {
+    "translate": "Everything else can be found along the way. You start with a flint knife and a cutting board."
+  }
+}

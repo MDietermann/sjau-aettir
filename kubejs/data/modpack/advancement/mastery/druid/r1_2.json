@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/root",
+ "display": {
+  "icon": {
+   "id": "botania:mana_pool"
+  },
+  "title": {
+   "translate": "A Pool of Light"
+  },
+  "description": {
+   "translate": "Make a mana pool"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

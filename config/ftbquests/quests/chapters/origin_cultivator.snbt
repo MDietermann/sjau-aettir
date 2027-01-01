@@ -1,0 +1,898 @@
+{
+	id: "596A99F904E8E53A"
+	filename: "origin_cultivator"
+	group: "061C8E1C05710811"
+	order_index: 4
+	icon: {
+		id: "mysticalagriculture:inferium_essence"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "66F668AFF42D6425"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "mysticalagriculture:inferium_essence"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "029F04E7CFB6F472"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/root"
+					criterion: ""
+				}
+			]
+			rewards: []
+			size: 1.5d
+			shape: "hexagon"
+			invisible: true
+			invisible_until_tasks: 1
+		}
+		{
+			id: "161ED6E469D81C1A"
+			x: 2.0d
+			y: -1.75d
+			icon: {
+				id: "mysticalagriculture:inferium_seeds"
+				count: 1
+			}
+			dependencies: [
+				"66F668AFF42D6425"
+			]
+			tasks: [
+				{
+					id: "1CB8067346F00FCD"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r1_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2AABB2D58F309B2F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "179E17AAC5496217"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6FE13B56ACF0B46F"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "mysticalagriculture:infusion_altar"
+				count: 1
+			}
+			dependencies: [
+				"66F668AFF42D6425"
+			]
+			tasks: [
+				{
+					id: "40ED4B2899E0E4B0"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r1_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4ABC06AF8297BCBB"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "7C87C3050E6A41BE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1798B4ACCA9F2F4F"
+			x: 2.0d
+			y: 1.75d
+			icon: {
+				id: "mysticalagriculture:prudentium_essence"
+				count: 1
+			}
+			dependencies: [
+				"66F668AFF42D6425"
+			]
+			tasks: [
+				{
+					id: "402A71774344CAC4"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r1_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "46126168D0B8C433"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "13F1122E404C741B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7338A1876EEB6885"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_helmet"
+				count: 1
+			}
+			dependencies: [
+				"161ED6E469D81C1A"
+				"6FE13B56ACF0B46F"
+				"1798B4ACCA9F2F4F"
+			]
+			tasks: [
+				{
+					id: "39DDAEA862ED4AA0"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5109D17527C053E1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "52B1E07340E535AB"
+					type: "item"
+					item: {
+						id: "minecraft:bone_meal"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "322810D7A3CF9AD4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "48C3BDB93CAAA2DD"
+			x: 6.0d
+			y: -1.75d
+			icon: {
+				id: "mysticalagriculture:nature_seeds"
+				count: 1
+			}
+			dependencies: [
+				"7338A1876EEB6885"
+			]
+			tasks: [
+				{
+					id: "65E867549730EBC0"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r2_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "25C12113D9F19885"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "788AB8ED9CE71F5D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "21AEF1A4D927BCB7"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "mysticalagriculture:tertium_essence"
+				count: 1
+			}
+			dependencies: [
+				"7338A1876EEB6885"
+			]
+			tasks: [
+				{
+					id: "6C9D0CE172DBFA7F"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r2_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "70A15E02297CE040"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "43B18E77C8650CE9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "12C4B705618306E0"
+			x: 6.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:hay_block"
+				count: 1
+			}
+			dependencies: [
+				"7338A1876EEB6885"
+			]
+			tasks: [
+				{
+					id: "4213B6B46E844EA1"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r2_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7A1FA44787CDC86E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "03B1133F48C26985"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1418D297B6A12E3F"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			dependencies: [
+				"48C3BDB93CAAA2DD"
+				"21AEF1A4D927BCB7"
+				"12C4B705618306E0"
+			]
+			tasks: [
+				{
+					id: "4A2000F94D75209D"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5CD9CB2BE647402E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "23C379CBEF9AE402"
+					type: "item"
+					item: {
+						id: "minecraft:bone_meal"
+						count: 1
+					}
+					count: 64
+				}
+				{
+					id: "1A81544FC85617CF"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "72C38EE9E5055789"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6086341E5DCEAE6D"
+			x: 10.0d
+			y: -1.75d
+			icon: {
+				id: "mysticalagriculture:iron_seeds"
+				count: 1
+			}
+			dependencies: [
+				"1418D297B6A12E3F"
+			]
+			tasks: [
+				{
+					id: "2AF018E674D65E44"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r3_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0CAE2B6B1B9D8A33"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2481411CC41B01F7"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0DA39D7E6A529646"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "mysticalagriculture:imperium_essence"
+				count: 1
+			}
+			dependencies: [
+				"1418D297B6A12E3F"
+			]
+			tasks: [
+				{
+					id: "5084812CDEE66F2F"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r3_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0862C165E7FE23C2"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "40EB2E5BE9298742"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "56F5A87CE16DAB0E"
+			x: 10.0d
+			y: 1.75d
+			icon: {
+				id: "mysticalagriculture:tinkering_table"
+				count: 1
+			}
+			dependencies: [
+				"1418D297B6A12E3F"
+			]
+			tasks: [
+				{
+					id: "4E594B6840BF4D82"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r3_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "10127CDE6806F888"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5855C51A41969E8F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "32784CDB4EAD5C61"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"6086341E5DCEAE6D"
+				"0DA39D7E6A529646"
+				"56F5A87CE16DAB0E"
+			]
+			tasks: [
+				{
+					id: "283FF50023BAD0BD"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "723C84237C072552"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "0E9630646A623BC1"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "7F5ED8EB78ABF292"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0DC8575E24283A4C"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6C56BCD754EE4C01"
+			x: 14.0d
+			y: -1.75d
+			icon: {
+				id: "mysticalagriculture:diamond_seeds"
+				count: 1
+			}
+			dependencies: [
+				"32784CDB4EAD5C61"
+			]
+			tasks: [
+				{
+					id: "4FD21780324DE4EB"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r4_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "33969F42BB479C24"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6DD51C52F99E254F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3B37171E6A62492D"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "2F9F3C33DBD721B8"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "mysticalagriculture:supremium_essence"
+				count: 1
+			}
+			dependencies: [
+				"32784CDB4EAD5C61"
+			]
+			tasks: [
+				{
+					id: "6BFBAA43BFB178DE"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r4_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "17227F731A987262"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "416DF50D16A6B1E5"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "42A9FB52A6A04A6D"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0E6E314F633FE282"
+			x: 14.0d
+			y: 1.75d
+			icon: {
+				id: "mysticalagriculture:supremium_scythe"
+				count: 1
+			}
+			dependencies: [
+				"32784CDB4EAD5C61"
+			]
+			tasks: [
+				{
+					id: "25C99C087F1B6477"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r4_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2379CB8E1670EC79"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "1385DD3DC1705477"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1FB265AFC2F29B3D"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "61582F68101C9A05"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_helmet"
+				count: 1
+			}
+			dependencies: [
+				"6C56BCD754EE4C01"
+				"2F9F3C33DBD721B8"
+				"0E6E314F633FE282"
+			]
+			tasks: [
+				{
+					id: "702C9FD434F4AE78"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r4"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0A45F5D68E32F1A5"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2EFFC688508FC835"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "184DE744AE987276"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1F5EA2F7041E5402"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "15B3A92D126F24D5"
+			x: 18.0d
+			y: -1.75d
+			icon: {
+				id: "mysticalagriculture:awakened_supremium_essence"
+				count: 1
+			}
+			dependencies: [
+				"61582F68101C9A05"
+			]
+			tasks: [
+				{
+					id: "0C772C4E82A997D4"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r5_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3ACB788EAB5F2A76"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "73000061BF629905"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "57E702A958F906BE"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "5554A6465F8097B3"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				id: "mysticalagriculture:netherite_seeds"
+				count: 1
+			}
+			dependencies: [
+				"61582F68101C9A05"
+			]
+			tasks: [
+				{
+					id: "1156C4DFDC217211"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r5_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C093C325FB5888A"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7274F0497C372B83"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4E3992411E6F3377"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0AFB3EFA367BC352"
+			x: 18.0d
+			y: 1.75d
+			icon: {
+				id: "mysticalagriculture:master_infusion_crystal"
+				count: 1
+			}
+			dependencies: [
+				"61582F68101C9A05"
+			]
+			tasks: [
+				{
+					id: "77D38332DAC9F8E1"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r5_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4029EF8F6134C761"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7F90DFAE2AD76257"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "59C1C6F4296BF728"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "79D4EF36B509AA25"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_helmet"
+				count: 1
+			}
+			dependencies: [
+				"15B3A92D126F24D5"
+				"5554A6465F8097B3"
+				"0AFB3EFA367BC352"
+			]
+			tasks: [
+				{
+					id: "5379598EE6CAB63E"
+					type: "advancement"
+					advancement: "modpack:mastery/cultivator/r5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0D09F79278171F32"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5C83943B029D8531"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "4D556436A1A7D372"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2989F23B3502CEEF"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+	]
+}

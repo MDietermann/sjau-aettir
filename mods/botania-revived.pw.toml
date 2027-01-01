@@ -1,0 +1,8 @@
+name = "BotaniaRevived-1.21.1-3.0.9-NeoForge.jar"
+filename = "BotaniaRevived-1.21.1-3.0.9-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Velron-Devs/Botania-Revived/releases/download/v3.0.9-build.44/Botania.Revived-1.21.1-3.0.9-NeoForge.jar"
+hash-format = "sha512"
+hash = "3b5084ef67c26c1b0d4610863195dd2f78ef185191d5b85d99ca54294557f4fd0b1d597e2df60fec0ba63fbe9af6e88e4f22b550b54843f2565ad5eb2f59fcb3"

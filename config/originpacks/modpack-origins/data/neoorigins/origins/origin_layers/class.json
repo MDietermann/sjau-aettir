@@ -1,0 +1,92 @@
+{
+  "replace": true,
+  "order": 2,
+  "name": "origins.layer.class",
+  "origins": [
+    {
+      "condition": {
+        "type": "neoorigins:origin",
+        "layer": "neoorigins:origin",
+        "origin": "modpack:voxel"
+      },
+      "origins": [
+        "modpack:voxelmancer",
+        "modpack:rogue",
+        "modpack:illusionist"
+      ]
+    },
+    {
+      "condition": {
+        "type": "neoorigins:origin",
+        "layer": "neoorigins:origin",
+        "origin": "modpack:chef"
+      },
+      "origins": [
+        "modpack:feastmaster",
+        "modpack:chef_berserker",
+        "modpack:chef_rogue"
+      ]
+    },
+    {
+      "condition": {
+        "type": "neoorigins:origin",
+        "layer": "neoorigins:origin",
+        "origin": "modpack:tinkerer"
+      },
+      "origins": [
+        "modpack:engineer",
+        "modpack:guardian",
+        "modpack:ranger"
+      ]
+    },
+    {
+      "condition": {
+        "type": "neoorigins:origin",
+        "layer": "neoorigins:origin",
+        "origin": "modpack:arcanist"
+      },
+      "origins": [
+        "modpack:runecaster",
+        "modpack:arcanist_illusionist",
+        "modpack:duelist"
+      ]
+    },
+    {
+      "condition": {
+        "type": "neoorigins:origin",
+        "layer": "neoorigins:origin",
+        "origin": "modpack:cultivator"
+      },
+      "origins": [
+        "modpack:essencebound",
+        "modpack:cultivator_guardian",
+        "modpack:cultivator_berserker"
+      ]
+    },
+    {
+      "condition": {
+        "type": "neoorigins:origin",
+        "layer": "neoorigins:origin",
+        "origin": "modpack:beekeeper"
+      },
+      "origins": [
+        "modpack:hive_commander",
+        "modpack:beekeeper_ranger",
+        "modpack:cleric"
+      ]
+    },
+    {
+      "condition": {
+        "type": "neoorigins:origin",
+        "layer": "neoorigins:origin",
+        "origin": "modpack:druid"
+      },
+      "origins": [
+        "modpack:shapeshifter",
+        "modpack:druid_cleric",
+        "modpack:druid_duelist"
+      ]
+    }
+  ],
+  "enabled": true
+}

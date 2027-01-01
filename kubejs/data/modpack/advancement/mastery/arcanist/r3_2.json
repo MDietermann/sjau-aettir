@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r2",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:ritual_brazier"
+  },
+  "title": {
+   "translate": "Fire that Listens"
+  },
+  "description": {
+   "translate": "Make a ritual brazier"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

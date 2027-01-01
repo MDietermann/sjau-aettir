@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:feast_throw",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Order Up"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to throw a steaming dish. Where it lands, monsters are scalded and catch fire, while you and your friends get Regeneration and Strength for 5 seconds. Ready again after 10 seconds."
+  }
+}

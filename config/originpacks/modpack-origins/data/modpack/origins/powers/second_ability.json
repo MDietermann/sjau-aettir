@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:second_ability",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Second Ability"
+  },
+  "description": {
+    "translate": "Every class has a second ability on X. You learn it in the class tree (K), five points towards the middle."
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r1",
+ "display": {
+  "icon": {
+   "id": "minecraft:writable_book"
+  },
+  "title": {
+   "translate": "A Handful of Selves"
+  },
+  "description": {
+   "translate": "Own 8 Skin Deep skills"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:slime_ball"
+  },
+  "title": {
+   "translate": "Come Apart"
+  },
+  "description": {
+   "translate": "Spend 10 minutes in swarm form"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

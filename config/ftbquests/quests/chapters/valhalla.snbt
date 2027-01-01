@@ -1,0 +1,1272 @@
+{
+	id: "13555632B3801227"
+	filename: "valhalla"
+	group: "4886C7855E6788F4"
+	order_index: 7
+	icon: {
+		id: "simplyswords:mjolnir"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "0EDDF9C0D432ECD2"
+			x: 0
+			y: 0
+			icon: {
+				id: "vikings:viking_sword"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "34D092E40DF15449"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5B66E9823F6058C1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "5316A45564D8432A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "65FE13618F4AF45D"
+			x: 4
+			y: 0
+			icon: {
+				id: "vikings:valhalla"
+				count: 1
+			}
+			dependencies: [
+				"0EDDF9C0D432ECD2"
+				"53A2F1B44E692954"
+				"43EBB4465A8D2FBB"
+				"1E12EAE95917D889"
+				"67461B9836C8398E"
+				"35DBB5009BA8A970"
+			]
+			tasks: [
+				{
+					id: "3D8707299DB85873"
+					type: "item"
+					item: {
+						id: "vikings:valhalla"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "313F0C12797D6D9F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5146B85051FB0583"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3D9A8C202C003F66"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "5BC2FF89C707BEE5"
+			x: 5.5d
+			y: 0
+			icon: {
+				id: "vikings:hardcloud"
+				count: 1
+			}
+			dependencies: [
+				"65FE13618F4AF45D"
+			]
+			tasks: [
+				{
+					id: "551588B0F41FF72E"
+					type: "item"
+					item: {
+						id: "vikings:hardcloud"
+						count: 1
+					}
+					count: 14L
+				}
+			]
+			rewards: [
+				{
+					id: "230650B25B73BFB6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "45DE9806F2D404D2"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "1F76F3CC81A0EA34"
+			x: 7
+			y: 0
+			icon: {
+				id: "vikings:valhalla"
+				count: 1
+			}
+			dependencies: [
+				"5BC2FF89C707BEE5"
+			]
+			tasks: [
+				{
+					id: "4AF5294936C4CF98"
+					type: "dimension"
+					dimension: "vikings:valhalla"
+				}
+			]
+			rewards: [
+				{
+					id: "759F67A7B8687EDE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "449DE7743EB2F15E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7183D49D261C899A"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "498B19B416316B6C"
+			x: 8.5d
+			y: 0
+			icon: {
+				id: "vikings:odintoken"
+				count: 1
+			}
+			dependencies: [
+				"1F76F3CC81A0EA34"
+			]
+			tasks: [
+				{
+					id: "189D9CB9BDC2BE3A"
+					type: "advancement"
+					advancement: "vikings:defeat_odin"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5930A054CCB2AFFA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "4238F4A284B82CDC"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "49B36DDF7C6496CE"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "252D1B9DD103EA22"
+			x: 10
+			y: 0
+			icon: {
+				id: "vikings:ragnarokshard"
+				count: 1
+			}
+			dependencies: [
+				"498B19B416316B6C"
+			]
+			tasks: [
+				{
+					id: "68B24DE4B7399A6C"
+					type: "advancement"
+					advancement: "vikings:defeat_ragnarok"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1DA64BC8A854B883"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "69C373360553210C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "6EFE13851D50CB79"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "2904BA2E0E21B805"
+			x: 12
+			y: 0
+			icon: {
+				id: "minecraft:oak_sapling"
+				count: 1
+			}
+			dependencies: [
+				"252D1B9DD103EA22"
+				"498B19B416316B6C"
+				"252D1B9DD103EA22"
+			]
+			tasks: [
+				{
+					id: "722B96DAA017FF1B"
+					type: "advancement"
+					advancement: "cataclysm:kill_all_bosses"
+					criterion: ""
+				}
+				{
+					id: "7A4BEF504D2EBC39"
+					type: "advancement"
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "76DF5EDE889CE010"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "56DEA3A5274F2FE3"
+					type: "item"
+					item: {
+						id: "minecraft:nether_star"
+						count: 1
+					}
+					count: 2
+				}
+				{
+					id: "7F6ED188BBDD4DEB"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_diamond"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6AD4350E9567956F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "70B58ED2F98E5911"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "53A2F1B44E692954"
+			x: 2
+			y: -3
+			icon: {
+				id: "minecraft:lightning_rod"
+				count: 1
+			}
+			dependencies: [
+				"0EDDF9C0D432ECD2"
+			]
+			tasks: [
+				{
+					id: "6DBC71483FEFE2CB"
+					type: "advancement"
+					advancement: "vikings:defeatthor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "78CC06CCD42BDB53"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "299A87D6D375DAB1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "518466CA7FDFEF06"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "0A2EF2DF0E5E47E9"
+			x: 8.5d
+			y: -1.5d
+			icon: {
+				id: "minecraft:soul_lantern"
+				count: 1
+			}
+			dependencies: [
+				"1F76F3CC81A0EA34"
+			]
+			tasks: [
+				{
+					id: "49D9C9ED3E1FE606"
+					type: "advancement"
+					advancement: "vikings:warbiome"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3457FC7873713AB8"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "4BB0876753FDE07E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7CD235D727FC17E0"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "43EBB4465A8D2FBB"
+			x: 2
+			y: -1.5d
+			icon: {
+				id: "minecraft:carved_pumpkin"
+				count: 1
+			}
+			dependencies: [
+				"0EDDF9C0D432ECD2"
+			]
+			tasks: [
+				{
+					id: "22F47CDF6872D9E7"
+					type: "advancement"
+					advancement: "vikings:fsf"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1B3E4DD5BB28883E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "40E055166CC06522"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "25B174390CEB6FFF"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "06785AB311A0A4AF"
+			x: 8.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:cherry_leaves"
+				count: 1
+			}
+			dependencies: [
+				"1F76F3CC81A0EA34"
+			]
+			tasks: [
+				{
+					id: "48577FC6630B7795"
+					type: "advancement"
+					advancement: "vikings:enchanted_biome"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4A6027A85FE748A0"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5ECD0DB90104770D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "02BBB519BADE5DDE"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "1E12EAE95917D889"
+			x: 2
+			y: 0
+			icon: {
+				id: "minecraft:feather"
+				count: 1
+			}
+			dependencies: [
+				"0EDDF9C0D432ECD2"
+			]
+			tasks: [
+				{
+					id: "3BE18B26D00EF761"
+					type: "advancement"
+					advancement: "vikings:defeatfreya"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "393235C585F2DD71"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "60FE8685E8D75E19"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "68A94898D4122348"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "0074E614B2628555"
+			x: 8.5d
+			y: 3
+			icon: {
+				id: "vikings:godingot"
+				count: 1
+			}
+			dependencies: [
+				"1F76F3CC81A0EA34"
+			]
+			tasks: [
+				{
+					id: "49331E60BC2FD90A"
+					type: "advancement"
+					advancement: "vikings:god_ingott"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7FA7B33F505C5D14"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "21F8EC18F3AE2899"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3D58C2FBF795FB58"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "67461B9836C8398E"
+			x: 2
+			y: 1.5d
+			icon: {
+				id: "minecraft:shield"
+				count: 1
+			}
+			dependencies: [
+				"0EDDF9C0D432ECD2"
+			]
+			tasks: [
+				{
+					id: "7DBAF9E5171DB4CC"
+					type: "advancement"
+					advancement: "vikings:defeattyr"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2D5E270A727B6C82"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "39BBC921CEE9D51D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "74F7EA0CBA07FD38"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "35DBB5009BA8A970"
+			x: 2
+			y: 3
+			icon: {
+				id: "minecraft:nautilus_shell"
+				count: 1
+			}
+			dependencies: [
+				"0EDDF9C0D432ECD2"
+			]
+			tasks: [
+				{
+					id: "50B31083B00FDC02"
+					type: "kill"
+					entity: "vikings:gh"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "63F2A804ED97543D"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6CFA8B38E5605C33"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "430BA337598C8072"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "47FD6E535C41D707"
+			x: 0
+			y: 9.5d
+			icon: {
+				id: "cataclysm:mech_eye"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "6AD78581A2BB2D16"
+					type: "advancement"
+					advancement: "cataclysm:find_ancient_factory"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7F485C1392CA9301"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7136732C841D52E9"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3FA9E4FF5E8A2FA3"
+			x: 2
+			y: 5
+			icon: {
+				id: "cataclysm:witherite_ingot"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "312F6E2065671706"
+					type: "advancement"
+					advancement: "cataclysm:kill_harbinger"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60D9A336B8919273"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "2AA0A7E4DFDF4CF9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "099800500177D86E"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "6BE084BB9774FA1C"
+			x: 2
+			y: 6.5d
+			icon: {
+				id: "cataclysm:monstrous_eye"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "2129E555AC65C39B"
+					type: "advancement"
+					advancement: "cataclysm:find_soul_black_smith"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3E3C101960E9BBFE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "56EC8C2B705461CA"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "467AD94682D9B40F"
+			x: 3.5d
+			y: 6.5d
+			icon: {
+				id: "cataclysm:monstrous_horn"
+				count: 1
+			}
+			dependencies: [
+				"6BE084BB9774FA1C"
+			]
+			tasks: [
+				{
+					id: "36845657C8F359AF"
+					type: "advancement"
+					advancement: "cataclysm:kill_monstrosity"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "17E337364D99E269"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "141CD2A22C05B94E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "13245283A08F64FB"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "2C15C20CE00A6440"
+			x: 2
+			y: 8
+			icon: {
+				id: "cataclysm:flame_eye"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "053FB06BD4304012"
+					type: "advancement"
+					advancement: "cataclysm:find_burning_arena"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0F4B30B1F75ECBC9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2683625A7D9166F4"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "30F01DA2829E9A99"
+			x: 3.5d
+			y: 8
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+				count: 1
+			}
+			dependencies: [
+				"2C15C20CE00A6440"
+			]
+			tasks: [
+				{
+					id: "78CE2A15FC2ABDC5"
+					type: "advancement"
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "30E965E50B0E7323"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "4E271D9D792976E6"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7415E7EDDE721D3E"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "6396C0D07511EC1D"
+			x: 2
+			y: 9.5d
+			icon: {
+				id: "cataclysm:void_eye"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "69F6DAB7F32B2827"
+					type: "advancement"
+					advancement: "cataclysm:find_ruined_citadel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E2BE11800F15B1E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "24A0D5DEF12CA052"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2966207F897FE450"
+			x: 3.5d
+			y: 9.5d
+			icon: {
+				id: "cataclysm:gauntlet_of_guard"
+				count: 1
+			}
+			dependencies: [
+				"6396C0D07511EC1D"
+			]
+			tasks: [
+				{
+					id: "0FCA8F6650504009"
+					type: "advancement"
+					advancement: "cataclysm:kill_ender_guardian"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60E926E2EB00332B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "30FEA07CDEF03A0B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5ED5A53C34009A01"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "31A3E197EB1C5413"
+			x: 2
+			y: 11
+			icon: {
+				id: "cataclysm:desert_eye"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "2E239377C362E748"
+					type: "advancement"
+					advancement: "cataclysm:find_cursed_pyramid"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "60390648E9C04A3B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0ED9B169EADFD150"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "75084F3CA2320097"
+			x: 3.5d
+			y: 11
+			icon: {
+				id: "cataclysm:necklace_of_the_desert"
+				count: 1
+			}
+			dependencies: [
+				"31A3E197EB1C5413"
+			]
+			tasks: [
+				{
+					id: "6387D013D5E95E55"
+					type: "advancement"
+					advancement: "cataclysm:kill_remnant"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4FC232C44CC6CCAA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7B5513AA4BE9A0BF"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "76C1A2155E8062F2"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "229A8D7D40555BA0"
+			x: 2
+			y: 12.5d
+			icon: {
+				id: "cataclysm:abyss_eye"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "6FFD2185656F294F"
+					type: "advancement"
+					advancement: "cataclysm:find_sunken_city"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6357954ACF3E4053"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "7952BC69F819604E"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "52770CD62E52C0DE"
+			x: 3.5d
+			y: 12.5d
+			icon: {
+				id: "cataclysm:abyssal_sacrifice"
+				count: 1
+			}
+			dependencies: [
+				"229A8D7D40555BA0"
+			]
+			tasks: [
+				{
+					id: "1BE965C61F69ABED"
+					type: "advancement"
+					advancement: "cataclysm:kill_leviathan"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1BDBA34915D4C432"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "65D9FFA24107B4E3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "468B5C1CB518D140"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "35A8EE79A9F41BF0"
+			x: 2
+			y: 14
+			icon: {
+				id: "cataclysm:cursed_eye"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "7D5D21FFAA90F69B"
+					type: "advancement"
+					advancement: "cataclysm:find_frosted_prison"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "227C0426D6814AD2"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "372E39C68F0A0DE3"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "766B77D980E8B68E"
+			x: 3.5d
+			y: 14
+			icon: {
+				id: "cataclysm:cursium_ingot"
+				count: 1
+			}
+			dependencies: [
+				"35A8EE79A9F41BF0"
+			]
+			tasks: [
+				{
+					id: "48E1EA0E1905EBCF"
+					type: "advancement"
+					advancement: "cataclysm:kill_maledictus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A772614CC1780EA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "4AB6713961B43B53"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "79316F8DFDEB4320"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "11635C0DF2FDF693"
+			x: 0
+			y: 11.5d
+			icon: {
+				id: "cataclysm:storm_eye"
+				count: 1
+			}
+			dependencies: [
+				"47FD6E535C41D707"
+			]
+			tasks: [
+				{
+					id: "61F222581A5D1535"
+					type: "advancement"
+					advancement: "cataclysm:find_acropolis"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0B5AEF1708849E2C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6B4589D6AC35401E"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "619E8E3231DC4863"
+			x: 0
+			y: 13
+			icon: {
+				id: "cataclysm:essence_of_the_storm"
+				count: 1
+			}
+			dependencies: [
+				"11635C0DF2FDF693"
+			]
+			tasks: [
+				{
+					id: "0F7660D4CCE0FA0D"
+					type: "advancement"
+					advancement: "cataclysm:kill_scylla"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5218EB66AB282C65"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "0B3B5203419F2B34"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "700C8DCF17CE4894"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+	]
+}

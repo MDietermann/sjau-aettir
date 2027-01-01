@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:shape_change",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Three Skins"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to become a wolf: you run 30% faster and bite harder. Sneak and press it to become a bear with 4 more hearts and more armor. Jump and press it to leap up as a hawk and glide. You can change between them for 20 seconds, and the same form again turns you back. Ready again 15 seconds after that."
+  }
+}

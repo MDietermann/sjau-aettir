@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r4",
+ "display": {
+  "icon": {
+   "id": "minecraft:netherite_helmet"
+  },
+  "title": {
+   "translate": "Rank 5: Legend"
+  },
+  "description": {
+   "translate": "Do two of the three tasks. Then you can use all your points."
+  },
+  "frame": "challenge",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

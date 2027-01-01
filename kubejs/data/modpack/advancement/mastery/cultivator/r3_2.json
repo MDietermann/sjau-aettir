@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r2",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:imperium_essence"
+  },
+  "title": {
+   "translate": "Fourth Essence"
+  },
+  "description": {
+   "translate": "Make imperium essence"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

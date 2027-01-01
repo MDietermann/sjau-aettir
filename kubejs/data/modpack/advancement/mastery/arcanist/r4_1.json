@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/arcanist/r3",
+ "display": {
+  "icon": {
+   "id": "ars_nouveau:familiar_starbuncle"
+  },
+  "title": {
+   "translate": "Huginn's Cousin"
+  },
+  "description": {
+   "translate": "Bind a familiar"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

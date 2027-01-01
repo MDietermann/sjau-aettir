@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/tinkerer/root",
+ "display": {
+  "icon": {
+   "id": "create:large_cogwheel"
+  },
+  "title": {
+   "translate": "Big Wheel, Small Wheel"
+  },
+  "description": {
+   "translate": "Connect a large cogwheel to a small one"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

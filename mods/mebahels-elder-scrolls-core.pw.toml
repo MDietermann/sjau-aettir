@@ -1,0 +1,12 @@
+name = "mebahel-elder-scrolls-core-1.4.6-neoforge-1.21.1.jar"
+filename = "mebahel-elder-scrolls-core-1.4.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HZwC68Ys/versions/ef3JJiHS/mebahel-elder-scrolls-core-1.4.6-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "9759fd1ee875ec0c6e5312a40a5680f9c2cff496143d1988cb3e53846f9c9849d2eb08c7b2bd5eceb85b346ff323e06513956f13a880f2850e591c343689817f"
+
+[update.modrinth]
+mod-id = "HZwC68Ys"
+version = "ef3JJiHS"

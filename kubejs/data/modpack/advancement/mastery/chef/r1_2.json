@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/root",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:cutting_board"
+  },
+  "title": {
+   "translate": "Mind Your Fingers"
+  },
+  "description": {
+   "translate": "Cut something on a cutting board"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

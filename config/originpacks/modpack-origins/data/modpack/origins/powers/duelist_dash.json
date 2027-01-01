@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:duelist_dash",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "First Cut"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to dash forward and cut every enemy on the way. Ready again after 6 seconds."
+  }
+}

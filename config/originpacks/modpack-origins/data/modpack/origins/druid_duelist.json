@@ -1,0 +1,10 @@
+{
+  "name": "Hólmgöngumaðr (Holmganger)",
+  "description": "Watch a heron. It stands in the water until everyone has forgotten it, then there is one movement and the fish is gone. You practiced beside it for a year. On the dueling cloak they call you slow, up to the moment you move.\n\nYou can dash through your enemies and cut them on the way.",
+  "icon": "minecraft:golden_sword",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:duelist_dash"
+  ]
+}

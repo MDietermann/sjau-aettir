@@ -1,0 +1,16 @@
+{
+  "name": "Lokaburr (Lokiborn)",
+  "description": "Nobody remembers your real face, and your father would be proud. Loki was a salmon, a mare and an old woman, all before supper. You went further: your body is ten thousand tiny cubes that agreed to stand together. When danger comes close, they simply stop agreeing, and you are already smiling from somewhere else. The cracks between the nine worlds are wide enough for a cube, so you built your home in one of them.\n\nOnly the Lokaburr (Lokiborn) can use the powers of Skin Deep, jump between worlds and own an island in Ginnungagap. Its keys are O and P.",
+  "icon": "minecraft:slime_block",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:never_there",
+    "modpack:light_pieces",
+    "modpack:loose_fit",
+    "modpack:second_ability",
+    "modpack:ultimate",
+    "modpack:world_jump",
+    "modpack:world_bend"
+  ]
+}

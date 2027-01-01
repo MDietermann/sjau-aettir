@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r1",
+ "display": {
+  "icon": {
+   "id": "botania:runic_altar"
+  },
+  "title": {
+   "translate": "Rune on Living Rock"
+  },
+  "description": {
+   "translate": "Make a rune on the runic altar"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

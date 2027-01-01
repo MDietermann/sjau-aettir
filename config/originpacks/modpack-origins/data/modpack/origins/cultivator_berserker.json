@@ -1,0 +1,10 @@
+{
+  "name": "Berserkr (Berserker)",
+  "description": "Folk think farmers are gentle. Folk have never seen someone find goats in the winter wheat. There is a red place behind your eyes where the scythe swings by itself, and it has been a very long, very dry summer.\n\nYou can fly into a rage. You hit harder and run faster, but blows hurt you more.",
+  "icon": "minecraft:iron_axe",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:berserk_rage"
+  ]
+}

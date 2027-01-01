@@ -1,0 +1,711 @@
+{
+	id: "6E769A31C5CD515C"
+	filename: "nether"
+	group: "4886C7855E6788F4"
+	order_index: 5
+	icon: {
+		id: "minecraft:netherrack"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "5E76029E864E59CE"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:flint_and_steel"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "28D242C5D3CB0C83"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "35ED13BC508FBCA1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "51397D7EC96169D6"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "58BC20835193A149"
+			x: 1.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:nether_bricks"
+				count: 1
+			}
+			dependencies: [
+				"5E76029E864E59CE"
+			]
+			tasks: [
+				{
+					id: "24CBA481A7D21F7C"
+					type: "advancement"
+					advancement: "minecraft:nether/find_fortress"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "521795FD1534EDB5"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2B1A49B74552F9EA"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "128E0D3E20227447"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:blaze_rod"
+				count: 1
+			}
+			dependencies: [
+				"58BC20835193A149"
+			]
+			tasks: [
+				{
+					id: "0DE75426D3A5FE7E"
+					type: "advancement"
+					advancement: "minecraft:nether/obtain_blaze_rod"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5C50309A0CB8F6CA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "11CDDD7664FA3FF8"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "06B6022EA4A4CE8E"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:brewing_stand"
+				count: 1
+			}
+			dependencies: [
+				"128E0D3E20227447"
+			]
+			tasks: [
+				{
+					id: "6978314D558675EB"
+					type: "advancement"
+					advancement: "minecraft:nether/brew_potion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7056C42C67C41487"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "50401D7FBB286E19"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "087608D8EC900853"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+				count: 1
+			}
+			dependencies: [
+				"06B6022EA4A4CE8E"
+			]
+			tasks: [
+				{
+					id: "7101E68459DDA21F"
+					type: "advancement"
+					advancement: "minecraft:nether/summon_wither"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0B7490C3DBDB0FC6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "599A10A971CC5317"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0D369EA02EB4946B"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+		{
+			id: "500BF64669EECAFA"
+			x: 1.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:gold_ingot"
+				count: 1
+			}
+			dependencies: [
+				"5E76029E864E59CE"
+			]
+			tasks: [
+				{
+					id: "0D4564B38B14768B"
+					type: "advancement"
+					advancement: "minecraft:nether/loot_bastion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "78BE162D2F83A0A6"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6C4935E88736E071"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "488155E73C1F7A83"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "55118B78A940A81E"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:ancient_debris"
+				count: 1
+			}
+			dependencies: [
+				"500BF64669EECAFA"
+			]
+			tasks: [
+				{
+					id: "738607D60E33918F"
+					type: "advancement"
+					advancement: "minecraft:nether/obtain_ancient_debris"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7A754B4BD945201E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "4910512B4C0A145F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "79027D86222B90AC"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "19100119A0A20C2E"
+			x: 4.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:netherite_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"55118B78A940A81E"
+			]
+			tasks: [
+				{
+					id: "3BDFB3D5E10DABA7"
+					type: "advancement"
+					advancement: "minecraft:nether/netherite_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "74F7B54E5BB4F7B7"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5C6A7B90311DC040"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2A901549CBC9D3D6"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+		}
+		{
+			id: "057D6D2DEAE851FA"
+			x: 1.5d
+			y: -1.5d
+			icon: {
+				id: "betternether:cincinnasite_ingot"
+				count: 1
+			}
+			dependencies: [
+				"5E76029E864E59CE"
+			]
+			tasks: [
+				{
+					id: "082EABD0A58136A7"
+					type: "advancement"
+					advancement: "betternether:cincinnasite_ore"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "24D701F02D23B547"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5C4CC398FB4B858B"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "5C901BE1CA03CDBE"
+			x: 3.0d
+			y: -1.5d
+			icon: {
+				id: "betternether:cincinnasite_forge"
+				count: 1
+			}
+			dependencies: [
+				"057D6D2DEAE851FA"
+			]
+			tasks: [
+				{
+					id: "322ACBCD82D6C192"
+					type: "advancement"
+					advancement: "betternether:cincinnasite_forge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64A40DE822304C10"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0DFB1022D07E34CD"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "1496593DF739D183"
+			x: 4.5d
+			y: -1.5d
+			icon: {
+				id: "betternether:cincinnasite_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"5C901BE1CA03CDBE"
+			]
+			tasks: [
+				{
+					id: "12D968D400A3567B"
+					type: "advancement"
+					advancement: "betternether:cincinnasite_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7C00201EFB0C30FE"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6C9CD93C8DF75E23"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2F8344384393EC6E"
+			x: 6.0d
+			y: -1.5d
+			icon: {
+				id: "betternether:cincinnasite_diamond_upgrade_smithing_template"
+				count: 1
+			}
+			dependencies: [
+				"1496593DF739D183"
+			]
+			tasks: [
+				{
+					id: "136A11A5580F2414"
+					type: "advancement"
+					advancement: "betternether:cincinnasite_diamond"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0D7A8E03DB87D2AB"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7E1BC66AFC9A1120"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "43D6D1279142992F"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "0EF586D994069693"
+			x: 1.5d
+			y: 3.0d
+			icon: {
+				id: "betternether:nether_ruby"
+				count: 1
+			}
+			dependencies: [
+				"5E76029E864E59CE"
+			]
+			tasks: [
+				{
+					id: "01C010462D37B640"
+					type: "advancement"
+					advancement: "betternether:ruby_ore"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "45E7E23CC15C17D8"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6A22DD5415400DFD"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "566DFCC751FC7548"
+			x: 3.0d
+			y: 3.0d
+			icon: {
+				id: "betternether:nether_ruby_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"0EF586D994069693"
+			]
+			tasks: [
+				{
+					id: "03F921163DDD929D"
+					type: "advancement"
+					advancement: "betternether:ruby_gear"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1F40BD5D1D95C878"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "3161174976C409F2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5A8F7B1B5DFF50F8"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "350B9504E0CAE3D2"
+			x: 4.5d
+			y: 3.0d
+			icon: {
+				id: "betternether:flaming_ruby_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"566DFCC751FC7548"
+			]
+			tasks: [
+				{
+					id: "3B6656B067A4DBED"
+					type: "advancement"
+					advancement: "betternether:flaming_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3B66209AA29DBC51"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "438A055C2BF81FD7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0DA8141A5D0F5E58"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+		}
+		{
+			id: "4E7026D849F3C840"
+			x: 1.5d
+			y: -3.0d
+			icon: {
+				id: "minecraft:vine"
+				count: 1
+			}
+			dependencies: [
+				"5E76029E864E59CE"
+			]
+			tasks: [
+				{
+					id: "63C74752E0372182"
+					type: "advancement"
+					advancement: "modpack:quest/netherwild"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D660712461AA51C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "4DBF8B51BA8EB72A"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "60CF5D48A1708296"
+			x: 3.0d
+			y: -3.0d
+			icon: {
+				id: "minecraft:chiseled_nether_bricks"
+				count: 1
+			}
+			dependencies: [
+				"4E7026D849F3C840"
+			]
+			tasks: [
+				{
+					id: "750D6C8654605110"
+					type: "advancement"
+					advancement: "betternether:city"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "669CC3F47C40D5D0"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "6C1617A10E8DFAF0"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "69461D84C1C064ED"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+		}
+		{
+			id: "61B215630D298470"
+			x: 4.5d
+			y: -3.0d
+			icon: {
+				id: "minecraft:filled_map"
+				count: 1
+			}
+			dependencies: [
+				"60CF5D48A1708296"
+			]
+			tasks: [
+				{
+					id: "6BC49418D2DA98D6"
+					type: "advancement"
+					advancement: "betternether:all_the_biomes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1DA6D87951AC46CA"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5AA67992CE08EF73"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7088B91A19478F65"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "nordic_structures:vikingfarm",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 32,
+  "separation": 26,
+  "salt": 2031313916,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  }
+ }
+}

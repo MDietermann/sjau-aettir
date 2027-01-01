@@ -1,0 +1,898 @@
+{
+	id: "23EFB786AFFF54AE"
+	filename: "origin_chef"
+	group: "061C8E1C05710811"
+	order_index: 3
+	icon: {
+		id: "farmersdelight:cooking_pot"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "2AFB80F82FF40232"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "farmersdelight:cooking_pot"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "617C96F103DCF072"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/root"
+					criterion: ""
+				}
+			]
+			rewards: []
+			size: 1.5d
+			shape: "hexagon"
+			invisible: true
+			invisible_until_tasks: 1
+		}
+		{
+			id: "4A453FB168A67531"
+			x: 2.0d
+			y: -1.75d
+			icon: {
+				id: "farmersdelight:cooking_pot"
+				count: 1
+			}
+			dependencies: [
+				"2AFB80F82FF40232"
+			]
+			tasks: [
+				{
+					id: "3A23439072BA3A84"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r1_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6B6B24B0B9E02B0F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "49996DF1112462E3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "619A254284C359D7"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "farmersdelight:cutting_board"
+				count: 1
+			}
+			dependencies: [
+				"2AFB80F82FF40232"
+			]
+			tasks: [
+				{
+					id: "65B13AEDA86C8A44"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r1_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "35E9210F63B24B90"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "0693EAE742BBFF2F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "2882E02A82121E0F"
+			x: 2.0d
+			y: 1.75d
+			icon: {
+				id: "farmersdelight:mixed_salad"
+				count: 1
+			}
+			dependencies: [
+				"2AFB80F82FF40232"
+			]
+			tasks: [
+				{
+					id: "15C5BB5061D6F8BC"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r1_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0B703E13C143DAD4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "062C7E753896529D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "291B357F731643C5"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_helmet"
+				count: 1
+			}
+			dependencies: [
+				"4A453FB168A67531"
+				"619A254284C359D7"
+				"2882E02A82121E0F"
+			]
+			tasks: [
+				{
+					id: "5630EC27E06C31CC"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "36ACF912C281D1ED"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "665F1ED4D9B588E9"
+					type: "item"
+					item: {
+						id: "minecraft:bowl"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "3FE5DF9A527169F1"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "68D31F4AB657C221"
+			x: 6.0d
+			y: -1.75d
+			icon: {
+				id: "farmersdelight:skillet"
+				count: 1
+			}
+			dependencies: [
+				"291B357F731643C5"
+			]
+			tasks: [
+				{
+					id: "3866B370B8F970FA"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r2_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7E035C592FCEAE8C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5D5C47F4838C69DE"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0A4DB99FBA7FB1AC"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "farmersdelight:rich_soil"
+				count: 1
+			}
+			dependencies: [
+				"291B357F731643C5"
+			]
+			tasks: [
+				{
+					id: "19A35CF6A5A3EBBF"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r2_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4A69ED848953EF64"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "65D1D7A088FDD1BC"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "07627E524BA864A0"
+			x: 6.0d
+			y: 1.75d
+			icon: {
+				id: "farmersdelight:beef_stew"
+				count: 1
+			}
+			dependencies: [
+				"291B357F731643C5"
+			]
+			tasks: [
+				{
+					id: "0DA78B2F2DD47E48"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r2_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5C3F5B88B0182120"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3B7758F648BDE37F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "091821D1416B5C65"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			dependencies: [
+				"68D31F4AB657C221"
+				"0A4DB99FBA7FB1AC"
+				"07627E524BA864A0"
+			]
+			tasks: [
+				{
+					id: "1C998D6246CA1FC3"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0242A5475C2489B5"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "2810CF88E1090F3B"
+					type: "item"
+					item: {
+						id: "minecraft:bone_meal"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "65D1314F41A3F748"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4775118F53616B16"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4FD4EEB90A72A7F7"
+			x: 10.0d
+			y: -1.75d
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+				count: 1
+			}
+			dependencies: [
+				"091821D1416B5C65"
+			]
+			tasks: [
+				{
+					id: "5F633D36B1DA37C5"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r3_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3631F2BA11A8B436"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6481D48EDAEC5623"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4816723E472BC51C"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "farmersdelight:vegetable_noodles"
+				count: 1
+			}
+			dependencies: [
+				"091821D1416B5C65"
+			]
+			tasks: [
+				{
+					id: "1AB7E5A4F7DD5487"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r3_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2CB40B26C2C1949F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "4CFA0ADD39969922"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "70112AF3C1FDD2BC"
+			x: 10.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:bowl"
+				count: 1
+			}
+			dependencies: [
+				"091821D1416B5C65"
+			]
+			tasks: [
+				{
+					id: "58F1CA8ED07F00B4"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r3_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5FE2EB58A9077854"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "47811072CA9F17F3"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "73728C0D00F79107"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"4FD4EEB90A72A7F7"
+				"4816723E472BC51C"
+				"70112AF3C1FDD2BC"
+			]
+			tasks: [
+				{
+					id: "111D19A469594C13"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "340B5B8ECCF011E4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "550A6E4B78F32190"
+					type: "item"
+					item: {
+						id: "minecraft:golden_carrot"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "1160F2B061E30FCB"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "78C2321713451C10"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1F1C55ED724886BE"
+			x: 14.0d
+			y: -1.75d
+			icon: {
+				id: "farmersdelight:brown_mushroom_colony"
+				count: 1
+			}
+			dependencies: [
+				"73728C0D00F79107"
+			]
+			tasks: [
+				{
+					id: "041B4C8DD74FC882"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r4_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7BDFE031F097507A"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "3DED288D08917374"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5EB50112060BE123"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0CBC10FD8173DEF0"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "farmersdelight:tomato"
+				count: 1
+			}
+			dependencies: [
+				"73728C0D00F79107"
+			]
+			tasks: [
+				{
+					id: "36FA5BCD2821CFA7"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r4_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "723BC30E674382DC"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "1EFF5DCA23B9DB45"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "05E02CDB7AC78F5A"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "210466FBFA90A750"
+			x: 14.0d
+			y: 1.75d
+			icon: {
+				id: "farmersdelight:steak_and_potatoes"
+				count: 1
+			}
+			dependencies: [
+				"73728C0D00F79107"
+			]
+			tasks: [
+				{
+					id: "5FC99B19F023F52A"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r4_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "54B1FA14B3B4FAC4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "7078923558C7DC35"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "262473642A11AEB6"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "037040F09CAA9DF8"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_helmet"
+				count: 1
+			}
+			dependencies: [
+				"1F1C55ED724886BE"
+				"0CBC10FD8173DEF0"
+				"210466FBFA90A750"
+			]
+			tasks: [
+				{
+					id: "0E93F4E6E4D1FF37"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r4"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "267D6883BD128974"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "04A1480136404ACE"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 1
+					}
+					count: 64
+				}
+				{
+					id: "35A09B7974B9BB33"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "329A87B1E6D63993"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "6C65AF1896E35542"
+			x: 18.0d
+			y: -1.75d
+			icon: {
+				id: "farmersdelight:honey_glazed_ham"
+				count: 1
+			}
+			dependencies: [
+				"037040F09CAA9DF8"
+			]
+			tasks: [
+				{
+					id: "61AAC156D07E1E19"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r5_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4FA3E9D7998C5F15"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "41A1E533E62A30CB"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7A25CA7E4947CD3D"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7F0555411F257398"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				id: "farmersdelight:netherite_knife"
+				count: 1
+			}
+			dependencies: [
+				"037040F09CAA9DF8"
+			]
+			tasks: [
+				{
+					id: "429D705021C07E65"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r5_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "26075F716F59B6C9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3C5BB87FC60830E7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2B60C65D1C3A6A81"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "223FD268E5EAD14A"
+			x: 18.0d
+			y: 1.75d
+			icon: {
+				id: "farmersdelight:stove"
+				count: 1
+			}
+			dependencies: [
+				"037040F09CAA9DF8"
+			]
+			tasks: [
+				{
+					id: "41C77ABCB61BD26E"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r5_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3198DEB9A7FFC147"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "79D7552F746E509B"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7AF6AB39C4E9F5C7"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "2AD838629132019E"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_helmet"
+				count: 1
+			}
+			dependencies: [
+				"6C65AF1896E35542"
+				"7F0555411F257398"
+				"223FD268E5EAD14A"
+			]
+			tasks: [
+				{
+					id: "268C1998E4097C93"
+					type: "advancement"
+					advancement: "modpack:mastery/chef/r5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2865A7C4BBFBD08B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "1733E8BF7CE03A38"
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "2CC49716E5981656"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7A1A1917C5A4324C"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+	]
+}

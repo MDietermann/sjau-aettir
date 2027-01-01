@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r4",
+ "display": {
+  "icon": {
+   "id": "botania:dice"
+  },
+  "title": {
+   "translate": "Mercy of a Dream"
+  },
+  "description": {
+   "translate": "Slay the empowered gaia guardian"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

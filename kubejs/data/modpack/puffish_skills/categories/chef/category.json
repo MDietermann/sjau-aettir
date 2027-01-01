@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "title": {
+    "translate": "Arinvörðr (Hearthkeeper)"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "farmersdelight:cooking_pot"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/husbandry.png",
+  "starting_points": 1
+}

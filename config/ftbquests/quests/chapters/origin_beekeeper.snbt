@@ -1,0 +1,898 @@
+{
+	id: "64F3C1ECEA7214D1"
+	filename: "origin_beekeeper"
+	group: "061C8E1C05710811"
+	order_index: 5
+	icon: {
+		id: "productivebees:bee_cage"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quest_links: []
+	images: []
+	quests: [
+		{
+			id: "3A9956B0BCE13DB8"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "productivebees:bee_cage"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "3BAD3F7C4AB5CAA1"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/root"
+					criterion: ""
+				}
+			]
+			rewards: []
+			size: 1.5d
+			shape: "hexagon"
+			invisible: true
+			invisible_until_tasks: 1
+		}
+		{
+			id: "52FA93DC80399FC7"
+			x: 2.0d
+			y: -1.75d
+			icon: {
+				id: "productivebees:bee_cage"
+				count: 1
+			}
+			dependencies: [
+				"3A9956B0BCE13DB8"
+			]
+			tasks: [
+				{
+					id: "3EE8E9915D39512C"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r1_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "50F0D608DD779D79"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "036BB744F8D2C783"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "02FEDB6CC8659156"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "productivebees:honey_treat"
+				count: 1
+			}
+			dependencies: [
+				"3A9956B0BCE13DB8"
+			]
+			tasks: [
+				{
+					id: "41199088143BB5AB"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r1_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "49AC8DDDA908B331"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "70B13A1243BD910F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "297D68DDF9E26475"
+			x: 2.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:honeycomb"
+				count: 1
+			}
+			dependencies: [
+				"3A9956B0BCE13DB8"
+			]
+			tasks: [
+				{
+					id: "3DCA409D017890B2"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r1_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6FD86D338EACD20C"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 5
+				}
+				{
+					id: "27A301A8753E4A63"
+					type: "xp"
+					xp: 30
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1B7D7626AEF6C8C4"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_helmet"
+				count: 1
+			}
+			dependencies: [
+				"52FA93DC80399FC7"
+				"02FEDB6CC8659156"
+				"297D68DDF9E26475"
+			]
+			tasks: [
+				{
+					id: "29C323B6F183B20D"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6569F693B96E5E9F"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "58938318FD1E6B75"
+					type: "item"
+					item: {
+						id: "minecraft:honey_bottle"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "36D31CE6F82AB841"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "672EC8EFB01C1914"
+			x: 6.0d
+			y: -1.75d
+			icon: {
+				id: "minecraft:bee_nest"
+				count: 1
+			}
+			dependencies: [
+				"1B7D7626AEF6C8C4"
+			]
+			tasks: [
+				{
+					id: "432D92B9DA9CB7BA"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r2_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "44F78B9BC48C40B4"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "3F87BE2D074A8AF7"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "55D9E5B2EE2EDE9F"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:honey_bottle"
+				count: 1
+			}
+			dependencies: [
+				"1B7D7626AEF6C8C4"
+			]
+			tasks: [
+				{
+					id: "64850EA7FADEAA8B"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r2_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "402F61C7095D1C76"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "00183897D45F3D5C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4EF15C0587D93733"
+			x: 6.0d
+			y: 1.75d
+			icon: {
+				id: "productivebees:advanced_oak_beehive"
+				count: 1
+			}
+			dependencies: [
+				"1B7D7626AEF6C8C4"
+			]
+			tasks: [
+				{
+					id: "64AC6587921DCD60"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r2_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0BB7B84FC1A4F4B9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "74C49533F79F2F96"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "0D74F23834921CDD"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			dependencies: [
+				"672EC8EFB01C1914"
+				"55D9E5B2EE2EDE9F"
+				"4EF15C0587D93733"
+			]
+			tasks: [
+				{
+					id: "5380CE0952C8B3BC"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CD85ABB96D3C916"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "3D43838AACF4B4E2"
+					type: "item"
+					item: {
+						id: "minecraft:honeycomb"
+						count: 1
+					}
+					count: 16
+				}
+				{
+					id: "07D5F79657C910C5"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7BCCC3F526713BFF"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "4492AFECBBC9F510"
+			x: 10.0d
+			y: -1.75d
+			icon: {
+				id: "productivebees:gene"
+				count: 1
+			}
+			dependencies: [
+				"0D74F23834921CDD"
+			]
+			tasks: [
+				{
+					id: "3C37C5CDB4FD6D61"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r3_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "09B402E6A3B74B63"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5F3B3A4C105F4727"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "639D57EFDCD1FF55"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:sunflower"
+				count: 1
+			}
+			dependencies: [
+				"0D74F23834921CDD"
+			]
+			tasks: [
+				{
+					id: "1D25690005A8011A"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r3_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0E58B8A2CFC4DEC2"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "0FA1EC98350956FD"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7988089C58863AF1"
+			x: 10.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			dependencies: [
+				"0D74F23834921CDD"
+			]
+			tasks: [
+				{
+					id: "5D88084B107DDD68"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r3_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0490AC2AFCFB64E1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6CF4F509605E88C1"
+					type: "xp"
+					xp: 60
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "254CF1C182D18C52"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:golden_helmet"
+				count: 1
+			}
+			dependencies: [
+				"4492AFECBBC9F510"
+				"639D57EFDCD1FF55"
+				"7988089C58863AF1"
+			]
+			tasks: [
+				{
+					id: "12917DF67444ACA9"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "48EE4D79398A31D9"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "786EEC1968A35CDD"
+					type: "item"
+					item: {
+						id: "minecraft:iron_ingot"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "3D293BA257A580F0"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "021F752537B20259"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "1BD87291559A242C"
+			x: 14.0d
+			y: -1.75d
+			icon: {
+				id: "productivebees:gene_bottle"
+				count: 1
+			}
+			dependencies: [
+				"254CF1C182D18C52"
+			]
+			tasks: [
+				{
+					id: "09250AB91EB451AC"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r4_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7F3BB68FC52BC7D1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "47F063E33DDA663B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1E77C455B0A75D65"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "501C8589F4785E14"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:beehive"
+				count: 1
+			}
+			dependencies: [
+				"254CF1C182D18C52"
+			]
+			tasks: [
+				{
+					id: "129E898F88838934"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r4_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6CC954845E1EC138"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5F0D4837F297546D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "259323577C7EB0BD"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "2AC09666B2130A7D"
+			x: 14.0d
+			y: 1.75d
+			icon: {
+				id: "minecraft:honey_block"
+				count: 1
+			}
+			dependencies: [
+				"254CF1C182D18C52"
+			]
+			tasks: [
+				{
+					id: "05CEC3D2AAB0EC7D"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r4_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1B8DDCE5AC22F16E"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "316964783C606801"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "13633211A3F73570"
+					type: "random"
+					table_id: 366597269880911855L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "48AD7CDECA5E81E8"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_helmet"
+				count: 1
+			}
+			dependencies: [
+				"1BD87291559A242C"
+				"501C8589F4785E14"
+				"2AC09666B2130A7D"
+			]
+			tasks: [
+				{
+					id: "08CBE8B31BFF3125"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r4"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08D875F5AB19C1C1"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "35C20F4ADEAA9B30"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "0EDC21882126DD76"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0C791B1860A080A5"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+		{
+			id: "31A7EA24F1331CD0"
+			x: 18.0d
+			y: -1.75d
+			icon: {
+				id: "productivebees:gene_indexer"
+				count: 1
+			}
+			dependencies: [
+				"48AD7CDECA5E81E8"
+			]
+			tasks: [
+				{
+					id: "558AD3DA97E52A31"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r5_1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2592D2E9ECD8D511"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "6F1DB90EEA8D30C2"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0558012982811CA7"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "344B7288F18E4BCC"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:nether_star"
+				count: 1
+			}
+			dependencies: [
+				"48AD7CDECA5E81E8"
+			]
+			tasks: [
+				{
+					id: "1F72C5C4D6FA3632"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r5_2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4A6A225DA86AFBE5"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1F880B372074CE2B"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7AB25C24DD38784A"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "62CEF101DA065719"
+			x: 18.0d
+			y: 1.75d
+			icon: {
+				id: "productivebees:centrifuge"
+				count: 1
+			}
+			dependencies: [
+				"48AD7CDECA5E81E8"
+			]
+			tasks: [
+				{
+					id: "057475DC1375AE3A"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r5_3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "613E2C7C7C36857B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "1B12AB98DCDB9006"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4BDD6546A818E0BD"
+					type: "random"
+					table_id: 7433664728628391253L
+				}
+			]
+			hide_until_deps_visible: true
+		}
+		{
+			id: "7ED822DA9C826D1F"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_helmet"
+				count: 1
+			}
+			dependencies: [
+				"31A7EA24F1331CD0"
+				"344B7288F18E4BCC"
+				"62CEF101DA065719"
+			]
+			tasks: [
+				{
+					id: "5D700492D348F0DC"
+					type: "advancement"
+					advancement: "modpack:mastery/beekeeper/r5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2EA6467DB0AB8A5B"
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+				}
+				{
+					id: "5EF7CBDBB6A9F67A"
+					type: "item"
+					item: {
+						id: "minecraft:honey_block"
+						count: 1
+					}
+					count: 32
+				}
+				{
+					id: "57EF3988EDE51E58"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1CC17CBE48549EA7"
+					type: "random"
+					table_id: 2067512969052208830L
+				}
+			]
+			size: 1.5d
+			shape: "hexagon"
+			min_required_dependencies: 2
+			hide_until_deps_visible: true
+		}
+	]
+}

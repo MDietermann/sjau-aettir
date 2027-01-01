@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r1",
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_helmet"
+  },
+  "title": {
+   "translate": "Rank 2: Journeyman"
+  },
+  "description": {
+   "translate": "Do two of the three tasks. Then you can use 24 origin points and 45 class points."
+  },
+  "frame": "challenge",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

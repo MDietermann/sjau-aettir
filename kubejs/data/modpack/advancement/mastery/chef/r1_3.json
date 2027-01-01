@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/root",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:mixed_salad"
+  },
+  "title": {
+   "translate": "Four Plates"
+  },
+  "description": {
+   "translate": "Eat 4 different meals of your craft"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

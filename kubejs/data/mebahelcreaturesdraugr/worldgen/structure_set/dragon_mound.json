@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "mebahelcreaturesdraugr:dragon_mound",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 718203945,
+  "spacing": 128,
+  "separation": 64,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  }
+ }
+}

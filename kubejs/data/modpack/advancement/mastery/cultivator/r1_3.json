@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/root",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:prudentium_essence"
+  },
+  "title": {
+   "translate": "Second Essence"
+  },
+  "description": {
+   "translate": "Make prudentium essence"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

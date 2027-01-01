@@ -1,0 +1,15 @@
+{
+  "name": "Hamrammr (Shapeshifter)",
+  "description": "The old word for you is strong of shape. Your body stays by the fire, people say, and your mind goes out on four legs. They have it wrong. You go out whole. The skin is only a cloak, and you own three of them.\n\nYou can turn into a wolf, a bear or a hawk.",
+  "icon": "minecraft:bone",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:shape_change",
+    "modpack:form_wolf",
+    "modpack:form_fenrir",
+    "modpack:form_bear",
+    "modpack:form_hawk",
+    "modpack:form_wings"
+  ]
+}

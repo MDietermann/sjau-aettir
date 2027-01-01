@@ -1,0 +1,10 @@
+{
+  "name": "Hólmgöngumaðr (Holmganger)",
+  "description": "Two fighters, one cloak on the ground, and nobody steps off it alive. The other scholars settle their quarrels in letters. You found that slow. There is one line in every fight where the blade wants to go, and you have learned to read it.\n\nYou can dash through your enemies and cut them on the way.",
+  "icon": "minecraft:golden_sword",
+  "impact": "medium",
+  "order": 3,
+  "powers": [
+    "modpack:duelist_dash"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_sword"
+  },
+  "title": {
+   "translate": "Bitten by a Cloud"
+  },
+  "description": {
+   "translate": "Kill 10 monsters while in swarm form"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

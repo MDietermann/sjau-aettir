@@ -1,0 +1,15 @@
+{
+  "name": "Gullsáðmaðr (Goldsower)",
+  "description": "Your people never dug for iron. They asked the soil, and the soil answered. King Hrolf Kraki once sowed gold on the road behind him, so that his hunters would stop to pick it up. Everyone tells that story as a clever trick. Only your family thought to come back in autumn and see what had grown.\n\nOnly the Gullsáðmaðr (Goldsower) can grow the resource crops of Mystical Agriculture.",
+  "icon": "minecraft:wheat",
+  "impact": "medium",
+  "order": 5,
+  "powers": [
+    "modpack:green_shadow",
+    "modpack:field_rest",
+    "modpack:homesick",
+    "modpack:second_ability",
+    "modpack:ultimate",
+    "modpack:cultivator_toolkit"
+  ]
+}

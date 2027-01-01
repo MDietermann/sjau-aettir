@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r4",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:stove"
+  },
+  "title": {
+   "translate": "Feed an Army"
+  },
+  "description": {
+   "translate": "Cook 500 meals"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

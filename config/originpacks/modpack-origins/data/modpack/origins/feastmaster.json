@@ -1,0 +1,10 @@
+{
+  "name": "Veizlujarl (Feastjarl)",
+  "description": "A jarl is judged by the table he keeps, and yours reaches across the battlefield. One ladle of your stew puts a tired friend back on their feet. The same ladle, thrown well, has ended three sieges and one very rude wedding. Nobody has ever left your feast hungry. Several have left it on fire.\n\nYou throw hot dishes that burn monsters and strengthen your friends.",
+  "icon": "minecraft:mushroom_stew",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:feast_throw"
+  ]
+}

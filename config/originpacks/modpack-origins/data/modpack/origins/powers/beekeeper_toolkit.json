@@ -1,0 +1,20 @@
+{
+  "type": "neoorigins:starting_equipment",
+  "grant_id": "modpack_beekeeper_toolkit",
+  "stacks": [
+    {
+      "item": "productivebees:bee_cage",
+      "count": 4
+    },
+    {
+      "item": "productivebees:honey_treat",
+      "count": 4
+    }
+  ],
+  "name": {
+    "translate": "Promise to the Hive"
+  },
+  "description": {
+    "translate": "Four homes and four gifts for your first friends. You start with 4 bee cages and 4 honey treats."
+  }
+}

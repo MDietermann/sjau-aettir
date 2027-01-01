@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "bountiful:decree"
+    },
+    {
+      "item": "minecraft:bread"
+    }
+  ],
+  "result": {
+    "id": "bountiful:decree",
+    "count": 1,
+    "components": {
+      "bountiful:decree_data": {
+        "ids": [
+          "chef"
+        ],
+        "rank": 1
+      }
+    }
+  }
+}

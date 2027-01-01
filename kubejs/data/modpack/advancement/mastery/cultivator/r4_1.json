@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r3",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:diamond_seeds"
+  },
+  "title": {
+   "translate": "Fifteen Furrows"
+  },
+  "description": {
+   "translate": "Harvest 15 kinds of mystical crops"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

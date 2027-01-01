@@ -1,0 +1,10 @@
+{
+  "name": "Eirarhönd (Eir's Hand)",
+  "description": "The Norns pour white clay on the roots of the World Tree every day, or it would rot. Most of healing is like that. It is not a miracle. It is showing up each morning with a bucket. The miracle is only what happens afterwards.\n\nYou can heal yourself and your friends, and burn the undead.",
+  "icon": "minecraft:golden_apple",
+  "impact": "medium",
+  "order": 2,
+  "powers": [
+    "modpack:cleric_heal"
+  ]
+}

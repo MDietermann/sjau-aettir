@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:ultimate",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Ultimate"
+  },
+  "description": {
+    "translate": "Every class has an ultimate on C. You learn it at the edge of the class tree (K), once you have spent 25 points."
+  }
+}

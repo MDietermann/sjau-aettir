@@ -1,0 +1,1240 @@
+{
+ "a1": {
+  "title": {
+   "translate": "Loose Bits"
+  },
+  "description": {
+   "translate": "+4% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "a2": {
+  "title": {
+   "translate": "Lighter Frame"
+  },
+  "description": {
+   "translate": "Fall 2 blocks further without damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a3": {
+  "title": {
+   "translate": "Quick Step"
+  },
+  "description": {
+   "translate": "+4% movement speed"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "speed"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "a4": {
+  "title": {
+   "translate": "Climbing Cubes"
+  },
+  "description": {
+   "translate": "Walk up full blocks without jumping"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_stairs"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.step_height",
+     "value": 0.4,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a5": {
+  "title": {
+   "translate": "Blur"
+  },
+  "description": {
+   "translate": "+5% chance to dodge an attack"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a6": {
+  "title": {
+   "translate": "Untouchable"
+  },
+  "description": {
+   "translate": "+10% chance to dodge an attack\n+5% movement speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "a7": {
+  "title": {
+   "translate": "Skitter"
+  },
+  "description": {
+   "translate": "+10% sneaking speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "a8": {
+  "title": {
+   "translate": "Spring"
+  },
+  "description": {
+   "translate": "+5% sprinting speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_boots"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b1": {
+  "title": {
+   "translate": "Quiet Step"
+  },
+  "description": {
+   "translate": "Mobs notice you 5% later"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "invisibility"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": {
+   "translate": "Quieter Step"
+  },
+  "description": {
+   "translate": "Mobs notice you 5% later"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "invisibility"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b3": {
+  "title": {
+   "translate": "Small Shape"
+  },
+  "description": {
+   "translate": "+15% sneaking speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b4": {
+  "title": {
+   "translate": "Palmed Coin"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "b5": {
+  "title": {
+   "translate": "Look Over There"
+  },
+  "description": {
+   "translate": "A monster that hits you has a 15% chance to lose track of you"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:carved_pumpkin"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.look_away"
+    }
+   }
+  ]
+ },
+ "b6": {
+  "title": {
+   "translate": "Stand Still"
+  },
+  "description": {
+   "translate": "Sneak without moving for 3 seconds and you turn invisible until you move"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "invisibility"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.stand_still"
+    }
+   }
+  ]
+ },
+ "b7": {
+  "title": {
+   "translate": "Borrowed Face"
+  },
+  "description": {
+   "translate": "Mobs notice you 10% later"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "invisibility"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "b8": {
+  "title": {
+   "translate": "Loaded Dice"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c1": {
+  "title": {
+   "translate": "Loose Grip"
+  },
+  "description": {
+   "translate": "+2% chance to dodge an attack"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c2": {
+  "title": {
+   "translate": "Roll"
+  },
+  "description": {
+   "translate": "Fall 2 blocks further without damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c3": {
+  "title": {
+   "translate": "Half a Step"
+  },
+  "description": {
+   "translate": "+3% chance to dodge an attack"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "c4": {
+  "title": {
+   "translate": "Rubber Bones"
+  },
+  "description": {
+   "translate": "-25% fall damage"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.fall_damage_multiplier",
+     "value": -0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "c5": {
+  "title": {
+   "translate": "Slippery"
+  },
+  "description": {
+   "translate": "Webs tear after a second, and slowing effects last half as long"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cobweb"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.slippery"
+    }
+   }
+  ]
+ },
+ "c6": {
+  "title": {
+   "translate": "Emergency Scatter"
+  },
+  "description": {
+   "translate": "Below 30% health you get Speed and Resistance for 5 seconds, once a minute"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.scatter"
+    }
+   }
+  ]
+ },
+ "c7": {
+  "title": {
+   "translate": "Thick Smoke"
+  },
+  "description": {
+   "translate": "Mobs notice you 10% later"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "invisibility"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "c8": {
+  "title": {
+   "translate": "Feather Cubes"
+  },
+  "description": {
+   "translate": "You take no fall damage while you sneak"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.soft_fall"
+    }
+   }
+  ]
+ },
+ "d1": {
+  "title": {
+   "translate": "World Step"
+  },
+  "description": {
+   "translate": "Sneak and press O to jump to any world you have already walked in"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_pearl"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.world_step"
+    }
+   }
+  ]
+ },
+ "d2": {
+  "title": {
+   "translate": "World Pocket"
+  },
+  "description": {
+   "translate": "A chest between the worlds that you can open anywhere from the menu on O. Your island grows to 32 blocks"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_chest"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.world_pocket"
+    }
+   }
+  ]
+ },
+ "d3": {
+  "title": {
+   "translate": "World Rift"
+  },
+  "description": {
+   "translate": "Open a rift for 10 seconds that friends and animals can walk through, both ways. Costs 3 experience levels"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crying_obsidian"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.world_rift"
+    }
+   }
+  ]
+ },
+ "d4": {
+  "title": {
+   "translate": "Banish"
+  },
+  "description": {
+   "translate": "Press P to throw the monster you look at out of the world for 5 seconds. It comes back hurt"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:echo_shard"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.banish"
+    }
+   }
+  ]
+ },
+ "d5": {
+  "title": {
+   "translate": "Frost and Fire"
+  },
+  "description": {
+   "translate": "Press P to let Niflheim in, which slows and freezes, or Muspelheim, which burns. Neither harms you or your friends"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:magma_cream"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.frost_fire"
+    }
+   }
+  ]
+ },
+ "d6": {
+  "title": {
+   "translate": "Child of the Void"
+  },
+  "description": {
+   "translate": "Press P to take the weight from everything around you. A deadly hit sends you to your island with 2 hearts, every 20 minutes"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:end_crystal"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.void_child"
+    }
+   }
+  ]
+ },
+ "d7": {
+  "title": {
+   "translate": "Wide Island"
+  },
+  "description": {
+   "translate": "Your island grows to 64 blocks"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:grass_block"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.wide_island"
+    }
+   }
+  ]
+ },
+ "d8": {
+  "title": {
+   "translate": "Endless Shore"
+  },
+  "description": {
+   "translate": "Your island grows to 96 blocks, and your World Pocket holds twice as much"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:end_stone"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "modpack.endless_shore"
+    }
+   }
+  ]
+ },
+ "e1": {
+  "title": {
+   "translate": "Sticky Fingers"
+  },
+  "description": {
+   "translate": "+0.5 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e2": {
+  "title": {
+   "translate": "Quick Fingers"
+  },
+  "description": {
+   "translate": "+5% block breaking speed"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e3": {
+  "title": {
+   "translate": "Small Snack"
+  },
+  "description": {
+   "translate": "Eat and drink 15% faster"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:consuming_speed",
+     "value": 0.15,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "e4": {
+  "title": {
+   "translate": "Quick Study"
+  },
+  "description": {
+   "translate": "+10% vanilla experience"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "cost": 1,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e5": {
+  "title": {
+   "translate": "Sleight of Hand"
+  },
+  "description": {
+   "translate": "+1 luck"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e6": {
+  "title": {
+   "translate": "Loki's Own Luck"
+  },
+  "description": {
+   "translate": "+2 luck\n+10% vanilla experience\n+3% chance to dodge an attack"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "luck"
+   }
+  },
+  "cost": 3,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "e7": {
+  "title": {
+   "translate": "Mended Grid"
+  },
+  "description": {
+   "translate": "+10% healing received"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "e8": {
+  "title": {
+   "translate": "Spare Cubes"
+  },
+  "description": {
+   "translate": "+2 health"
+  },
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "health_boost"
+   }
+  },
+  "cost": 2,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ }
+}

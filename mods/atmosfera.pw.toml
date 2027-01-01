@@ -1,0 +1,8 @@
+name = "atmosfera-1.21.1-NeoForge-1.0.2.jar"
+filename = "atmosfera-1.21.1-NeoForge-1.0.2.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8313/373/atmosfera-1.21.1-NeoForge-1.0.2.jar"
+hash-format = "sha512"
+hash = "d182ee2d2e5ce69b04d33b17b08f9e9d60cba7b4630ef41cb92d99159a48f8898889c44782a49253b03aa68bebf746a3b3dce197c83fbec3c80d8b57759089c1"

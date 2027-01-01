@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "mebahelcreaturesdraugr:ruined_church",
+   "weight": 1
+  },
+  {
+   "structure": "mebahelcreaturesdraugr:ruin",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 69993334,
+  "spacing": 64,
+  "separation": 28,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  }
+ }
+}

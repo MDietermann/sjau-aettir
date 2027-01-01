@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/voxel/r3",
+ "display": {
+  "icon": {
+   "id": "minecraft:enchanted_book"
+  },
+  "title": {
+   "translate": "Almost Everything"
+  },
+  "description": {
+   "translate": "Own 18 Skin Deep skills"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

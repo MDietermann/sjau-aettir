@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/cultivator/r1",
+ "display": {
+  "icon": {
+   "id": "mysticalagriculture:nature_seeds"
+  },
+  "title": {
+   "translate": "Three Furrows"
+  },
+  "description": {
+   "translate": "Harvest 3 kinds of mystical crops"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

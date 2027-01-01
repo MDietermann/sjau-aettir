@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/r3",
+ "display": {
+  "icon": {
+   "id": "minecraft:honey_block"
+  },
+  "title": {
+   "translate": "Flowing Honey"
+  },
+  "description": {
+   "translate": "Let bees bring home 600 harvests while you are near"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

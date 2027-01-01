@@ -1,0 +1,19 @@
+{
+  "type": "neoorigins:entity_model",
+  "entity_type": "minecraft:polar_bear",
+  "hitbox": false,
+  "render_held_item": false,
+  "condition": {
+    "type": "neoorigins:scoreboard",
+    "objective": "modpack.form",
+    "comparison": "==",
+    "compare_to": 2
+  },
+  "hidden": true,
+  "name": {
+    "translate": "Bear Form"
+  },
+  "description": {
+    "text": ""
+  }
+}

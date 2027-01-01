@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "attribute": "neoforge:swim_speed",
+  "amount": -0.4,
+  "operation": "add_multiplied_base",
+  "name": {
+    "translate": "Weakness: Heavy Bones"
+  },
+  "description": {
+    "translate": "You swim 40% slower."
+  }
+}

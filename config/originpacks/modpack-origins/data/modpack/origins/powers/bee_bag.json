@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:bee_bag",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Bee Bag"
+  },
+  "description": {
+    "translate": "Press O to open your bee bag. Put caught bees into the golden slots: they lend you strengths and a drawback that fit what they make, more so with better genes. You start with 3 slots, more open at 10 and 25 kinds of bees."
+  }
+}

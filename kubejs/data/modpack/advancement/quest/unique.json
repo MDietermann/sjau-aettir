@@ -1,0 +1,64 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "simplyswords:arcanethyst",
+       "simplyswords:awakened_lichblade",
+       "simplyswords:bloodwake",
+       "simplyswords:bramblethorn",
+       "simplyswords:caelestis",
+       "simplyswords:chompolotl",
+       "simplyswords:dawnquiver",
+       "simplyswords:dreadwhisper",
+       "simplyswords:emberblade",
+       "simplyswords:emberlash",
+       "simplyswords:enigma",
+       "simplyswords:flamewind",
+       "simplyswords:frostfall",
+       "simplyswords:gloampiercer",
+       "simplyswords:harbinger",
+       "simplyswords:hearthflame",
+       "simplyswords:hiveheart",
+       "simplyswords:icewhisper",
+       "simplyswords:ionbound_stormscale",
+       "simplyswords:livyatan",
+       "simplyswords:magiblade",
+       "simplyswords:magiscythe",
+       "simplyswords:magispear",
+       "simplyswords:mjolnir",
+       "simplyswords:molten_edge",
+       "simplyswords:ribboncleaver",
+       "simplyswords:riftmane",
+       "simplyswords:shadowsting",
+       "simplyswords:slumbering_lichblade",
+       "simplyswords:soulkeeper",
+       "simplyswords:soulpyre",
+       "simplyswords:soulrender",
+       "simplyswords:soulstalker",
+       "simplyswords:soulstealer",
+       "simplyswords:stars_edge",
+       "simplyswords:stormbringer",
+       "simplyswords:storms_edge",
+       "simplyswords:stormscale",
+       "simplyswords:sunfire",
+       "simplyswords:tempest",
+       "simplyswords:the_devourer",
+       "simplyswords:thunderbrand",
+       "simplyswords:twisted_blade",
+       "simplyswords:watching_warglaive",
+       "simplyswords:waxweaver",
+       "simplyswords:whisperwind",
+       "simplyswords:wickpiercer",
+       "simplyswords:wraithfang",
+       "simplyswords:wraithmaw"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

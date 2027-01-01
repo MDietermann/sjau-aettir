@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:engineer_turret",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Bolt Thrower"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to set up a turret for 15 seconds. It shoots monsters within 14 blocks by itself. Ready again 15 seconds after it stops."
+  }
+}

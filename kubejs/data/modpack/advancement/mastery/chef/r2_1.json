@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r1",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:skillet"
+  },
+  "title": {
+   "translate": "Pan over the Fire"
+  },
+  "description": {
+   "translate": "Put down a skillet"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

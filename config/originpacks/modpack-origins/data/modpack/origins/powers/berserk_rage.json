@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:berserk_rage",
+  "cooldown_ticks": 1,
+  "name": {
+    "translate": "Kitchen Rage"
+  },
+  "description": {
+    "translate": "Press the Class Skill key (R) to rage for 8 seconds. Your melee hits deal 30% more damage and you run faster, but you also take 25% more damage. Ready again 20 seconds after it ends."
+  }
+}

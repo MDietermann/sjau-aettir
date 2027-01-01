@@ -1,0 +1,10 @@
+{
+  "name": "Svarmjarl (Swarmjarl)",
+  "description": "Other jarls promise silver to their warriors. Yours want clover and a dry place to sleep. In return they will fly into the face of a giant without asking why. No warband was ever cheaper, or more loyal, or louder.\n\nThe bees you caught attack for you or stand guard.",
+  "icon": "minecraft:bee_nest",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:hive_order"
+  ]
+}

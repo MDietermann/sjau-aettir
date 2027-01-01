@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:js_active",
+  "js_id": "modpack:essence_burst",
+  "cooldown_ticks": 5,
+  "name": {
+    "translate": "Harvest of the Fallen"
+  },
+  "description": {
+    "translate": "Every monster you kill charges you with essence, three kills for each of five tiers. Press the Class Skill key (R) to let it all out in one blast. Each tier makes it bigger and stronger. Without kills the charge slowly fades."
+  }
+}

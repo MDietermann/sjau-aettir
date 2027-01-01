@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "vikings:freyahome",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 70,
+  "separation": 40,
+  "salt": 1796755824,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Haglkallari (Hailcaller)",
+  "description": "Most of Loki's children fear losing a piece of themselves. You learned to throw yours. The ground lends you its stones, and they circle you like hail that has not decided where to fall, jumping in front of every blow meant for you. Then you point, and the storm makes up its mind.\n\nEach orbiting cube blocks one attack, or you hurl them all at once. Lost cubes grow back.",
+  "icon": "minecraft:amethyst_block",
+  "impact": "medium",
+  "order": 1,
+  "powers": [
+    "modpack:voxel_throw"
+  ]
+}

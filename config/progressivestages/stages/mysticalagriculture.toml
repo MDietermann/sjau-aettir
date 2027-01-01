@@ -1,0 +1,30 @@
+# Mystical Agriculture belongs to the Cultivator. kubejs/server_scripts/origin_stages.js grants
+# and removes this stage, so it needs no triggers.
+[stage]
+id = "modpack:mysticalagriculture"
+display_name = "Mystical Agriculture"
+description = "Only the Gullsáðmaðr (Goldsower) can use Mystical Agriculture."
+icon = "mysticalagriculture:inferium_essence"
+# Personal, so an FTB Teams party with a Cultivator in it does not share Mystical Agriculture.
+team_stage = false
+hidden = true
+
+[items]
+locked = ["mod:mysticalagriculture"]
+
+[blocks]
+locked = ["mod:mysticalagriculture"]
+
+# Covers recipes that turn Mystical Agriculture items into vanilla ones.
+[recipes]
+locked_ids = ["mod:mysticalagriculture"]
+
+# Everyone may carry and trade Mystical Agriculture items. Using, placing and crafting stay locked.
+[enforcement]
+block_item_pickup = false
+block_item_inventory = false
+allowed_hotbar = ["mysticalagriculture"]
+allowed_mouse_pickup = ["mysticalagriculture"]
+
+[display]
+display_as_unknown_item = false

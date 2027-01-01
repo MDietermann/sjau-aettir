@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/beekeeper/root",
+ "display": {
+  "icon": {
+   "id": "productivebees:bee_cage"
+  },
+  "title": {
+   "translate": "First Friend"
+  },
+  "description": {
+   "translate": "Put a bee into your bee bag"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

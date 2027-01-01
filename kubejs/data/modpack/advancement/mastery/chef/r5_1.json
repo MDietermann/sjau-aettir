@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/chef/r4",
+ "display": {
+  "icon": {
+   "id": "farmersdelight:honey_glazed_ham"
+  },
+  "title": {
+   "translate": "Andhrimnir's Equal"
+  },
+  "description": {
+   "translate": "Eat every meal on the Master Chef list"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

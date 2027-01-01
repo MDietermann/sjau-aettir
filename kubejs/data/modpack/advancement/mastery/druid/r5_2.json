@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r4",
+ "display": {
+  "icon": {
+   "id": "botania:flight_tiara"
+  },
+  "title": {
+   "translate": "Freyja's Feathers"
+  },
+  "description": {
+   "translate": "Wear a flügel tiara with wings"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "biomes": [
+         "betternether:nether_jungle",
+         "betternether:nether_swampland",
+         "betternether:nether_swampland_terraces",
+         "betternether:old_swampland"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

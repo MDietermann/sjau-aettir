@@ -1,0 +1,21 @@
+{
+ "parent": "modpack:mastery/druid/r3",
+ "display": {
+  "icon": {
+   "id": "botania:alfheim_portal"
+  },
+  "title": {
+   "translate": "Road to Alfheim"
+  },
+  "description": {
+   "translate": "Open the portal to Alfheim"
+  },
+  "frame": "goal",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

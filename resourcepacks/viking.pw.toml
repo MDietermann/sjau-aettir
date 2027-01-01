@@ -1,0 +1,12 @@
+name = "GrimdarkViking-v15.zip"
+filename = "GrimdarkViking-v15.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3OGJXvFi/versions/qc4LobkH/GrimdarkViking-v15.zip"
+hash-format = "sha512"
+hash = "2853e5bf68bbc554cdf190c780f1d940b96781fb55e4e1a5407ff15c012eda6a1e92494da248c9b32e06d5c74f4fb06debd2033a0a3f60639828f3c10e7574a2"
+
+[update.modrinth]
+mod-id = "3OGJXvFi"
+version = "qc4LobkH"
