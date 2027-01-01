@@ -21,6 +21,18 @@ Beim ersten Betreten der Welt wählst du zwei Dinge:
 
 Sprecht euch ab, wenn ihr zusammen spielt. Mit verschiedenen Sippen habt ihr mehr Mods zur Verfügung.
 
+## Mehrere Charaktere
+
+Vor dem Betreten der Welt wählst du deinen Charakter. Der erste heißt wie dein Minecraft-Konto und behält alles, was du bisher gespielt hast. Mit **Neuer Charakter** legst du weitere an, insgesamt bis zu sieben. So kannst du jede Sippe ausprobieren.
+
+![Die Charakterauswahl](bilder/charaktere.jpg)
+
+- Jeder Charakter ist ein eigener Spieler: Sippe, Klasse, Skillbäume, Meisterschaft, Inventar, Level, Quests, Geld, Königreich und Ort sind getrennt.
+- Zum Wechseln drückst du **Esc** und dann **Charakter wechseln**. Du verlässt die Welt kurz und kommst wieder zur Auswahl.
+- Du kannst immer nur mit einem Charakter gleichzeitig online sein. In der Spielerliste (Tab) steht dein Kontoname dahinter.
+- Willst du zwischen deinen Charakteren etwas austauschen, lege es in eine Truhe. Ein Königreich muss jeden Charakter einzeln aufnehmen.
+- Ein Name hat 3 bis 16 Buchstaben, Ziffern oder _ und gehört nur einem Charakter auf dem Server.
+
 ## Die erste Stunde
 
 1. Drücke **F6** für das [Questbuch](questbuch.md). Das Kapitel „Ankunft in Midgard“ führt dich durch den Anfang, und das Kapitel deiner Sippe erklärt dir deine Mod.

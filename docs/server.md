@@ -33,8 +33,18 @@ Das ist einmal nötig, wenn die Welt älter als Version 0.24.0 ist. **Alles, was
 | `/adminrole <Spieler> on` | Der Spieler kann die Mods aller Sippen benutzen und behält die eigene |
 | `/adminrole <Spieler> off` | Nimmt die Rolle wieder weg |
 | `/mastery <Spieler> <Rang>` | Setzt den Meisterschaftsrang, zum Beispiel für ältere Charaktere |
+| `/characters list` | Zeigt alle Konten mit ihren Charakteren, gelöschte mit `[x]` |
+| `/characters restore <Name>` | Holt einen gelöschten Charakter zurück, auch wenn der Spieler offline ist |
 
-Der Spieler muss dafür online sein. Die Admin-Rolle öffnet die gesperrten Mods, aber nicht die Fähigkeiten und Questkapitel anderer Sippen.
+Für `/adminrole` und `/mastery` muss der Spieler online sein. Beide gelten nur für den Charakter, der gerade gespielt wird. Die Admin-Rolle öffnet die gesperrten Mods, aber nicht die Fähigkeiten und Questkapitel anderer Sippen.
+
+## Charaktere
+
+Jeder Spieler kann [mehrere Charaktere](einstieg.md#mehrere-charaktere) haben. Operatorrechte, Bann und Whitelist gehören zum Konto und gelten für alle seine Charaktere. Welcher Charakter wem gehört, steht im Weltordner in `modpack_characters.json`. Sichert diese Datei mit und löscht sie nicht.
+
+Mehr oder weniger als sieben Charaktere erlaubt ihr mit der Datei `config/modpack_characters.json` und dem Inhalt `{"maxCharacters": 7}`. Danach den Server neu starten.
+
+Nachrichten im Chat sind nicht mehr von Mojang signiert, weil ein Charakter kein eigenes Konto ist. Das Spiel weist beim Betreten darauf hin. Die Anmeldung prüft Mojang weiterhin.
 
 ## Tempo
 

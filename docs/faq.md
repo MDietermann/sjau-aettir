@@ -17,6 +17,12 @@ Der Baum der Sippe wächst nur durch Arbeit mit ihrer eigenen Mod. Kills zählen
 **Kann ich Sippe oder Klasse wechseln?**
 Ja, mit einer [Kugel der Herkunft oder der Klasse](fortschritt.md#sippe-oder-klasse-wechseln).
 
+**Kann ich mit mehreren Sippen auf demselben Server spielen?**
+Ja, mit einem eigenen [Charakter](einstieg.md#mehrere-charaktere) für jede.
+
+**Ich habe einen Charakter gelöscht. Ist er weg?**
+Nein, ein Operator kann ihn [zurückholen](server.md#befehle-für-operatoren).
+
 **In meinem Dorf steht kein Kopfgeldbrett.**
 Bretter entstehen nur in neu erzeugten Dörfern. Du kannst auch selbst eins [herstellen](doerfer.md#kopfgeldbretter).
 
@@ -36,6 +42,9 @@ Ja, allein. Im Fenster, das dann erscheint, startet **Continue without updating*
 
 **Das Spiel ruckelt.**
 Schalte Shader mit **F7** aus. Brauchst du Shader, dann ist MakeUp Ultra Fast leichter als Complementary (Auswahl mit **F8**). Verringere auch die Sichtweite.
+
+**Kann ich das Aussehen ändern?**
+Ja, das gilt nur für dich. Unter **Optionen > Ressourcenpakete** schiebst du die drei Pakete von **Excalibur** nach rechts ganz nach oben, dann sieht die Welt mittelalterlich statt nordisch aus. Andere Shader wählst du mit **F8** aus: Complementary Reimagined, Complementary Unbound, Photon, Solas und MakeUp Ultra Fast.
 
 **Darf ich eigene Mods hinzufügen?**
 Sie bleiben bei Updates erhalten, können aber Probleme machen. Von Baritone ist bekannt, dass es mit dem Pack beim Start abstürzt.

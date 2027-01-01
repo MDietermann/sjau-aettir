@@ -1,6 +1,6 @@
 # Sjau Ættir Wiki
 
-**Sjau Ættir (Die sieben Sippen)** ist ein Minecraft-Modpack für 1.21.1 auf NeoForge. Es gibt sieben Sippen, und jede kann als Einzige ihre eigene große Mod benutzen. Keine Sippe kann alles, also handelt ihr, helft euch und baut zusammen ein Königreich auf. Diese Wiki beschreibt Version 0.26.0.
+**Sjau Ættir (Die sieben Sippen)** ist ein Minecraft-Modpack für 1.21.1 auf NeoForge. Es gibt sieben Sippen, und jede kann als Einzige ihre eigene große Mod benutzen. Keine Sippe kann alles, also handelt ihr, helft euch und baut zusammen ein Königreich auf. Diese Wiki beschreibt Version 0.27.0.
 
 ![Ein verschneiter Wald mit Shadern](bilder/schneewald.jpg)
 
@@ -8,7 +8,8 @@
 
 1. [Installieren und die erste Stunde](einstieg.md)
 2. [Welche Sippe passt zu dir?](sippen.md)
-3. [Tasten und Befehle](tasten.md)
+3. [Mehrere Charaktere spielen](einstieg.md#mehrere-charaktere)
+4. [Tasten und Befehle](tasten.md)
 
 ## Dein Charakter
 
