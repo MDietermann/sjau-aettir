@@ -18,7 +18,7 @@ the authors. Linked this way are also:
 
 - **Cinematic Interactions** 0.18.30 by Southware, MIT, unmodified: https://www.curseforge.com/minecraft/mc-mods/cinematic-interactions. Contains a model adapted from "Just a Hammer" by RDiamonds (https://skfb.ly/oCPCH), CC BY 4.0.
 - **Immersive Thunder** 1.3.0 by netcatgirl, MIT, licence inside the jar: https://modrinth.com/mod/immersivethunder. Only the version requirement was changed.
-- **modpackfixes** and **packsounds**, written for this pack, MIT.
+- **modpackfixes** and **packsounds**, written for this pack, MIT. Source code: https://github.com/MDietermann/modpackfixes and https://github.com/MDietermann/packsounds
 - Two picker textures in `kubejs/assets/neoorigins`, widened from NeoOrigins (MIT): https://modrinth.com/mod/neo-origins
 - Small configuration and world generation settings that adjust the linked mods, and German translations for them.
 - `Sjau-Aettir.zip` contains packwiz-installer and packwiz-installer-bootstrap by comp500, MIT: https://github.com/packwiz
