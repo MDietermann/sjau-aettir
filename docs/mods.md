@@ -1,6 +1,6 @@
 # Alle Mods erklärt
 
-Version 0.26.0 enthält 127 Mods, Ressourcenpakete und Shader. Der Name führt zur Seite des Autors, dort findest du meist eine ausführliche Anleitung.
+Version 0.27.0 enthält 145 Mods, Ressourcenpakete und Shader. Der Name führt zur Seite des Autors, dort findest du meist eine ausführliche Anleitung.
 
 ## Die Mods der sieben Sippen
 
@@ -95,6 +95,7 @@ Mehr dazu auf der Seite [Reisen](reisen.md).
 | **[Horseman](https://modrinth.com/mod/horseman)** | Bessere Pferde: Ruf mit dem Kupferhorn, Anbinden vom Sattel aus und Schwimmen. |
 | **[Snowy Spirit](https://modrinth.com/mod/snowy-spirit)** | Schlitten und winterliche Dekoration. |
 | **[Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)** | Minikarte mit Wegpunkten. |
+| **[Xaero's World Map](https://modrinth.com/mod/xaeros-world-map)** | Weltkarte der erkundeten Gegend auf Alt+M, mit denselben Wegpunkten wie die Minikarte. |
 | **[Traveler's Titles](https://modrinth.com/mod/travelers-titles)** | Zeigt den Namen der Gegend an, wenn du sie betrittst. |
 
 ## Lager, Bauen und Alltag
@@ -113,6 +114,10 @@ Mehr dazu auf der Seite [Reisen](reisen.md).
 | **[Jade](https://modrinth.com/mod/jade)** | Zeigt, was du gerade ansiehst. |
 | **[AppleSkin](https://modrinth.com/mod/appleskin)** | Zeigt, wie viel ein Essen sättigt. |
 | **[Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)** | Verteilt und verschiebt Gegenstände im Inventar durch Ziehen und Mausrad. |
+| **[Inventory Essentials](https://modrinth.com/mod/inventory-essentials)** | Mittelklick sortiert Inventar und Truhen, auch in den Truhenszenen. |
+| **[Right Click Harvest](https://modrinth.com/mod/rightclickharvest)** | Rechtsklick erntet reife Pflanzen und sät sie gleich neu. Sperren der Sippen und geschützte Königreiche gelten auch hier. |
+| **[Just Zoom](https://modrinth.com/mod/just-zoom)** | F4 halten zoomt heran, das Mausrad ändert die Stärke. |
+| **[Controlling](https://modrinth.com/mod/controlling)** | Suche in der Liste der Tasten, zeigt auch doppelt belegte. |
 | **[Better Advanced Tooltips](https://modrinth.com/mod/better-advanced-tooltips)** | Zusätzliche technische Angaben zu Gegenständen, wenn du sie mit F3+H einschaltest. |
 
 ## Szenen und Animationen
@@ -138,8 +143,16 @@ Diese Mods laufen nur beim Spieler.
 | **[Colorwheel](https://modrinth.com/mod/colorwheel)** | Lässt Maschinen aus Create mit Shadern richtig aussehen. |
 | **[Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined)** | Shader mit schönem Licht und Nordlichtern, voreingestellt. |
 | **[MakeUp Ultra Fast](https://modrinth.com/shader/makeup-ultra-fast-shaders)** | Leichter Shader für schwächere Rechner. |
+| **[Complementary Unbound](https://modrinth.com/shader/complementary-unbound)** | Shader wie Complementary Reimagined, aber mit realistischerem Licht und Wasser. |
+| **[Photon](https://modrinth.com/shader/photon-shader)** | Shader mit weichem Licht und großen Wolken. |
+| **[Solas Shader](https://modrinth.com/shader/solas-shader)** | Stimmungsvoller Shader mit farbigem Licht. |
+| **[LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)** | Fackeln und andere Lichtquellen leuchten schon in der Hand. |
+| **[Glowing Emissive Ores](https://modrinth.com/mod/glowing-emissive-ores-definitive-edition)** | Erze leuchten im Dunkeln, auch die aus Create, Mystical Agriculture, BetterNether und BetterEnd. |
 | **[Norse Mythology Mash-up](https://modrinth.com/resourcepack/norse-mythology-mash-up)** | Nordische Texturen für Minecraft. |
 | **[Grimdark Viking](https://modrinth.com/resourcepack/viking)** | Waffen, Werkzeug und Rüstung im Wikingerstil. |
+| **[Excalibur](https://modrinth.com/resourcepack/excal)** | Zweiter Look zum Umschalten: mittelalterliche Texturen von Maffhew. Am Anfang aus, siehe [Häufige Fragen](faq.md). |
+| **[Excalibur: Farmer's Delight](https://modrinth.com/resourcepack/excalibur-farmers-delight-support)** | Dieselben Texturen für Farmer's Delight. |
+| **[Excalibur: Lootr](https://modrinth.com/resourcepack/excalibur-lootr-support)** | Dieselben Texturen für die Beutetruhen. |
 | **[Subtle Effects](https://modrinth.com/mod/subtle-effects)** | Kleine Partikel wie Glühwürmchen, Atem in der Kälte und Funken. |
 | **[Particle Interactions](https://modrinth.com/mod/particle-interactions)** | Partikel beim Setzen und Bearbeiten von Blöcken. |
 | **[Make Bubbles Pop](https://modrinth.com/mod/make_bubbles_pop)** | Luftblasen steigen auf und platzen. |
@@ -162,6 +175,8 @@ Diese Mods laufen nur beim Spieler.
 | **[Lithium](https://modrinth.com/mod/lithium)** | Schnellere Spielabläufe. |
 | **[ModernFix](https://modrinth.com/mod/modernfix)** | Weniger Speicherverbrauch und kürzere Ladezeiten. |
 | **[FerriteCore](https://modrinth.com/mod/ferrite-core)** | Weniger Speicherverbrauch. |
+| **[Entity Culling](https://modrinth.com/mod/entityculling)** | Zeichnet keine Tiere und Truhen, die hinter Wänden stehen. |
+| **[ImmediatelyFast](https://modrinth.com/mod/immediatelyfast)** | Zeichnet Menüs, Texte und Partikel schneller. |
 | **[spark](https://modrinth.com/mod/spark)** | Misst, was das Spiel bremst. Nützlich bei der Fehlersuche. |
 
 ## Hilfsmods
@@ -177,8 +192,10 @@ Diese Mods werden von anderen gebraucht. Im Spiel merkst du von ihnen fast nicht
 - [FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
 - [Fzzy Config](https://modrinth.com/mod/fzzy-config)
 - [GeckoLib](https://modrinth.com/mod/geckolib)
+- [JamLib](https://modrinth.com/mod/jamlib)
 - [Kambrik](https://modrinth.com/mod/kambrik)
 - [Kiwi](https://modrinth.com/mod/kiwi)
+- [Konkrete](https://modrinth.com/mod/konkrete)
 - [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge)
 - [KubeJS](https://modrinth.com/mod/kubejs) (führt die eigenen Inhalte des Packs aus)
 - [Lionfish API](https://modrinth.com/mod/lionfish-api)
@@ -194,6 +211,7 @@ Diese Mods werden von anderen gebraucht. Im Spiel merkst du von ihnen fast nicht
 - [playerAnimator](https://modrinth.com/mod/playeranimator)
 - [Pufferfish's Attributes](https://modrinth.com/mod/attributes)
 - [Rhino](https://modrinth.com/mod/rhino)
+- [Searchables](https://modrinth.com/mod/searchables)
 - [Simply Tooltips](https://modrinth.com/mod/simply-tooltips)
 - [Sophisticated Core](https://modrinth.com/mod/sophisticated-core)
 - [WorldWeaver](https://modrinth.com/mod/worldweaver-neoforge)

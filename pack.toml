@@ -1,12 +1,12 @@
 name = "Sjau Ættir (Die sieben Sippen)"
 author = "Marvin"
-version = "0.26.0"
+version = "0.27.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "72eb92bd0e143be68b2a028d34fd3588f51fee6d8d3b65cf4eba60aa45c805f3"
+hash = "136951c1d78357a6a0a37482c232cd3eb571b05caf686e79a06ace1bf92072a6"
 
 [versions]
 minecraft = "1.21.1"

@@ -36,6 +36,8 @@ Das ist die Belegung, mit der das Pack ausgeliefert wird. Du kannst sie unter **
 | Alt + U | Liste deiner Tode |
 | Alt + H | An ein Lagerfeuer setzen |
 | Strg + T | Weltstufe wählen |
+| Mittelklick im Inventar oder in einer Truhe | Sortieren |
+| Rechtsklick auf reife Pflanzen | Ernten und neu säen |
 | R und U im Inventar | Rezept und Verwendung eines Gegenstands |
 
 ## Karte und Sprache
@@ -43,6 +45,7 @@ Das ist die Belegung, mit der das Pack ausgeliefert wird. Du kannst sie unter **
 | Taste | Wirkung |
 |---|---|
 | N | Minikarte vergrößern |
+| Alt + M | Weltkarte |
 | Einfg | Wegpunkt setzen |
 | Pos1 | Liste der Wegpunkte |
 | Ende | Einstellungen der Minikarte |
@@ -66,6 +69,7 @@ Das ist die Belegung, mit der das Pack ausgeliefert wird. Du kannst sie unter **
 
 | Taste | Wirkung |
 |---|---|
+| F4 halten | Heranzoomen |
 | F7 | Shader an und aus |
 | F8 | Shader auswählen |
 | Alt + V, C, Y, B | Fähigkeiten von Ausrüstung aus L_Ender's Cataclysm (Waffe, Helm, Brustpanzer, Stiefel) |
