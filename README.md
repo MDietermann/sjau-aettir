@@ -1,3 +1,5 @@
+<img src="icon.png" alt="Rundschild mit sieben Feldern, eines je Sippe" width="96">
+
 # Sjau Ættir (Die sieben Sippen)
 
 Minecraft-Modpack für 1.21.1 auf NeoForge: sieben Sippen, jede mit ihrer eigenen Mod.
@@ -20,6 +22,9 @@ Danach prüft Prism vor jedem Start, ob es eine neue Version gibt, und lädt nur
 Richte die neue Instanz wie oben ein. Wenn du Einstellungen und Karte behalten willst, kopiere aus dem Minecraft-Ordner
 der alten Instanz `options.txt` und den Ordner `xaero` in den der neuen (Rechtsklick auf die Instanz, **Ordner**).
 Eigene Welten liegen in `saves`.
+
+Fehlt dir nur das Icon: Lade [icon.png](https://github.com/MDietermann/sjau-aettir/raw/HEAD/icon.png) herunter, wähle die Instanz in Prism aus,
+klicke rechts oben auf ihr Bild, dann auf **Add Icon** (Icon hinzufügen), und wähle die Datei aus.
 
 ## Gut zu wissen
 
